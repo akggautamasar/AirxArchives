@@ -25,3 +25,8 @@
 - Added scripts/enrich_poetry.py: no-network --plan inventory, optional configured-model enrichment, per-record atomic checkpoints, strict token coverage and source alignment, draft status. No model access was configured or used in this session; no automatic enrichment schedule is enabled. Two new rubaiyat were manually annotated.
 - CI initially caught an inline footnote spacing regression; fixed and revalidated. Successful run: https://github.com/akggautamasar/AirxArchives/actions/runs/46929201762
 - Remaining 515 records are not fully enriched. See docs/poetry-pipeline.md for commands. Live deployment and semantic translation accuracy still require verification.
+
+## Direct literary enrichment
+
+- Added complete source-edition annotations for Dil-e-Nadaan (144 tokens), Aah Ko Chahiye (141), Koi Ummeed Bar Nahin Aati (123), Na Tha Kuch To Khuda Tha (70), and Dil Hi To Hai Na Sang-o-Khisht (176). Each includes original Urdu, Devanagari, Roman Urdu, line-by-line English, contextual Hindi and English word meanings, and bilingual interpretations. Editorial drafts, not human-reviewed.
+- Expected cumulative total: 14 enriched source records and 1,016 contextual word occurrences, subject to latest CI validation. Remaining corpus is not complete. All translations generated directly in chat; no external model or API used.
