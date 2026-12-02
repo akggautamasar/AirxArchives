@@ -18,6 +18,7 @@ CSS = """
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 system-ui,sans-serif}header,main,footer{max-width:1050px;margin:auto;padding:24px}header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line)}a{color:var(--accent)}header a{font-weight:700;text-decoration:none}.brand{font-family:Georgia,serif;font-size:27px}nav{display:flex;gap:16px;flex-wrap:wrap}h1,h2,h3{line-height:1.3}h1{font:clamp(32px,6vw,58px)/1.1 Georgia,serif;margin:20px 0}h2{font:28px Georgia,serif}.muted,small{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:12px}.card,article,aside{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}.card a{text-decoration:none;font-weight:700}.card p{margin:5px 0}.stat{font-size:30px;font-weight:700}.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}input,select,button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:9px 12px}input{width:min(100%,520px)}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}.urdu{font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",serif;line-height:2.5;font-size:clamp(24px,4vw,36px);text-align:center;direction:rtl}.word{font:inherit;line-height:inherit;padding:0 3px;border:0;border-bottom:1px dotted var(--accent);background:transparent}.word[data-level=none]{border-color:var(--line)}.word:hover{background:var(--paper)}.stanza{padding:12px 0;border-bottom:1px solid var(--line)}.translation{text-align:center;margin:0 0 8px}.meaning{position:sticky;bottom:0;box-shadow:0 -4px 22px #0002;z-index:3;max-height:36vh;overflow:auto}.meaning h3{margin:0}.notice{border-left:4px solid var(--accent);padding:10px 14px;background:var(--card)}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}footer{border-top:1px solid var(--line);text-align:center;margin-top:36px}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:9px;border-bottom:1px solid var(--line)}[hidden]{display:none!important}@media(max-width:540px){header,main,footer{padding:15px}.card,article,aside{padding:13px}}
 
 .feature{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:24px 0}.feature>div{padding:24px;border-radius:18px;background:var(--card);border:1px solid var(--line)}.primary{display:inline-block;background:var(--accent);color:var(--paper);border-radius:10px;padding:10px 18px;text-decoration:none;margin-right:12px}.card:hover{border-color:var(--accent)}textarea{width:100%;background:var(--card);color:var(--ink);font:inherit;border:1px solid var(--line);border-radius:8px;padding:10px}blockquote{background:var(--card);border-left:4px solid var(--accent);margin:16px 0;padding:20px;font:24px/1.5 Georgia,serif}header{position:sticky;top:0;z-index:4;background:var(--paper)}@media(max-width:540px){header{position:static}nav{gap:9px;font-size:14px}}
+.reading-controls{margin:12px 0}.reading-controls button[aria-pressed=true]{background:var(--accent);color:var(--paper)}.reading-line[data-script=hi]{font-size:22px;line-height:1.9}.reading-line[data-script=roman]{font-size:18px}.reading-line[data-script=english_lines]{font-style:italic;color:var(--muted)}.table-scroll{overflow-x:auto}
 """
 JS = """
 const $=s=>document.querySelector(s);
@@ -37,6 +38,7 @@ const save=$('#save-entry'),note=$('#private-note'),key=location.pathname;
 if(save){const sync=()=>save.textContent=getLocal('air-saved')[key]?'Remove from reading list':'Save to reading list';sync();save.addEventListener('click',()=>{let v=getLocal('air-saved');if(v[key])delete v[key];else v[key]=save.dataset.title;if(setLocal('air-saved',v))sync();else alert('Local storage unavailable')})}
 if(note){note.value=getLocal('air-notes')[key]||'';note.addEventListener('change',()=>{let v=getLocal('air-notes');if(note.value)v[key]=note.value;else delete v[key];if(!setLocal('air-notes',v))alert('Local storage unavailable')})}
 const saved=$('#saved-list');if(saved){const v=getLocal('air-saved'),notes=getLocal('air-notes');for(const path of new Set([...Object.keys(v),...Object.keys(notes)])){if(!/^\\/(poetry|ideas|authors)\\/[a-z0-9-]+\\/$/.test(path))continue;const card=document.createElement('article'),a=document.createElement('a'),p=document.createElement('p');a.href=path;a.textContent=v[path]||path;p.textContent=notes[path]||'';card.append(a,p);saved.append(card)}if(!saved.children.length)saved.textContent='No saved entries or notes yet.'}
+document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>{let view=b.dataset.view;document.querySelectorAll('.reading-line').forEach(el=>el.hidden=view!=='all'&&el.dataset.script!==view);document.querySelectorAll('[data-view]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));if(!document.querySelector('.reading-line:not([hidden])')){document.querySelectorAll('.reading-line').forEach(el=>el.hidden=false);alert('This language is not available for this work yet.')}}));
 """
 def esc(v):
     return html.escape(str(v if v is not None else ""), quote=True)
@@ -139,7 +141,7 @@ def build():
             rid=a.get("record_id") or a.get("id")
             if rid in overlays: raise ValueError("Duplicate annotation overlay: "+rid)
             overlays[rid]=a
-    cards=[];types=Counter(); annotated=0;review=0
+    cards=[];types=Counter(); annotated=0;review=0;completed=0;audit=[]
     for entry in index:
         r=read(base/entry["file"]);rid=r["id"]
         if rid!=entry["id"] or not re.fullmatch(r"[a-z0-9-]+",rid):raise ValueError("Invalid record ID")
@@ -147,12 +149,28 @@ def build():
         title=r.get("title_ur") or entry["path"]
         kind=r.get("type","other");types[kind]+=1
         blocks=r.get("blocks",[])
+        if a.get("extraction"):
+            if a.get("source_blob_sha")!=r.get("source_blob_sha") or rid!="ghalib-716bfd13c454667f":raise ValueError("Unapproved extraction")
+            raw=blocks[0]["raw_block"]
+            marker=" ◊ح{میری}"
+            if raw.count(marker)!=1:raise ValueError("Source markup changed")
+            clean=raw.replace(marker,"").strip()
+            if any(c in clean for c in "◊{}"):raise ValueError("Unresolved markup")
+            stanzas=[[line.strip() for line in group.splitlines() if line.strip()] for group in re.split(r"\n\s*\n",clean)]
+            blocks=[{"type":"ghazal","status":"parsed_unreviewed","stanzas":stanzas}]
         needs_review=not blocks or any(b.get("status")=="needs_markup_review" for b in blocks)
         if needs_review:review+=1
         # Overlay text must match parsed source in sequence before translations are displayed.
         source_lines=[line for b in blocks for stanza in b.get("stanzas",[]) for line in stanza]
         aligned=bool(a) and a.get("urdu")==source_lines
         if aligned:annotated+=1
+        from import_ghalib import tokenize
+        expected={(bi,si,li,ti):word for bi,b in enumerate(blocks) for si,stanza in enumerate(b.get("stanzas",[])) for li,line in enumerate(stanza) for ti,word in enumerate(tokenize(line))}
+        actual={(x["block"],x["stanza"],x["line"],x["token"]):x for x in a.get("tokens",[])} if aligned else {}
+        covered=sum(1 for k,w in expected.items() if k in actual and actual[k].get("surface")==w and actual[k].get("meaning_hi") and actual[k].get("meaning_en"))
+        complete=bool(aligned and not needs_review and expected and covered==len(expected)==len(actual)==len(a.get("tokens",[])) and all(len(a.get(field,[]))==len(source_lines) and all(isinstance(v,str) and v.strip() for v in a[field]) for field in ("hi","roman","english_lines")) and all(a.get(f) for f in ("translation_hi","translation_en","interpretation_hi","interpretation_en")))
+        if complete:completed+=1
+        audit.append({"id":rid,"title":title,"complete_draft":complete,"markup_review":needs_review,"expected_words":len(expected),"contextual_words":covered})
         overlay={(x["block"],x["stanza"],x["line"],x["token"]):x for x in a.get("tokens",[])} if aligned else {}
         reader=[]; line_no=0
         for bi,b in enumerate(blocks):
@@ -163,11 +181,11 @@ def build():
             for si,stanza in enumerate(b.get("stanzas",[])):
                 reader.append('<div class="stanza">')
                 for li,line in enumerate(stanza):
-                    reader.append('<div class="urdu" lang="ur" dir="rtl">'+tokenize_line(line,lookup,overlay,bi,si,li,dictionary)+'</div>')
+                    reader.append('<div class="urdu reading-line" data-script="ur" lang="ur" dir="rtl">'+tokenize_line(line,lookup,overlay,bi,si,li,dictionary)+'</div>')
                     if aligned:
-                        for field,lang in [("hi","hi"),("roman","en")]:
+                        for field,lang in [("hi","hi"),("roman","en"),("english_lines","en")]:
                             lines=a.get(field) or []
-                            if line_no<len(lines):reader.append('<p class="translation" lang="'+lang+'">'+esc(lines[line_no])+'</p>')
+                            if line_no<len(lines):reader.append('<p class="translation reading-line" data-script="'+field+'" lang="'+lang+'">'+esc(lines[line_no])+'</p>')
                     line_no+=1
                 reader.append('</div>')
         source=safe_url(r.get("source_url"))
@@ -176,21 +194,30 @@ def build():
             for field,label in [("translation_hi","हिंदी अर्थ"),("translation_en","English meaning"),("interpretation_hi","हिंदी व्याख्या"),("interpretation_en","Interpretation")]:
                 if a.get(field):interpretation+='<h2>'+label+'</h2><p>'+esc(a[field])+'</p>'
         else:interpretation='<p class="notice">Translations and contextual meanings are incomplete. Dictionary suggestions are drafts, not verified literary interpretations.</p>'
-        status="review" if needs_review else "annotated" if aligned else "pending"
-        body='<p><a href="/poetry/">← Poetry library</a> · Mirza Ghalib · '+esc(kind)+'</p><h1 class="urdu" lang="ur">'+esc(title)+'</h1><p class="muted">Source record · '+esc(status)+' · '+esc(r.get("rights"))+'</p><article>'+("".join(reader) or '<p>No clean verse extracted yet.</p>')+'</article>'+interpretation
+        status="complete" if complete else "review" if needs_review else "annotated" if aligned else "pending"
+        controls='<div class="row reading-controls" aria-label="Reading language"><button data-view="all">All languages</button><button data-view="hi">हिंदी</button><button data-view="roman">Hinglish</button><button data-view="english_lines">English</button><button data-view="ur">اردو</button></div>' if aligned else ''
+        word_table=''
+        if aligned:
+            rows_meaning=[]
+            for k,t in sorted(actual.items()):
+                if k in expected and t.get("surface")==expected[k]:
+                    rows_meaning.append('<tr><td>'+str(k[1]+1)+'.'+str(k[2]+1)+'</td><td lang="ur" dir="rtl">'+esc(t["surface"])+'</td><td lang="hi">'+esc(t.get("meaning_hi"))+'</td><td>'+esc(t.get("meaning_en"))+'</td></tr>')
+            word_table='<details open><summary>Every annotated word · Hindi and English</summary><div class="table-scroll"><table><thead><tr><th>Verse.line</th><th>Urdu</th><th>Hindi</th><th>English</th></tr></thead><tbody>'+''.join(rows_meaning)+'</tbody></table></div></details>'
+        body='<p><a href="/poetry/">← Poetry library</a> · Mirza Ghalib · '+esc(kind)+'</p><h1 class="urdu" lang="ur">'+esc(title)+'</h1><p class="muted">Source record · '+esc(status)+' · '+esc(r.get("rights"))+'</p>'+controls+'<article>'+("".join(reader) or '<p>No clean verse extracted yet.</p>')+'</article>'+interpretation+word_table
         body+='<h2>Source and attribution</h2><p>Javeria Masood / Urdu Mehfil; web edition by Saadat. '+('<a href="'+esc(source)+'">Original source edition</a>' if source else 'Source link unavailable')+'</p><details><summary>Raw source and textual notes</summary><pre>'+esc(r.get("raw_pollen"))+'</pre></details><aside class="meaning" id="meaning" hidden aria-live="polite"><button id="close-meaning" type="button">Close</button><h3 id="surface" lang="ur"></h3><small id="meaning-level"></small><p id="meaning-hi" lang="hi"></p><p id="meaning-en"></p></aside>'
         write("poetry/"+rid+"/index.html",page(title,body+save_controls(title)))
-        search=" ".join([title,entry["path"],kind,"Mirza Ghalib ग़ालिब غالب",*source_lines,*((a.get("hi") or []) if aligned else []),*((a.get("roman") or []) if aligned else []),*((a.get("themes") or []) if aligned else [])])
+        search=" ".join([title,entry["path"],kind,"Mirza Ghalib ग़ालिब غالب",*source_lines,*((a.get("hi") or []) if aligned else []),*((a.get("roman") or []) if aligned else []),*((a.get("english_lines") or []) if aligned else []),*((a.get("themes") or []) if aligned else [])])
         cards.append('<article class="card" data-search="'+esc(search)+'" data-kind="'+esc(kind)+'" data-status="'+status+'"><a href="/poetry/'+rid+'/"><div class="urdu" lang="ur">'+esc(title)+'</div></a><small>'+esc(kind)+' · '+status+'</small></article>')
+    write("poetry/coverage.json",json.dumps({"records":len(index),"complete_drafts":completed,"entries":audit},ensure_ascii=False,indent=2))
     options="".join('<option value="'+esc(k)+'">'+esc(k)+' ('+str(v)+')</option>' for k,v in sorted(types.items()))
-    body='<h1>Poetry &amp; Literature</h1><p>Mirza Ghalib · '+str(len(index))+' source records, including variants and non-ghazal forms.</p><div class="row"><label>Search <input id="query" type="search" placeholder="Urdu, Hindi, Roman Urdu where available"></label><label>Form <select id="kind"><option value="">All forms</option>'+options+'</select></label><label>Coverage <select id="status"><option value="">All</option><option value="annotated">Annotated</option><option value="pending">Pending annotation</option><option value="review">Markup review</option></select></label><button id="random">Random work</button></div><p id="results" aria-live="polite"></p><div class="grid">'+''.join(cards)+'</div>'
+    body='<h1>Poetry &amp; Literature</h1><p>Mirza Ghalib · '+str(len(index))+' source records, including variants and non-ghazal forms. '+str(completed)+' fully enriched drafts.</p><div class="row"><label>Search <input id="query" type="search" placeholder="Urdu, Hindi, Roman Urdu where available"></label><label>Form <select id="kind"><option value="">All forms</option>'+options+'</select></label><label>Coverage <select id="status"><option value="">All</option><option value="complete">All languages and words (draft)</option><option value="annotated">Partially annotated</option><option value="pending">Pending annotation</option><option value="review">Markup review</option></select></label><button id="random">Random work</button></div><p id="results" aria-live="polite"></p><div class="grid">'+''.join(cards)+'</div>'
     write("poetry/index.html",page("Poetry & Literature",body))
     rows=[]
     for word,d in sorted(dictionary.items()):
         rows.append('<tr data-search="'+esc(" ".join([word,d.get("hi",""),d.get("en","")]))+'"><td lang="ur" dir="rtl">'+esc(word)+'</td><td lang="hi">'+esc(d.get("hi"))+'</td><td>'+esc(d.get("en"))+'</td></tr>')
     write("dictionary/index.html",page("Literary dictionary",'<h1>Literary dictionary</h1><p>General Urdu vocabulary candidates. Contextual meanings are shown separately in the reader.</p><label>Search <input id="query" type="search" placeholder="Urdu, Hindi or English"></label><p id="results"></p><table><thead><tr><th>Urdu</th><th>Hindi</th><th>English</th></tr></thead><tbody>'+''.join(rows)+'</tbody></table>'))
     sections='<div class="grid">'+''.join('<div class="card">'+('<a href="/poetry/">'+esc(s)+'</a><p>'+str(len(index))+' source records</p>' if i==0 else '<a href="/sections/'+str(i+1)+'/">'+esc(s)+'</a><p>'+str(knowledge_counts[i+1])+' editorial entries</p>')+'</div>' for i,s in enumerate(SECTIONS))+'</div>'
-    stats=[(len(index),"Literary source records"),(len(dictionary),"Dictionary entries (draft)"),(annotated,"Aligned annotation overlays"),(review,"Records requiring markup review"),(sum(knowledge_counts.values()),"Knowledge entries (draft)")]
+    stats=[(len(index),"Literary source records"),(len(dictionary),"Dictionary entries (draft)"),(completed,"Fully enriched poetry drafts"),(annotated,"Aligned annotation overlays"),(review,"Records requiring markup review"),(sum(knowledge_counts.values()),"Knowledge entries (draft)")]
     write("index.html",page("An Archive of Human Thought",'<p class="muted">Literature · Wisdom · Ideas</p><h1>An Archive of Human Thought.</h1><p>Explore literature and the ideas that shape the way we understand the world.</p><p><a class="primary" href="/search/">Explore the archive →</a> <a href="/poetry/">Read poetry</a> · <a href="/dictionary/">Open dictionary</a></p><div class="feature"><div><small>FEATURED IDEA</small><h2>What would change your mind?</h2><p>Discover the art of questioning your own assumptions.</p><a href="/ideas/what-would-change/">Explore the question</a></div><div><small>FEATURED POET</small><h2>Mirza Ghalib</h2><p>Explore the language of desire, longing and existence.</p><a href="/authors/mirza-ghalib/">Meet the poet</a></div></div><div class="grid">'+''.join('<div class="card"><div class="stat">'+str(n)+'</div>'+esc(label)+'</div>' for n,label in stats)+'</div><h2>Explore the archive</h2>'+sections))
     write("search/index.html",page("Universal search",'<h1>Search AirArchives</h1><p>Search indexed poetry, poets and intellectual entries in their available languages.</p><label>Search <input id="query" type="search" placeholder="Desire, Ghalib, philosophy, عشق"></label><p id="results" aria-live="polite"></p><div class="grid">'+''.join(author_cards+[c for _,c in knowledge_cards]+cards)+'</div>'))
     write("saved/index.html",page("My reading list",'<h1>My reading list</h1><p>Bookmarks and notes are stored locally on this device.</p><div id="saved-list"></div>'))
