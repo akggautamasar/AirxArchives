@@ -1,0 +1,32 @@
+name: Verify AirArchives site
+on:
+  push:
+    paths:
+      - 'scripts/build_site.py'
+      - 'data/poetry/**'
+      - '.github/workflows/verify-site.yml'
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Build website
+        run: python3 scripts/build_site.py
+      - name: Verify output
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          index=json.loads(Path('data/poetry/generated/index.json').read_text())
+          for entry in index:
+              p=Path('dist/poetry')/entry['id']/'index.html'
+              assert p.is_file(),p
+              assert 'AirArchives' in p.read_text()
+          for p in ['dist/index.html','dist/poetry/index.html','dist/dictionary/index.html','dist/assets/site.js','dist/assets/site.css']:
+              assert Path(p).is_file(),p
+          print('Verified',len(index),'literary reader pages')
+          PY
