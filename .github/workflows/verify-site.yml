@@ -2,7 +2,7 @@ name: Verify AirArchives site
 on:
   push:
     paths:
-      - 'scripts/build_site.py'
+      - 'scripts/**'
       - 'data/poetry/**'
       - 'data/knowledge/**'
       - '.github/workflows/verify-site.yml'
@@ -61,11 +61,32 @@ jobs:
           p=Path('dist/poetry/coverage.json')
           d=json.loads(p.read_text())
           complete=[x for x in d['entries'] if x['complete_draft']]
-          assert len(complete)>=7,complete
+          assert len(complete)>=9,complete
           assert all(x['expected_words']==x['contextual_words'] for x in complete)
           for x in complete:
               h=(p.parent/x['id']/'index.html').read_text()
               for script in ('hi','roman','english_lines','ur'):
                   assert 'data-script="'+script+'"' in h,(x['id'],script)
           print('Complete drafts:',len(complete),'words:',sum(x['contextual_words'] for x in complete))
+          PY
+      - name: Check enrichment queue and extraction
+        run: |
+          python3 scripts/enrich_poetry.py --plan > /tmp/poetry-plan.json
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          d=json.loads(Path('/tmp/poetry-plan.json').read_text())
+          c=d['counts']
+          assert c['complete']>=9,c
+          assert c['complete']+c['partial_existing']+c['markup_review']+c['ready']==524,c
+          assert len(d['queue'])==c['ready']
+          print(c)
+          PY
+          PYTHONPATH=scripts python3 - <<'PY'
+          from poetry_source import recover_blocks
+          def b(raw):
+              return recover_blocks({'blocks':[{'type':'ghazal','status':'needs_markup_review','raw_block':raw}]})[0]
+          assert b("دل ◊ح{نوٹ}\nجان")['stanzas']==[['دل','جان']]
+          assert b("◊ق{دل\nجان\n}")['stanzas']==[['دل','جان']]
+          assert b("◊نامعلوم{دل}\nجان")['status']=='needs_markup_review'
           PY
