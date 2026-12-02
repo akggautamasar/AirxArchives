@@ -16,6 +16,8 @@ CSS = """
 :root{color-scheme:light;--paper:#f7f4ec;--ink:#262d2a;--muted:#59665d;--line:#d8ddd1;--card:#fffdf8;--accent:#215f50}
 [data-theme=dark]{color-scheme:dark;--paper:#141b19;--ink:#e8eee9;--muted:#b4c2b9;--line:#3c4b44;--card:#1c2622;--accent:#a6d8c4}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 system-ui,sans-serif}header,main,footer{max-width:1050px;margin:auto;padding:24px}header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line)}a{color:var(--accent)}header a{font-weight:700;text-decoration:none}.brand{font-family:Georgia,serif;font-size:27px}nav{display:flex;gap:16px;flex-wrap:wrap}h1,h2,h3{line-height:1.3}h1{font:clamp(32px,6vw,58px)/1.1 Georgia,serif;margin:20px 0}h2{font:28px Georgia,serif}.muted,small{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:12px}.card,article,aside{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}.card a{text-decoration:none;font-weight:700}.card p{margin:5px 0}.stat{font-size:30px;font-weight:700}.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}input,select,button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:9px 12px}input{width:min(100%,520px)}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}.urdu{font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",serif;line-height:2.5;font-size:clamp(24px,4vw,36px);text-align:center;direction:rtl}.word{font:inherit;line-height:inherit;padding:0 3px;border:0;border-bottom:1px dotted var(--accent);background:transparent}.word[data-level=none]{border-color:var(--line)}.word:hover{background:var(--paper)}.stanza{padding:12px 0;border-bottom:1px solid var(--line)}.translation{text-align:center;margin:0 0 8px}.meaning{position:sticky;bottom:0;box-shadow:0 -4px 22px #0002;z-index:3;max-height:36vh;overflow:auto}.meaning h3{margin:0}.notice{border-left:4px solid var(--accent);padding:10px 14px;background:var(--card)}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}footer{border-top:1px solid var(--line);text-align:center;margin-top:36px}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:9px;border-bottom:1px solid var(--line)}[hidden]{display:none!important}@media(max-width:540px){header,main,footer{padding:15px}.card,article,aside{padding:13px}}
+
+.feature{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:24px 0}.feature>div{padding:24px;border-radius:18px;background:var(--card);border:1px solid var(--line)}.primary{display:inline-block;background:var(--accent);color:var(--paper);border-radius:10px;padding:10px 18px;text-decoration:none;margin-right:12px}.card:hover{border-color:var(--accent)}textarea{width:100%;background:var(--card);color:var(--ink);font:inherit;border:1px solid var(--line);border-radius:8px;padding:10px}blockquote{background:var(--card);border-left:4px solid var(--accent);margin:16px 0;padding:20px;font:24px/1.5 Georgia,serif}header{position:sticky;top:0;z-index:4;background:var(--paper)}@media(max-width:540px){header{position:static}nav{gap:9px;font-size:14px}}
 """
 JS = """
 const $=s=>document.querySelector(s);
@@ -28,6 +30,13 @@ if(q){q.addEventListener('input',filter);if(kind)kind.addEventListener('change',
 document.addEventListener('click',e=>{const w=e.target.closest('.word');if(!w)return;const panel=$('#meaning');panel.hidden=false;$('#surface').textContent=w.textContent;$('#meaning-hi').textContent=w.dataset.hi||'अर्थ उपलब्ध नहीं';$('#meaning-en').textContent=w.dataset.en||'Meaning not yet available';$('#meaning-level').textContent=w.dataset.level==='context'?'Contextual annotation (draft, unless reviewed)':w.dataset.level==='candidate'?'General dictionary candidate — not a contextual interpretation':'Pending annotation';});
 if($('#close-meaning'))$('#close-meaning').addEventListener('click',()=>$('#meaning').hidden=true);
 if($('#random'))$('#random').addEventListener('click',()=>{const a=items.filter(x=>!x.hidden).map(x=>x.querySelector('a')).filter(Boolean);if(a.length)location.href=a[Math.floor(Math.random()*a.length)].href});
+
+function getLocal(k){try{return JSON.parse(localStorage.getItem(k)||'{}')}catch(e){return {}}}
+function setLocal(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}}
+const save=$('#save-entry'),note=$('#private-note'),key=location.pathname;
+if(save){const sync=()=>save.textContent=getLocal('air-saved')[key]?'Remove from reading list':'Save to reading list';sync();save.addEventListener('click',()=>{let v=getLocal('air-saved');if(v[key])delete v[key];else v[key]=save.dataset.title;if(setLocal('air-saved',v))sync();else alert('Local storage unavailable')})}
+if(note){note.value=getLocal('air-notes')[key]||'';note.addEventListener('change',()=>{let v=getLocal('air-notes');if(note.value)v[key]=note.value;else delete v[key];if(!setLocal('air-notes',v))alert('Local storage unavailable')})}
+const saved=$('#saved-list');if(saved){const v=getLocal('air-saved'),notes=getLocal('air-notes');for(const path of new Set([...Object.keys(v),...Object.keys(notes)])){if(!/^\\/(poetry|ideas|authors)\\/[a-z0-9-]+\\/$/.test(path))continue;const card=document.createElement('article'),a=document.createElement('a'),p=document.createElement('p');a.href=path;a.textContent=v[path]||path;p.textContent=notes[path]||'';card.append(a,p);saved.append(card)}if(!saved.children.length)saved.textContent='No saved entries or notes yet.'}
 """
 def esc(v):
     return html.escape(str(v if v is not None else ""), quote=True)
@@ -38,7 +47,7 @@ def write(path, content):
     p.parent.mkdir(parents=True,exist_ok=True)
     p.write_text(content,encoding="utf-8")
 def page(title,body):
-    return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(title)+' | AirArchives</title><link rel="stylesheet" href="/assets/site.css"><script src="/assets/site.js" defer></script></head><body><header><a class="brand" href="/">AirArchives</a><nav><a href="/poetry/">Poetry</a><a href="/dictionary/">Dictionary</a><a href="/ideas/">Ideas</a><a href="/about/">About</a><button id="theme" type="button">Light / dark</button></nav></header><main>'+body+'</main><footer>Made with ❤️ by Air · An Archive of Human Thought</footer></body></html>'
+    return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(title)+' | AirArchives</title><link rel="stylesheet" href="/assets/site.css"><script src="/assets/site.js" defer></script></head><body><header><a class="brand" href="/">AirArchives</a><nav><a href="/poetry/">Poetry</a><a href="/dictionary/">Dictionary</a><a href="/ideas/">Ideas</a><a href="/authors/">Poets</a><a href="/search/">Search</a><a href="/saved/">Saved</a><button id="theme" type="button">Light / dark</button></nav></header><main>'+body+'</main><footer>Made with ❤️ by Air · An Archive of Human Thought</footer></body></html>'
 def safe_url(v):
     u=urlparse(v or "")
     return v if u.scheme=="https" and u.netloc else ""
@@ -74,6 +83,21 @@ def tokenize_line(line, annotations, overlay, b,s,l,dictionary):
             result.append(esc(c))
     if word:result.append(emit(word,i))
     return "".join(result)
+def save_controls(title):
+    return '<section class="card"><h2>Your reading space</h2><button id="save-entry" data-title="'+esc(title)+'">Save to reading list</button><p><label for="private-note">Private reading note</label></p><textarea id="private-note" rows="3" placeholder="What did this make you think about?"></textarea><p><small>Saved only in this browser, not synced.</small></p></section>'
+
+def authors():
+    people=read(DATA/"author-directory.json")
+    cards=[]
+    for p in people:
+        link="/authors/"+p["id"]+"/"
+        local='<p><a href="/poetry/">Explore the local Ghalib collection</a></p>' if p["mode"]=="local_corpus" else '<p class="notice">External catalogue only. Full works have not been imported.</p>'
+        body='<h1>'+esc(p["name"])+'</h1><p class="urdu" lang="ur">'+esc(p["ur"])+'</p><h2 lang="hi">'+esc(p["hi"])+'</h2><p>'+esc(p["years"])+'</p><article>'+esc(p["about"])+'</article>'+local+'<p><a href="'+esc(safe_url(p["source"]))+'">Explore original source catalogue</a></p>'
+        write("authors/"+p["id"]+"/index.html",page(p["name"],body+save_controls(p["name"])))
+        cards.append('<article class="card" data-search="'+esc(" ".join([p["name"],p["hi"],p["ur"],p["about"]]))+'"><h3><a href="'+link+'">'+esc(p["name"])+'</a></h3><p lang="ur" dir="rtl">'+esc(p["ur"])+'</p><p>'+esc(p["years"])+'</p><small>'+esc(p["mode"].replace("_"," "))+'</small></article>')
+    write("authors/index.html",page("Poet directory",'<h1>Poet directory</h1><label>Search <input id="query" type="search"></label><p id="results"></p><div class="grid">'+''.join(cards)+'</div>'))
+    return cards
+
 def knowledge_sections():
     records=read(ROOT/"data/knowledge/entries.json")
     ids=set();counts=Counter();cards=[]
@@ -88,8 +112,9 @@ def knowledge_sections():
         related=[x for x in records if x["id"]!=r["id"] and (x["section"]==r["section"] or set(x["sources"])&set(r["sources"]))][:6]
         links="".join('<li><a href="/ideas/'+esc(x["id"])+'/">'+esc(x["title"])+'</a></li>' for x in related)
         body='<p><a href="/sections/'+str(r["section"])+'/">'+esc(name)+'</a> · Editorial draft</p><h1>'+esc(r["title"])+'</h1><h2 lang="hi">'+esc(r["hi_title"])+'</h2><article><h2>Understand the idea</h2><p>'+esc(r["description"])+'</p><h2 lang="hi">सरल हिंदी में</h2><p lang="hi">'+esc(r["hi"])+'</p><h2>Example or reflection</h2><p>'+esc(r["example"])+'</p></article><h2>Read further</h2><ul>'+refs+'</ul><h2>Related reading</h2><ul>'+links+'</ul>'
+        if r.get("quote"):body='<blockquote>'+esc(r["quote"])+'<p><small>'+esc(r.get("attribution"))+'</small></p></blockquote>'+body
         if r.get("kind")=="paraphrase_not_quote":body+='<p class="notice">Original paraphrase or thematic note, not a verified verbatim quotation.</p>'
-        write("ideas/"+r["id"]+"/index.html",page(r["title"],body))
+        write("ideas/"+r["id"]+"/index.html",page(r["title"],body+save_controls(r["title"])))
         search=" ".join(str(r.get(k,"")) for k in ["title","hi_title","description","hi","example"])+" "+name
         cards.append((r["section"],'<article class="card" data-search="'+esc(search)+'"><small>'+esc(name)+'</small><h3><a href="'+link+'">'+esc(r["title"])+'</a></h3><p lang="hi">'+esc(r["hi_title"])+'</p><p>'+esc(r["description"])+'</p></article>'))
     for n in range(2,len(SECTIONS)+1):
@@ -103,6 +128,7 @@ def build():
     OUT.mkdir(exist_ok=True)
     write("assets/site.css",CSS);write("assets/site.js",JS)
     knowledge_counts,knowledge_cards=knowledge_sections()
+    author_cards=authors()
     base=DATA/"generated"
     index=read(base/"index.json")
     coverage=read(base/"coverage.json")
@@ -153,7 +179,7 @@ def build():
         status="review" if needs_review else "annotated" if aligned else "pending"
         body='<p><a href="/poetry/">← Poetry library</a> · Mirza Ghalib · '+esc(kind)+'</p><h1 class="urdu" lang="ur">'+esc(title)+'</h1><p class="muted">Source record · '+esc(status)+' · '+esc(r.get("rights"))+'</p><article>'+("".join(reader) or '<p>No clean verse extracted yet.</p>')+'</article>'+interpretation
         body+='<h2>Source and attribution</h2><p>Javeria Masood / Urdu Mehfil; web edition by Saadat. '+('<a href="'+esc(source)+'">Original source edition</a>' if source else 'Source link unavailable')+'</p><details><summary>Raw source and textual notes</summary><pre>'+esc(r.get("raw_pollen"))+'</pre></details><aside class="meaning" id="meaning" hidden aria-live="polite"><button id="close-meaning" type="button">Close</button><h3 id="surface" lang="ur"></h3><small id="meaning-level"></small><p id="meaning-hi" lang="hi"></p><p id="meaning-en"></p></aside>'
-        write("poetry/"+rid+"/index.html",page(title,body))
+        write("poetry/"+rid+"/index.html",page(title,body+save_controls(title)))
         search=" ".join([title,entry["path"],kind,"Mirza Ghalib ग़ालिब غالب",*source_lines,*((a.get("hi") or []) if aligned else []),*((a.get("roman") or []) if aligned else []),*((a.get("themes") or []) if aligned else [])])
         cards.append('<article class="card" data-search="'+esc(search)+'" data-kind="'+esc(kind)+'" data-status="'+status+'"><a href="/poetry/'+rid+'/"><div class="urdu" lang="ur">'+esc(title)+'</div></a><small>'+esc(kind)+' · '+status+'</small></article>')
     options="".join('<option value="'+esc(k)+'">'+esc(k)+' ('+str(v)+')</option>' for k,v in sorted(types.items()))
@@ -165,7 +191,9 @@ def build():
     write("dictionary/index.html",page("Literary dictionary",'<h1>Literary dictionary</h1><p>General Urdu vocabulary candidates. Contextual meanings are shown separately in the reader.</p><label>Search <input id="query" type="search" placeholder="Urdu, Hindi or English"></label><p id="results"></p><table><thead><tr><th>Urdu</th><th>Hindi</th><th>English</th></tr></thead><tbody>'+''.join(rows)+'</tbody></table>'))
     sections='<div class="grid">'+''.join('<div class="card">'+('<a href="/poetry/">'+esc(s)+'</a><p>'+str(len(index))+' source records</p>' if i==0 else '<a href="/sections/'+str(i+1)+'/">'+esc(s)+'</a><p>'+str(knowledge_counts[i+1])+' editorial entries</p>')+'</div>' for i,s in enumerate(SECTIONS))+'</div>'
     stats=[(len(index),"Literary source records"),(len(dictionary),"Dictionary entries (draft)"),(annotated,"Aligned annotation overlays"),(review,"Records requiring markup review"),(sum(knowledge_counts.values()),"Knowledge entries (draft)")]
-    write("index.html",page("An Archive of Human Thought",'<p class="muted">Literature · Wisdom · Ideas</p><h1>An Archive of Human Thought.</h1><p>Explore literature and the ideas that shape the way we understand the world.</p><p><a href="/poetry/">Explore the poetry library →</a> · <a href="/dictionary/">Open dictionary</a></p><div class="grid">'+''.join('<div class="card"><div class="stat">'+str(n)+'</div>'+esc(label)+'</div>' for n,label in stats)+'</div><h2>Explore the archive</h2>'+sections))
+    write("index.html",page("An Archive of Human Thought",'<p class="muted">Literature · Wisdom · Ideas</p><h1>An Archive of Human Thought.</h1><p>Explore literature and the ideas that shape the way we understand the world.</p><p><a class="primary" href="/search/">Explore the archive →</a> <a href="/poetry/">Read poetry</a> · <a href="/dictionary/">Open dictionary</a></p><div class="feature"><div><small>FEATURED IDEA</small><h2>What would change your mind?</h2><p>Discover the art of questioning your own assumptions.</p><a href="/ideas/what-would-change/">Explore the question</a></div><div><small>FEATURED POET</small><h2>Mirza Ghalib</h2><p>Explore the language of desire, longing and existence.</p><a href="/authors/mirza-ghalib/">Meet the poet</a></div></div><div class="grid">'+''.join('<div class="card"><div class="stat">'+str(n)+'</div>'+esc(label)+'</div>' for n,label in stats)+'</div><h2>Explore the archive</h2>'+sections))
+    write("search/index.html",page("Universal search",'<h1>Search AirArchives</h1><p>Search indexed poetry, poets and intellectual entries in their available languages.</p><label>Search <input id="query" type="search" placeholder="Desire, Ghalib, philosophy, عشق"></label><p id="results" aria-live="polite"></p><div class="grid">'+''.join(author_cards+[c for _,c in knowledge_cards]+cards)+'</div>'))
+    write("saved/index.html",page("My reading list",'<h1>My reading list</h1><p>Bookmarks and notes are stored locally on this device.</p><div id="saved-list"></div>'))
     write("about/index.html",page("About",'<h1>About AirArchives</h1><p>A data-first archive of human thought. The initial collection uses the CC0 Ghalib web edition. The original edition, variants and draft annotation status are preserved. Contemporary copyrighted texts require permission.</p><p><a href="https://github.com/akggautamasar/AirxArchives">Source repository</a> · <a href="https://github.com/saadatm/ghalib">Ghalib source edition</a></p>'))
     print(json.dumps({"source_records":len(index),"dictionary_entries":len(dictionary),"aligned_overlays":annotated,"markup_review":review,"forms":dict(types)},ensure_ascii=False))
 if __name__=="__main__":
