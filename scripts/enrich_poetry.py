@@ -12,15 +12,8 @@ FIELDS=("hi","roman","english_lines")
 SUMMARIES=("translation_hi","translation_en","interpretation_hi","interpretation_en")
 def read(p): return json.loads(p.read_text(encoding="utf-8"))
 def blocks_for(record, overlay=None):
-    blocks=record.get("blocks",[])
-    if overlay and overlay.get("extraction"):
-        if record["id"]!="ghalib-716bfd13c454667f" or overlay.get("source_blob_sha")!=record.get("source_blob_sha"):
-            raise ValueError("Unapproved extraction")
-        raw=blocks[0]["raw_block"]; marker=" ◊ح{میری}"
-        if raw.count(marker)!=1: raise ValueError("Source markup changed")
-        clean=raw.replace(marker,"").strip()
-        if any(c in clean for c in "◊{}"): raise ValueError("Unresolved markup")
-        blocks=[{"stanzas":[[l.strip() for l in g.splitlines() if l.strip()] for g in re.split(r"\n\s*\n",clean)]}]
+    from poetry_source import recover_blocks
+    blocks=recover_blocks(record)
     if not blocks or any(not b.get("stanzas") or b.get("status")=="needs_markup_review" for b in blocks):
         raise ValueError("Source markup requires editorial review")
     return blocks
