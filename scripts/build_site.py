@@ -148,16 +148,8 @@ def build():
         a=overlays.get(rid,{})
         title=r.get("title_ur") or entry["path"]
         kind=r.get("type","other");types[kind]+=1
-        blocks=r.get("blocks",[])
-        if a.get("extraction"):
-            if a.get("source_blob_sha")!=r.get("source_blob_sha") or rid!="ghalib-716bfd13c454667f":raise ValueError("Unapproved extraction")
-            raw=blocks[0]["raw_block"]
-            marker=" ◊ح{میری}"
-            if raw.count(marker)!=1:raise ValueError("Source markup changed")
-            clean=raw.replace(marker,"").strip()
-            if any(c in clean for c in "◊{}"):raise ValueError("Unresolved markup")
-            stanzas=[[line.strip() for line in group.splitlines() if line.strip()] for group in re.split(r"\n\s*\n",clean)]
-            blocks=[{"type":"ghazal","status":"parsed_unreviewed","stanzas":stanzas}]
+        from poetry_source import recover_blocks
+        blocks=recover_blocks(r)
         needs_review=not blocks or any(b.get("status")=="needs_markup_review" for b in blocks)
         if needs_review:review+=1
         # Overlay text must match parsed source in sequence before translations are displayed.
