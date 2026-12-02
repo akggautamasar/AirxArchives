@@ -1,0 +1,560 @@
+[
+  {
+    "id": "ghalib-b45ae9953f6e8748",
+    "hi": [
+      "घर में था क्या कि तिरा ग़म उसे ग़ारत करता",
+      "वो जो रखते थे हम इक हसरत-ए-तामीर, सो है"
+    ],
+    "roman": [
+      "Ghar mein tha kya ki tira gham use ghaarat karta",
+      "Vo jo rakhte the ham ik hasrat-e-taameer, so hai"
+    ],
+    "english_lines": [
+      "What was there in the house for your grief to lay waste?",
+      "That longing to build it which I once cherished still remains."
+    ],
+    "translation_hi": "घर में ऐसा क्या था जिसे तुम्हारा ग़म उजाड़ देता? घर बनाने की जो अधूरी अभिलाषा थी, वही अब भी बची हुई है।",
+    "translation_en": "The house had nothing for grief to destroy except the still-surviving desire to build it.",
+    "interpretation_hi": "घर और निर्माण की छवि से कवि अभाव के बीच बची हुई इच्छा का चित्र खींचता है।",
+    "interpretation_en": "The speaker contrasts the absence of possessions with the persistence of an unfulfilled aspiration.",
+    "themes": [
+      "loss",
+      "desire",
+      "home"
+    ],
+    "record_id": "ghalib-b45ae9953f6e8748",
+    "urdu": [
+      "گھر میں تھا کیا کہ ترا غم اسے غارت کرتا",
+      "وہ جو رکھتے تھے ہم اک حسرتِ تعمیر، سو ہے"
+    ],
+    "review_status": "draft",
+    "tokens": [
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 0,
+        "surface": "گھر",
+        "meaning_hi": "घर",
+        "meaning_en": "house"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 1,
+        "surface": "میں",
+        "meaning_hi": "में",
+        "meaning_en": "in"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 2,
+        "surface": "تھا",
+        "meaning_hi": "था",
+        "meaning_en": "was"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 3,
+        "surface": "کیا",
+        "meaning_hi": "क्या",
+        "meaning_en": "what"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 4,
+        "surface": "کہ",
+        "meaning_hi": "कि",
+        "meaning_en": "that"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 5,
+        "surface": "ترا",
+        "meaning_hi": "तेरा",
+        "meaning_en": "your"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 6,
+        "surface": "غم",
+        "meaning_hi": "दुःख",
+        "meaning_en": "grief"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 7,
+        "surface": "اسے",
+        "meaning_hi": "उसे",
+        "meaning_en": "it"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 8,
+        "surface": "غارت",
+        "meaning_hi": "नष्ट",
+        "meaning_en": "destroyed"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 9,
+        "surface": "کرتا",
+        "meaning_hi": "करता",
+        "meaning_en": "would do"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 0,
+        "surface": "وہ",
+        "meaning_hi": "वह",
+        "meaning_en": "that"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 1,
+        "surface": "جو",
+        "meaning_hi": "जो",
+        "meaning_en": "which"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 2,
+        "surface": "رکھتے",
+        "meaning_hi": "रखते",
+        "meaning_en": "cherished"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 3,
+        "surface": "تھے",
+        "meaning_hi": "थे",
+        "meaning_en": "used to"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 4,
+        "surface": "ہم",
+        "meaning_hi": "हम",
+        "meaning_en": "I"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 5,
+        "surface": "اک",
+        "meaning_hi": "एक",
+        "meaning_en": "one"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 6,
+        "surface": "حسرتِ",
+        "meaning_hi": "अधूरी इच्छा",
+        "meaning_en": "longing"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 7,
+        "surface": "تعمیر",
+        "meaning_hi": "निर्माण",
+        "meaning_en": "building"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 8,
+        "surface": "سو",
+        "meaning_hi": "वही",
+        "meaning_en": "that very thing"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 9,
+        "surface": "ہے",
+        "meaning_hi": "है",
+        "meaning_en": "remains"
+      }
+    ]
+  },
+  {
+    "id": "ghalib-32cd177092139d56",
+    "hi": [
+      "मुझ को दियार-ए-ग़ैर में मारा, वतन से दूर",
+      "रख ली मिरे ख़ुदा ने मिरी बेकसी की शर्म",
+      "वो हल्क़ा-हा-ए-ज़ुल्फ़, कमीं में हैं ऐ ख़ुदा",
+      "रख लीजो मेरे दावा-ए-वारस्तगी की शर्म"
+    ],
+    "roman": [
+      "Mujh ko diyaar-e-ghair mein maara, vatan se door",
+      "Rakh li mire Khuda ne miri bekasi ki sharm",
+      "Vo halqa-haa-e-zulf, kameen mein hain ai Khuda",
+      "Rakh lijo mere daava-e-vaarastagi ki sharm"
+    ],
+    "english_lines": [
+      "I was killed in a foreign land, far from home;",
+      "My God preserved the dignity of my helplessness.",
+      "Those rings of hair lie in ambush, O God;",
+      "Preserve the honour of my claim to detachment."
+    ],
+    "translation_hi": "परदेश में, अपने वतन से दूर, मुझे मार डाला गया; ईश्वर ने मेरी असहायता की लाज रख ली। प्रिय की लटों के फंदे घात में हैं; हे ईश्वर, मेरे वैराग्य के दावे की लाज रख लेना।",
+    "translation_en": "In exile the speaker finds a paradoxical preservation of dignity; confronted with the beloved's allure, he asks God to preserve his claim to detachment.",
+    "interpretation_hi": "पहले शेर में बेबसी और लाज का विरोधाभास है; दूसरे में ज़ुल्फ़ों के फंदे वैराग्य के दावे को चुनौती देते हैं।",
+    "interpretation_en": "The two couplets contrast vulnerability with dignity, and professed freedom with the attraction that threatens it.",
+    "themes": [
+      "exile",
+      "dignity",
+      "detachment"
+    ],
+    "record_id": "ghalib-32cd177092139d56",
+    "urdu": [
+      "مجھ کو دیارِ غیر میں مارا، وطن سے دور",
+      "رکھ لی مرے خدا نے مری بےکسی کی شرم",
+      "وہ حلقۂ ہائے زلف، کمیں میں ہیں اے خدا",
+      "رکھ لیجو میرے دعویٔ وارستگی کی شرم"
+    ],
+    "review_status": "draft",
+    "tokens": [
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 0,
+        "surface": "مجھ",
+        "meaning_hi": "मुझ",
+        "meaning_en": "me"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 1,
+        "surface": "کو",
+        "meaning_hi": "को",
+        "meaning_en": "object marker"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 2,
+        "surface": "دیارِ",
+        "meaning_hi": "देश",
+        "meaning_en": "land"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 3,
+        "surface": "غیر",
+        "meaning_hi": "पराया",
+        "meaning_en": "foreign"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 4,
+        "surface": "میں",
+        "meaning_hi": "में",
+        "meaning_en": "in"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 5,
+        "surface": "مارا",
+        "meaning_hi": "मारा",
+        "meaning_en": "killed"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 6,
+        "surface": "وطن",
+        "meaning_hi": "वतन",
+        "meaning_en": "homeland"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 7,
+        "surface": "سے",
+        "meaning_hi": "से",
+        "meaning_en": "from"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 8,
+        "surface": "دور",
+        "meaning_hi": "दूर",
+        "meaning_en": "far"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 0,
+        "surface": "رکھ",
+        "meaning_hi": "रख",
+        "meaning_en": "preserve"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 1,
+        "surface": "لی",
+        "meaning_hi": "ली",
+        "meaning_en": "did"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 2,
+        "surface": "مرے",
+        "meaning_hi": "मेरे",
+        "meaning_en": "my"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 3,
+        "surface": "خدا",
+        "meaning_hi": "ईश्वर",
+        "meaning_en": "God"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 4,
+        "surface": "نے",
+        "meaning_hi": "ने",
+        "meaning_en": "ergative marker"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 5,
+        "surface": "مری",
+        "meaning_hi": "मेरी",
+        "meaning_en": "my"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 6,
+        "surface": "بےکسی",
+        "meaning_hi": "असहायता",
+        "meaning_en": "helplessness"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 7,
+        "surface": "کی",
+        "meaning_hi": "की",
+        "meaning_en": "of"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 8,
+        "surface": "شرم",
+        "meaning_hi": "लाज",
+        "meaning_en": "honour"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 0,
+        "token": 0,
+        "surface": "وہ",
+        "meaning_hi": "वह",
+        "meaning_en": "those"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 0,
+        "token": 1,
+        "surface": "حلقۂ",
+        "meaning_hi": "घेरा",
+        "meaning_en": "ring"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 0,
+        "token": 2,
+        "surface": "ہائے",
+        "meaning_hi": "बहुवचन चिह्न",
+        "meaning_en": "plural marker"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 0,
+        "token": 3,
+        "surface": "زلف",
+        "meaning_hi": "केश",
+        "meaning_en": "hair"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 0,
+        "token": 4,
+        "surface": "کمیں",
+        "meaning_hi": "घात",
+        "meaning_en": "ambush"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 0,
+        "token": 5,
+        "surface": "میں",
+        "meaning_hi": "में",
+        "meaning_en": "in"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 0,
+        "token": 6,
+        "surface": "ہیں",
+        "meaning_hi": "हैं",
+        "meaning_en": "are"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 0,
+        "token": 7,
+        "surface": "اے",
+        "meaning_hi": "हे",
+        "meaning_en": "O"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 0,
+        "token": 8,
+        "surface": "خدا",
+        "meaning_hi": "ईश्वर",
+        "meaning_en": "God"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 1,
+        "token": 0,
+        "surface": "رکھ",
+        "meaning_hi": "रख",
+        "meaning_en": "preserve"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 1,
+        "token": 1,
+        "surface": "لیجو",
+        "meaning_hi": "लीजिए",
+        "meaning_en": "please do"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 1,
+        "token": 2,
+        "surface": "میرے",
+        "meaning_hi": "मेरे",
+        "meaning_en": "my"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 1,
+        "token": 3,
+        "surface": "دعویٔ",
+        "meaning_hi": "दावा",
+        "meaning_en": "claim"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 1,
+        "token": 4,
+        "surface": "وارستگی",
+        "meaning_hi": "वैराग्य",
+        "meaning_en": "detachment"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 1,
+        "token": 5,
+        "surface": "کی",
+        "meaning_hi": "की",
+        "meaning_en": "of"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 1,
+        "token": 6,
+        "surface": "شرم",
+        "meaning_hi": "लाज",
+        "meaning_en": "honour"
+      }
+    ]
+  }
+]
