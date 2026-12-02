@@ -30,3 +30,11 @@
 
 - Added complete source-edition annotations for Dil-e-Nadaan (144 tokens), Aah Ko Chahiye (141), Koi Ummeed Bar Nahin Aati (123), Na Tha Kuch To Khuda Tha (70), and Dil Hi To Hai Na Sang-o-Khisht (176). Each includes original Urdu, Devanagari, Roman Urdu, line-by-line English, contextual Hindi and English word meanings, and bilingual interpretations. Editorial drafts, not human-reviewed.
 - Expected cumulative total: 14 enriched source records and 1,016 contextual word occurrences, subject to latest CI validation. Remaining corpus is not complete. All translations generated directly in chat; no external model or API used.
+
+## Licensed lexical bulk import
+
+- Imported actual corpus-matched Kaikki/English Wiktionary data under CC BY-SA 4.0, with source-page attribution and source digest. 1,887 normalized entries, 2,440 matched source rows. Corpus after conservative markup recovery: 61,484 parsed word occurrences, 6,099 distinct normalized words. Combined seed and open dictionary provide 45,707 English candidate occurrences versus seed alone 33,676. Open dictionary Devanagari spelling candidates cover 40,671 occurrences, Roman candidates 42,591. Neither spelling is a Hindi definition or a verified line transliteration.
+- Reused 1,016 earlier contextual glosses as separately identified candidates for 439 distinct words, 301 not previously in the seed. Actual source occurrences preserved; new-context validation pending.
+- Reader displays general dictionary suggestions and optional clearly labeled dictionary-based script previews for unfinished poetry; unresolved words remain in Urdu in brackets. Fully enriched draft count remains 14. No new whole-work English translations were imported; third-party modern translations have not been cleared for reuse.
+- Urdu Samajh composite dictionary not imported: its Platts digitization source links to CC BY-NC-ND 2.0; avoid incompatible derivatives. Divan-data candidate for future expansion, per-record rights and edition review required. Research reference: Frances Pritchett, A Desertful of Roses (https://franpritchett.com/00ghalib/), no bulk import without permission.
+- Import action: https://github.com/akggautamasar/AirxArchives/actions/runs/46931245440 . Latest validation: https://github.com/akggautamasar/AirxArchives/actions/runs/46931537319 . No external AI API used.
