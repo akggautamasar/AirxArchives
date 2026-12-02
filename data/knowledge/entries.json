@@ -572,5 +572,35 @@
     ],
     "status": "editorial_draft",
     "kind": "original_explainer"
+  },
+  {
+    "section": 2,
+    "id": "epictetus-power",
+    "title": "What is within our power",
+    "hi_title": "हमारे नियंत्रण में क्या है?",
+    "quote": "There are things which are within our power, and there are things which are beyond our power.",
+    "attribution": "Epictetus, Enchiridion I, translated by Thomas Wentworth Higginson",
+    "description": "The opening distinction of the Stoic manual separates our choices and judgments from circumstances that are not wholly ours to determine.",
+    "hi": "कुछ बातें हमारे नियंत्रण में हैं और कुछ नहीं। अपनी ऊर्जा उन चुनावों पर केंद्रित करें जिन पर आपका प्रभाव है।",
+    "example": "You can prepare for an interview, but cannot decide the hiring outcome.",
+    "sources": [
+      "https://www.gutenberg.org/files/45109/45109-h/45109-h.htm"
+    ],
+    "status": "source_wording_checked_editorial_draft",
+    "kind": "historical_translation_quote"
+  },
+  {
+    "section": 9,
+    "id": "enchiridion",
+    "title": "The Enchiridion",
+    "hi_title": "एपिक्टेटस की जीवन-पुस्तिका",
+    "description": "A compact manual of Stoic practice compiled by Arrian from the teaching of Epictetus. The linked edition is a historical English translation by Thomas Wentworth Higginson.",
+    "hi": "स्टोइक जीवन-दर्शन की संक्षिप्त पुस्तिका जिसमें अपने निर्णयों और कर्मों पर ध्यान देने की शिक्षा है।",
+    "example": "While reading, distinguish an ethical principle from an instruction specific to the ancient world.",
+    "sources": [
+      "https://www.gutenberg.org/ebooks/45109"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
   }
 ]
