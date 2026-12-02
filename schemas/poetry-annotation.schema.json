@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "record_id",
+    "review_status",
+    "tokens"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string"
+    },
+    "review_status": {
+      "enum": [
+        "draft",
+        "reviewed"
+      ]
+    },
+    "translation_hi": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "translation_en": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "transliteration_hi": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "transliteration_roman": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "interpretation_hi": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "interpretation_en": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "tokens": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "block",
+          "stanza",
+          "line",
+          "token",
+          "surface",
+          "meaning_hi",
+          "meaning_en"
+        ],
+        "properties": {
+          "block": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "stanza": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "line": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "token": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "surface": {
+            "type": "string"
+          },
+          "meaning_hi": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "meaning_en": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

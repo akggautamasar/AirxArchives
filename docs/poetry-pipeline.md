@@ -1,0 +1,5 @@
+# Poetry collection pipeline
+
+Run `python3 scripts/import_ghalib.py` with Python 3.10+ and Git. The script clones the explicitly CC0 Ghalib web edition at the pinned commit, verifies each catalogue blob SHA, preserves raw Pollen, extracts plain verse blocks, and creates a generated index and coverage report. Complex markup is retained and flagged for review. Catalogue paths are not necessarily distinct poems; variant editions remain separate. The 131 original bilingual lexical entries are draft candidates, not contextual meanings. Missing word meanings and translations are null, never fabricated. Keep editor-reviewed annotations separate from generated data so reruns preserve them.
+
+Source edition: Javeria Masood / Urdu Mehfil, web edition by Saadat. https://github.com/saadatm/ghalib (CC0 content, MIT code). Dictionary candidate: https://kaikki.org/dictionary/Urdu/index.html (Wiktionary-derived, respect CC BY-SA). Platts dictionary: https://dsal.uchicago.edu/dictionaries/platts/ (check digital edition license). Modern copyrighted texts require permission before full-text import.
