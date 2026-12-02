@@ -55,24 +55,24 @@ def meaning_word(surface, a, overlay):
     else:
         hi,en,level="","","none"
     return '<button type="button" class="word" data-hi="'+esc(hi)+'" data-en="'+esc(en)+'" data-level="'+level+'">'+esc(surface)+'</button>'
-def tokenize_line(line, annotations, overlay, b,s,l):
-    # Preserve original punctuation and spaces; only annotate exact aligned tokens.
-    chunks=re.split(r"(\s+)",line)
-    result=[]; i=0
-    for chunk in chunks:
-        if not chunk or chunk.isspace():
-            result.append(esc(chunk)); continue
-        # Source tokens strip punctuation; preserve it separately for display.
-        m=re.match(r"^([^\w\u0600-\u06ff]*)(.*?)([^\w\u0600-\u06ff]*|[،؛؟]+)$",chunk)
-        prefix,core,suffix=m.groups() if m else ("",chunk,"")
-        core2=core.strip("،؛؟!.,:()[]«»")
-        if not core2:
-            result.append(esc(chunk));continue
-        if core2!=core:
-            pos=core.find(core2);prefix+=core[:pos];suffix=core[pos+len(core2):]+suffix;core=core2
-        key=(s,l,i)
-        result.extend([esc(prefix),meaning_word(core,annotations.get(key),overlay.get((b,s,l,i))),esc(suffix)])
-        i+=1
+def tokenize_line(line, annotations, overlay, b,s,l,dictionary):
+    # Match the importer's Unicode tokenizer exactly and retain punctuation.
+    from import_ghalib import norm
+    result=[]; word=""; i=0
+    def emit(surface, index):
+        a=annotations.get((s,l,index))
+        candidate=dictionary.get(norm(surface))
+        if candidate and (not a or not a.get("contextual_hi")):
+            a=dict(a or {},surface=surface,dictionary_candidates=candidate)
+        return meaning_word(surface,a,overlay.get((b,s,l,index)))
+    for c in line:
+        if unicodedata.category(c)[0] in "LMN" or c=="\u200c":
+            word+=c
+        else:
+            if word:
+                result.append(emit(word,i));i+=1;word=""
+            result.append(esc(c))
+    if word:result.append(emit(word,i))
     return "".join(result)
 def build():
     OUT.mkdir(exist_ok=True)
@@ -111,7 +111,7 @@ def build():
             for si,stanza in enumerate(b.get("stanzas",[])):
                 reader.append('<div class="stanza">')
                 for li,line in enumerate(stanza):
-                    reader.append('<div class="urdu" lang="ur" dir="rtl">'+tokenize_line(line,lookup,overlay,bi,si,li)+'</div>')
+                    reader.append('<div class="urdu" lang="ur" dir="rtl">'+tokenize_line(line,lookup,overlay,bi,si,li,dictionary)+'</div>')
                     if aligned:
                         for field,lang in [("hi","hi"),("roman","en")]:
                             lines=a.get(field) or []
