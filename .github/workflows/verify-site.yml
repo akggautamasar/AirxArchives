@@ -53,3 +53,19 @@ jobs:
           print('Verified knowledge entries:',len(entries))
           PY
           node --check dist/assets/site.js
+      - name: Verify complete multilingual poetry
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path('dist/poetry/coverage.json')
+          d=json.loads(p.read_text())
+          complete=[x for x in d['entries'] if x['complete_draft']]
+          assert len(complete)>=7,complete
+          assert all(x['expected_words']==x['contextual_words'] for x in complete)
+          for x in complete:
+              h=(p.parent/x['id']/'index.html').read_text()
+              for script in ('hi','roman','english_lines','ur'):
+                  assert 'data-script="'+script+'"' in h,(x['id'],script)
+          print('Complete drafts:',len(complete),'words:',sum(x['contextual_words'] for x in complete))
+          PY
