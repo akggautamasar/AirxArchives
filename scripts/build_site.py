@@ -28,7 +28,7 @@ function norm(s){return s.normalize('NFKC').replace(/[\\u064b-\\u065f\\u0670\\u0
 const q=$('#query'),kind=$('#kind'),status=$('#status'),items=[...document.querySelectorAll('[data-search]')];
 function filter(){let n=0;for(const el of items){let ok=(!q||norm(el.dataset.search).includes(norm(q.value)))&&(!kind||!kind.value||el.dataset.kind===kind.value)&&(!status||!status.value||el.dataset.status===status.value);el.hidden=!ok;if(ok)n++}if($('#results'))$('#results').textContent=n+' results'}
 if(q){q.addEventListener('input',filter);if(kind)kind.addEventListener('change',filter);if(status)status.addEventListener('change',filter);filter()}
-document.addEventListener('click',e=>{const w=e.target.closest('.word');if(!w)return;const panel=$('#meaning');panel.hidden=false;$('#surface').textContent=w.textContent;$('#meaning-hi').textContent=w.dataset.hi||'अर्थ उपलब्ध नहीं';$('#meaning-en').textContent=w.dataset.en||'Meaning not yet available';$('#meaning-level').textContent=w.dataset.level==='context'?'Contextual annotation (draft, unless reviewed)':w.dataset.level==='candidate'?'General dictionary candidate — not a contextual interpretation':'Pending annotation';});
+document.addEventListener('click',e=>{const w=e.target.closest('.word');if(!w)return;const panel=$('#meaning');panel.hidden=false;$('#surface').textContent=w.textContent;$('#word-spelling').textContent=[w.dataset.dev,w.dataset.roman].filter(Boolean).join(' · ');$('#meaning-hi').textContent=w.dataset.hi||'अर्थ उपलब्ध नहीं';$('#meaning-en').textContent=w.dataset.en||'Meaning not yet available';$('#meaning-level').textContent=w.dataset.level==='context'?'Contextual annotation (draft, unless reviewed)':w.dataset.level==='candidate'?'General dictionary candidate — not a contextual interpretation':'Pending annotation';});
 if($('#close-meaning'))$('#close-meaning').addEventListener('click',()=>$('#meaning').hidden=true);
 if($('#random'))$('#random').addEventListener('click',()=>{const a=items.filter(x=>!x.hidden).map(x=>x.querySelector('a')).filter(Boolean);if(a.length)location.href=a[Math.floor(Math.random()*a.length)].href});
 
@@ -65,7 +65,11 @@ def meaning_word(surface, a, overlay):
             hi,en,level=d.get("hi"),d.get("en"),"candidate" if d else "none"
     else:
         hi,en,level="","","none"
-    return '<button type="button" class="word" data-hi="'+esc(hi)+'" data-en="'+esc(en)+'" data-level="'+level+'">'+esc(surface)+'</button>'
+    lex=(a or {}).get("dictionary_candidates") or {}
+    forms=lex.get("lexical",{})
+    dev=" / ".join(forms.get("devanagari",[])[:3])
+    roman=" / ".join(forms.get("roman",[])[:3])
+    return '<button type="button" class="word" data-dev="'+esc(dev)+'" data-roman="'+esc(roman)+'" data-hi="'+esc(hi)+'" data-en="'+esc(en)+'" data-level="'+level+'">'+esc(surface)+'</button>'
 def tokenize_line(line, annotations, overlay, b,s,l,dictionary):
     # Match the importer's Unicode tokenizer exactly and retain punctuation.
     from import_ghalib import norm
@@ -135,6 +139,12 @@ def build():
     index=read(base/"index.json")
     coverage=read(base/"coverage.json")
     dictionary=read(DATA/"dictionary/seed.json")
+    lexical_file=DATA/"dictionary/wiktionary-candidates.json"
+    lexical=read(lexical_file).get("entries",{}) if lexical_file.exists() else {}
+    for word,item in lexical.items():
+        d=dictionary.setdefault(word,{"hi":"","en":"","status":"open_dictionary_candidate"})
+        d["lexical"]=item
+        if not d.get("en"):d["en"]="; ".join(item["english_senses"][:5])
     overlays={}
     for f in sorted((DATA/"annotations").glob("*.json")):
         for a in read(f):
@@ -196,7 +206,7 @@ def build():
                     rows_meaning.append('<tr><td>'+str(k[1]+1)+'.'+str(k[2]+1)+'</td><td lang="ur" dir="rtl">'+esc(t["surface"])+'</td><td lang="hi">'+esc(t.get("meaning_hi"))+'</td><td>'+esc(t.get("meaning_en"))+'</td></tr>')
             word_table='<details open><summary>Every annotated word · Hindi and English</summary><div class="table-scroll"><table><thead><tr><th>Verse.line</th><th>Urdu</th><th>Hindi</th><th>English</th></tr></thead><tbody>'+''.join(rows_meaning)+'</tbody></table></div></details>'
         body='<p><a href="/poetry/">← Poetry library</a> · Mirza Ghalib · '+esc(kind)+'</p><h1 class="urdu" lang="ur">'+esc(title)+'</h1><p class="muted">Source record · '+esc(status)+' · '+esc(r.get("rights"))+'</p>'+controls+'<article>'+("".join(reader) or '<p>No clean verse extracted yet.</p>')+'</article>'+interpretation+word_table
-        body+='<h2>Source and attribution</h2><p>Javeria Masood / Urdu Mehfil; web edition by Saadat. '+('<a href="'+esc(source)+'">Original source edition</a>' if source else 'Source link unavailable')+'</p><details><summary>Raw source and textual notes</summary><pre>'+esc(r.get("raw_pollen"))+'</pre></details><aside class="meaning" id="meaning" hidden aria-live="polite"><button id="close-meaning" type="button">Close</button><h3 id="surface" lang="ur"></h3><small id="meaning-level"></small><p id="meaning-hi" lang="hi"></p><p id="meaning-en"></p></aside>'
+        body+='<h2>Source and attribution</h2><p>Lexical suggestions where available: English Wiktionary contributors, via Kaikki/wiktextract; <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. <a href="/dictionary/">Dictionary details</a>.</p><p>Javeria Masood / Urdu Mehfil; web edition by Saadat. '+('<a href="'+esc(source)+'">Original source edition</a>' if source else 'Source link unavailable')+'</p><details><summary>Raw source and textual notes</summary><pre>'+esc(r.get("raw_pollen"))+'</pre></details><aside class="meaning" id="meaning" hidden aria-live="polite"><button id="close-meaning" type="button">Close</button><h3 id="surface" lang="ur"></h3><p id="word-spelling"></p><small id="meaning-level"></small><p id="meaning-hi" lang="hi"></p><p id="meaning-en"></p></aside>'
         write("poetry/"+rid+"/index.html",page(title,body+save_controls(title)))
         search=" ".join([title,entry["path"],kind,"Mirza Ghalib ग़ालिब غالب",*source_lines,*((a.get("hi") or []) if aligned else []),*((a.get("roman") or []) if aligned else []),*((a.get("english_lines") or []) if aligned else []),*((a.get("themes") or []) if aligned else [])])
         cards.append('<article class="card" data-search="'+esc(search)+'" data-kind="'+esc(kind)+'" data-status="'+status+'"><a href="/poetry/'+rid+'/"><div class="urdu" lang="ur">'+esc(title)+'</div></a><small>'+esc(kind)+' · '+status+'</small></article>')
@@ -206,8 +216,12 @@ def build():
     write("poetry/index.html",page("Poetry & Literature",body))
     rows=[]
     for word,d in sorted(dictionary.items()):
-        rows.append('<tr data-search="'+esc(" ".join([word,d.get("hi",""),d.get("en","")]))+'"><td lang="ur" dir="rtl">'+esc(word)+'</td><td lang="hi">'+esc(d.get("hi"))+'</td><td>'+esc(d.get("en"))+'</td></tr>')
-    write("dictionary/index.html",page("Literary dictionary",'<h1>Literary dictionary</h1><p>General Urdu vocabulary candidates. Contextual meanings are shown separately in the reader.</p><label>Search <input id="query" type="search" placeholder="Urdu, Hindi or English"></label><p id="results"></p><table><thead><tr><th>Urdu</th><th>Hindi</th><th>English</th></tr></thead><tbody>'+''.join(rows)+'</tbody></table>'))
+        lex=d.get("lexical",{})
+        devanagari=" / ".join(lex.get("devanagari",[])[:3])
+        roman=" / ".join(lex.get("roman",[])[:3])
+        refs=" ".join('<a href="'+esc(u)+'">Wiktionary</a>' for u in lex.get("source_pages",[])[:2] if safe_url(u))
+        rows.append('<tr data-search="'+esc(" ".join([word,d.get("hi",""),d.get("en",""),devanagari,roman]))+'"><td lang="ur" dir="rtl">'+esc(word)+'</td><td>'+esc(devanagari)+'</td><td>'+esc(roman)+'</td><td lang="hi">'+esc(d.get("hi") or "—")+'</td><td>'+esc(d.get("en"))+'</td><td>'+refs+'</td></tr>')
+    write("dictionary/index.html",page("Literary dictionary",'<h1>Literary dictionary</h1><p>General lexical candidates; not contextual meanings. Devanagari spellings and Roman forms are not Hindi definitions.</p><p>Wiktionary contributors via Kaikki/wiktextract (Tatu Ylonen), selected and normalized for AirArchives; <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. <a href="https://kaikki.org/dictionary/Urdu/">Source data</a>.</p><label>Search <input id="query" type="search" placeholder="Urdu, Hindi, Roman or English"></label><p id="results"></p><div class="table-scroll"><table><thead><tr><th>Urdu</th><th>Devanagari</th><th>Roman</th><th>Hindi meaning</th><th>English meaning</th><th>Source</th></tr></thead><tbody>'+''.join(rows)+'</tbody></table></div>'))
     sections='<div class="grid">'+''.join('<div class="card">'+('<a href="/poetry/">'+esc(s)+'</a><p>'+str(len(index))+' source records</p>' if i==0 else '<a href="/sections/'+str(i+1)+'/">'+esc(s)+'</a><p>'+str(knowledge_counts[i+1])+' editorial entries</p>')+'</div>' for i,s in enumerate(SECTIONS))+'</div>'
     stats=[(len(index),"Literary source records"),(len(dictionary),"Dictionary entries (draft)"),(completed,"Fully enriched poetry drafts"),(annotated,"Aligned annotation overlays"),(review,"Records requiring markup review"),(sum(knowledge_counts.values()),"Knowledge entries (draft)")]
     write("index.html",page("An Archive of Human Thought",'<p class="muted">Literature · Wisdom · Ideas</p><h1>An Archive of Human Thought.</h1><p>Explore literature and the ideas that shape the way we understand the world.</p><p><a class="primary" href="/search/">Explore the archive →</a> <a href="/poetry/">Read poetry</a> · <a href="/dictionary/">Open dictionary</a></p><div class="feature"><div><small>FEATURED IDEA</small><h2>What would change your mind?</h2><p>Discover the art of questioning your own assumptions.</p><a href="/ideas/what-would-change/">Explore the question</a></div><div><small>FEATURED POET</small><h2>Mirza Ghalib</h2><p>Explore the language of desire, longing and existence.</p><a href="/authors/mirza-ghalib/">Meet the poet</a></div></div><div class="grid">'+''.join('<div class="card"><div class="stat">'+str(n)+'</div>'+esc(label)+'</div>' for n,label in stats)+'</div><h2>Explore the archive</h2>'+sections))
