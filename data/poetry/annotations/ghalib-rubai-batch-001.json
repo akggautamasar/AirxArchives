@@ -1,0 +1,584 @@
+[
+  {
+    "id": "ghalib-c72354c046f5f992",
+    "urdu": [
+      "آتش بازی ہے جیسے شغلِ اطفال",
+      "ہے سوزِ جگر کا بھی اسی طور کا حال",
+      "تھا مُوجدِ عشق بھی قیامت کوئی",
+      "لڑکوں کے لیے گیا ہے کیا کھیل نکال!"
+    ],
+    "hi": [
+      "आतिश-बाज़ी है जैसे शुग़्ल-ए-अतफ़ाल",
+      "है सोज़-ए-जिगर का भी इसी तौर का हाल",
+      "था मूजिद-ए-इश्क़ भी क़यामत कोई",
+      "लड़कों के लिए गया है क्या खेल निकाल!"
+    ],
+    "roman": [
+      "Aatish-baazi hai jaise shughl-e-atfaal",
+      "Hai soz-e-jigar ka bhi isi taur ka haal",
+      "Tha moojid-e-ishq bhi qayaamat koi",
+      "Ladkon ke liye gaya hai kya khel nikaal!"
+    ],
+    "translation_hi": "जैसे आतिशबाज़ी बच्चों का खेल है, वैसे ही प्रेम से जलते हृदय की दशा है। प्रेम का आविष्कार करने वाला भी कोई ग़ज़ब का व्यक्ति था—लड़कों के लिए कैसा खेल छोड़ गया!",
+    "translation_en": "As fireworks are a children's pastime, so too is the burning of the heart. What a formidable inventor love must have had, to devise such a game for young people!",
+    "interpretation_hi": "कवि प्रेम की पीड़ा को आतिशबाज़ी से जोड़ता है। चमकदार मनोरंजन के पीछे जलने की पीड़ा है; अंतिम पंक्ति में प्रेम को खेल कहना व्यंग्यपूर्ण है।",
+    "interpretation_en": "The quatrain compares love's inner burning to the playful spectacle of fireworks. Calling love a game is ironic: youthful delight can conceal real pain.",
+    "themes": [
+      "love",
+      "irony",
+      "youth",
+      "suffering"
+    ],
+    "record_id": "ghalib-c72354c046f5f992",
+    "review_status": "draft",
+    "tokens": [
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 0,
+        "surface": "آتش",
+        "meaning_hi": "आग",
+        "meaning_en": "fire"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 1,
+        "surface": "بازی",
+        "meaning_hi": "खेल/प्रदर्शन",
+        "meaning_en": "play; display"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 2,
+        "surface": "ہے",
+        "meaning_hi": "है",
+        "meaning_en": "is"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 3,
+        "surface": "جیسے",
+        "meaning_hi": "जैसे",
+        "meaning_en": "as"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 4,
+        "surface": "شغلِ",
+        "meaning_hi": "मनोरंजन",
+        "meaning_en": "pastime"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 5,
+        "surface": "اطفال",
+        "meaning_hi": "बच्चों का",
+        "meaning_en": "children"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 0,
+        "surface": "ہے",
+        "meaning_hi": "है",
+        "meaning_en": "is"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 1,
+        "surface": "سوزِ",
+        "meaning_hi": "जलन",
+        "meaning_en": "burning"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 2,
+        "surface": "جگر",
+        "meaning_hi": "जिगर/अंतरात्मा का",
+        "meaning_en": "liver; figuratively heart"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 3,
+        "surface": "کا",
+        "meaning_hi": "का",
+        "meaning_en": "of"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 4,
+        "surface": "بھی",
+        "meaning_hi": "भी",
+        "meaning_en": "also"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 5,
+        "surface": "اسی",
+        "meaning_hi": "इसी",
+        "meaning_en": "this very"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 6,
+        "surface": "طور",
+        "meaning_hi": "प्रकार",
+        "meaning_en": "manner"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 7,
+        "surface": "کا",
+        "meaning_hi": "का",
+        "meaning_en": "of"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 8,
+        "surface": "حال",
+        "meaning_hi": "दशा",
+        "meaning_en": "condition"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 0,
+        "surface": "تھا",
+        "meaning_hi": "था",
+        "meaning_en": "was"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 1,
+        "surface": "مُوجدِ",
+        "meaning_hi": "आविष्कारक",
+        "meaning_en": "inventor"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 2,
+        "surface": "عشق",
+        "meaning_hi": "प्रेम",
+        "meaning_en": "love"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 3,
+        "surface": "بھی",
+        "meaning_hi": "भी",
+        "meaning_en": "also"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 4,
+        "surface": "قیامت",
+        "meaning_hi": "ग़ज़ब का",
+        "meaning_en": "extraordinary; formidable"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 5,
+        "surface": "کوئی",
+        "meaning_hi": "कोई",
+        "meaning_en": "someone"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 0,
+        "surface": "لڑکوں",
+        "meaning_hi": "लड़कों",
+        "meaning_en": "boys; young men"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 1,
+        "surface": "کے",
+        "meaning_hi": "के",
+        "meaning_en": "for (with लिए)"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 2,
+        "surface": "لیے",
+        "meaning_hi": "लिए",
+        "meaning_en": "for"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 3,
+        "surface": "گیا",
+        "meaning_hi": "गया",
+        "meaning_en": "went; left"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 4,
+        "surface": "ہے",
+        "meaning_hi": "है",
+        "meaning_en": "has"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 5,
+        "surface": "کیا",
+        "meaning_hi": "क्या",
+        "meaning_en": "what a"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 6,
+        "surface": "کھیل",
+        "meaning_hi": "खेल",
+        "meaning_en": "game"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 7,
+        "surface": "نکال",
+        "meaning_hi": "निकाल",
+        "meaning_en": "devised; brought out"
+      }
+    ]
+  },
+  {
+    "id": "ghalib-b76e04c1c3160a3d",
+    "urdu": [
+      "اِس رشتے میں لاکھ تار ہوں، بلکہ سِوا",
+      "اِتنے ہی برس شُمار ہوں، بلکہ سِوا",
+      "ہر سیکڑے کو ایک گرہ فرض کریں",
+      "ایسی گرہیں ہزار ہوں، بلکہ سِوا"
+    ],
+    "hi": [
+      "इस रिश्ते में लाख तार हों, बल्कि सिवा",
+      "इतने ही बरस शुमार हों, बल्कि सिवा",
+      "हर सैकड़े को एक गिरह फ़र्ज़ करें",
+      "ऐसी गिरहें हज़ार हों, बल्कि सिवा"
+    ],
+    "roman": [
+      "Is rishte mein laakh taar hon, balki siwa",
+      "Itne hi baras shumaar hon, balki siwa",
+      "Har saikre ko ek girah farz karen",
+      "Aisi girahen hazaar hon, balki siwa"
+    ],
+    "translation_hi": "इस धागे में लाख तंतु हों, बल्कि उससे भी अधिक। उतने ही वर्ष गिने जाएँ, बल्कि अधिक। हर सौ वर्षों को एक गाँठ मानें तो ऐसी हज़ार गाँठें हों, बल्कि उससे भी अधिक।",
+    "translation_en": "May this thread have a hundred thousand strands, or more; may as many years be counted, or more. Suppose each hundred years is a knot: may there be a thousand such knots, or more.",
+    "interpretation_hi": "धागे और गाँठ की गणना से कवि अत्यंत लंबी अवधि की कामना व्यक्त करता है। लाख तंतु और हज़ार गाँठें अतिशयोक्ति के माध्यम से दीर्घता दर्शाती हैं।",
+    "interpretation_en": "Thread, strands and knots create an arithmetic metaphor for extraordinary duration. The repeated 'or more' makes the wish open-ended; the exact occasion is not asserted here.",
+    "themes": [
+      "time",
+      "longevity",
+      "metaphor"
+    ],
+    "record_id": "ghalib-b76e04c1c3160a3d",
+    "review_status": "draft",
+    "tokens": [
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 0,
+        "surface": "اِس",
+        "meaning_hi": "इस",
+        "meaning_en": "this"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 1,
+        "surface": "رشتے",
+        "meaning_hi": "धागे/संबंध",
+        "meaning_en": "thread; bond"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 2,
+        "surface": "میں",
+        "meaning_hi": "में",
+        "meaning_en": "in"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 3,
+        "surface": "لاکھ",
+        "meaning_hi": "एक लाख",
+        "meaning_en": "a hundred thousand"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 4,
+        "surface": "تار",
+        "meaning_hi": "तंतु",
+        "meaning_en": "strands"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 5,
+        "surface": "ہوں",
+        "meaning_hi": "हों",
+        "meaning_en": "may there be"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 6,
+        "surface": "بلکہ",
+        "meaning_hi": "बल्कि",
+        "meaning_en": "rather"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 7,
+        "surface": "سِوا",
+        "meaning_hi": "अधिक",
+        "meaning_en": "more"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 0,
+        "surface": "اِتنے",
+        "meaning_hi": "इतने",
+        "meaning_en": "as many"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 1,
+        "surface": "ہی",
+        "meaning_hi": "ही",
+        "meaning_en": "exactly"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 2,
+        "surface": "برس",
+        "meaning_hi": "वर्ष",
+        "meaning_en": "years"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 3,
+        "surface": "شُمار",
+        "meaning_hi": "गिने",
+        "meaning_en": "counted"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 4,
+        "surface": "ہوں",
+        "meaning_hi": "हों",
+        "meaning_en": "may be"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 5,
+        "surface": "بلکہ",
+        "meaning_hi": "बल्कि",
+        "meaning_en": "rather"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 6,
+        "surface": "سِوا",
+        "meaning_hi": "अधिक",
+        "meaning_en": "more"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 0,
+        "surface": "ہر",
+        "meaning_hi": "हर",
+        "meaning_en": "each"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 1,
+        "surface": "سیکڑے",
+        "meaning_hi": "सौ",
+        "meaning_en": "hundred"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 2,
+        "surface": "کو",
+        "meaning_hi": "को",
+        "meaning_en": "as (object marker)"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 3,
+        "surface": "ایک",
+        "meaning_hi": "एक",
+        "meaning_en": "one"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 4,
+        "surface": "گرہ",
+        "meaning_hi": "गाँठ",
+        "meaning_en": "knot"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 5,
+        "surface": "فرض",
+        "meaning_hi": "मान लें",
+        "meaning_en": "suppose"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 6,
+        "surface": "کریں",
+        "meaning_hi": "करें",
+        "meaning_en": "make; do"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 0,
+        "surface": "ایسی",
+        "meaning_hi": "ऐसी",
+        "meaning_en": "such"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 1,
+        "surface": "گرہیں",
+        "meaning_hi": "गाँठें",
+        "meaning_en": "knots"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 2,
+        "surface": "ہزار",
+        "meaning_hi": "हज़ार",
+        "meaning_en": "a thousand"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 3,
+        "surface": "ہوں",
+        "meaning_hi": "हों",
+        "meaning_en": "may there be"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 4,
+        "surface": "بلکہ",
+        "meaning_hi": "बल्कि",
+        "meaning_en": "rather"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 5,
+        "surface": "سِوا",
+        "meaning_hi": "अधिक",
+        "meaning_en": "more"
+      }
+    ]
+  }
+]
