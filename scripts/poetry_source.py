@@ -11,7 +11,8 @@ def recover_blocks(record):
         if block.get("status")!="needs_markup_review":
             result.append(block);continue
         raw=block.get("raw_block","")
-        clean=FOOTNOTE.sub("",raw)
+        clean=re.sub(" "+FOOTNOTE.pattern+r"(?= )","",raw)
+        clean=FOOTNOTE.sub("",clean)
         clean=QITAH.sub(lambda m: "\n"+m.group(2).strip()+"\n",clean)
         if any(c in clean for c in "◊{}") or not clean.strip():
             result.append(block);continue
