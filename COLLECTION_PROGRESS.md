@@ -18,3 +18,10 @@
 - The Ishq ghazal uses a source-specific extraction that removes a verified footnote marker; raw source remains intact. Translations and contextual meanings remain editorial drafts.
 - Extended CI: https://github.com/akggautamasar/AirxArchives/actions/runs/46928527320
 - Remaining: enrich the other source records in batches; prioritize ghazals, resolve textual markup and validate meanings. Live deployment not verified.
+
+## Corpus-wide enrichment infrastructure
+
+- Verified in CI: 524 source records, 9 fully enriched drafts (362 contextual word occurrences), 505 unannotated records ready for enrichment and 10 requiring markup review. Conservative recovery of documented footnote/qitah markup reduces the reader's review queue to 10; original generated coverage report still describes the older importer and is not current reader coverage.
+- Added scripts/enrich_poetry.py: no-network --plan inventory, optional configured-model enrichment, per-record atomic checkpoints, strict token coverage and source alignment, draft status. No model access was configured or used in this session; no automatic enrichment schedule is enabled. Two new rubaiyat were manually annotated.
+- CI initially caught an inline footnote spacing regression; fixed and revalidated. Successful run: https://github.com/akggautamasar/AirxArchives/actions/runs/46929201762
+- Remaining 515 records are not fully enriched. See docs/poetry-pipeline.md for commands. Live deployment and semantic translation accuracy still require verification.
