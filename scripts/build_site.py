@@ -38,7 +38,7 @@ def write(path, content):
     p.parent.mkdir(parents=True,exist_ok=True)
     p.write_text(content,encoding="utf-8")
 def page(title,body):
-    return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(title)+' | AirArchives</title><link rel="stylesheet" href="/assets/site.css"><script src="/assets/site.js" defer></script></head><body><header><a class="brand" href="/">AirArchives</a><nav><a href="/poetry/">Poetry</a><a href="/dictionary/">Dictionary</a><a href="/about/">About</a><button id="theme" type="button">Light / dark</button></nav></header><main>'+body+'</main><footer>Made with ❤️ by Air · An Archive of Human Thought</footer></body></html>'
+    return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(title)+' | AirArchives</title><link rel="stylesheet" href="/assets/site.css"><script src="/assets/site.js" defer></script></head><body><header><a class="brand" href="/">AirArchives</a><nav><a href="/poetry/">Poetry</a><a href="/dictionary/">Dictionary</a><a href="/ideas/">Ideas</a><a href="/about/">About</a><button id="theme" type="button">Light / dark</button></nav></header><main>'+body+'</main><footer>Made with ❤️ by Air · An Archive of Human Thought</footer></body></html>'
 def safe_url(v):
     u=urlparse(v or "")
     return v if u.scheme=="https" and u.netloc else ""
@@ -74,9 +74,35 @@ def tokenize_line(line, annotations, overlay, b,s,l,dictionary):
             result.append(esc(c))
     if word:result.append(emit(word,i))
     return "".join(result)
+def knowledge_sections():
+    records=read(ROOT/"data/knowledge/entries.json")
+    ids=set();counts=Counter();cards=[]
+    for r in records:
+        if r["id"] in ids or not re.fullmatch(r"[a-z0-9-]+",r["id"]):raise ValueError("Invalid knowledge record ID")
+        if not 2<=r["section"]<=len(SECTIONS):raise ValueError("Invalid section")
+        ids.add(r["id"])
+        counts[r["section"]]+=1
+        name=SECTIONS[r["section"]-1]
+        link="/ideas/"+r["id"]+"/"
+        refs="".join('<li><a href="'+esc(u)+'">'+esc(urlparse(u).netloc)+'</a></li>' for u in r["sources"] if safe_url(u))
+        related=[x for x in records if x["id"]!=r["id"] and (x["section"]==r["section"] or set(x["sources"])&set(r["sources"]))][:6]
+        links="".join('<li><a href="/ideas/'+esc(x["id"])+'/">'+esc(x["title"])+'</a></li>' for x in related)
+        body='<p><a href="/sections/'+str(r["section"])+'/">'+esc(name)+'</a> · Editorial draft</p><h1>'+esc(r["title"])+'</h1><h2 lang="hi">'+esc(r["hi_title"])+'</h2><article><h2>Understand the idea</h2><p>'+esc(r["description"])+'</p><h2 lang="hi">सरल हिंदी में</h2><p lang="hi">'+esc(r["hi"])+'</p><h2>Example or reflection</h2><p>'+esc(r["example"])+'</p></article><h2>Read further</h2><ul>'+refs+'</ul><h2>Related reading</h2><ul>'+links+'</ul>'
+        if r.get("kind")=="paraphrase_not_quote":body+='<p class="notice">Original paraphrase or thematic note, not a verified verbatim quotation.</p>'
+        write("ideas/"+r["id"]+"/index.html",page(r["title"],body))
+        search=" ".join(str(r.get(k,"")) for k in ["title","hi_title","description","hi","example"])+" "+name
+        cards.append((r["section"],'<article class="card" data-search="'+esc(search)+'"><small>'+esc(name)+'</small><h3><a href="'+link+'">'+esc(r["title"])+'</a></h3><p lang="hi">'+esc(r["hi_title"])+'</p><p>'+esc(r["description"])+'</p></article>'))
+    for n in range(2,len(SECTIONS)+1):
+        name=SECTIONS[n-1]
+        body='<h1>'+esc(name)+'</h1><p>'+str(counts[n])+' editorial entries · source-linked, review pending.</p><label>Search <input id="query" type="search"></label><p id="results" aria-live="polite"></p><div class="grid">'+''.join(c for i,c in cards if i==n)+'</div>'
+        write("sections/"+str(n)+"/index.html",page(name,body))
+    write("ideas/index.html",page("Knowledge explorer",'<h1>Explore ideas</h1><label>Search <input id="query" type="search" placeholder="English or Hindi"></label><button id="random">Random idea</button><p id="results"></p><div class="grid">'+''.join(c for _,c in cards)+'</div>'))
+    return counts,cards
+
 def build():
     OUT.mkdir(exist_ok=True)
     write("assets/site.css",CSS);write("assets/site.js",JS)
+    knowledge_counts,knowledge_cards=knowledge_sections()
     base=DATA/"generated"
     index=read(base/"index.json")
     coverage=read(base/"coverage.json")
@@ -137,8 +163,8 @@ def build():
     for word,d in sorted(dictionary.items()):
         rows.append('<tr data-search="'+esc(" ".join([word,d.get("hi",""),d.get("en","")]))+'"><td lang="ur" dir="rtl">'+esc(word)+'</td><td lang="hi">'+esc(d.get("hi"))+'</td><td>'+esc(d.get("en"))+'</td></tr>')
     write("dictionary/index.html",page("Literary dictionary",'<h1>Literary dictionary</h1><p>General Urdu vocabulary candidates. Contextual meanings are shown separately in the reader.</p><label>Search <input id="query" type="search" placeholder="Urdu, Hindi or English"></label><p id="results"></p><table><thead><tr><th>Urdu</th><th>Hindi</th><th>English</th></tr></thead><tbody>'+''.join(rows)+'</tbody></table>'))
-    sections='<div class="grid">'+''.join('<div class="card">'+('<a href="/poetry/">'+esc(s)+'</a><p>'+str(len(index))+' source records</p>' if i==0 else '<strong>'+esc(s)+'</strong><p class="muted">Planned · collection not published</p>')+'</div>' for i,s in enumerate(SECTIONS))+'</div>'
-    stats=[(len(index),"Literary source records"),(len(dictionary),"Dictionary entries (draft)"),(annotated,"Aligned annotation overlays"),(review,"Records requiring markup review")]
+    sections='<div class="grid">'+''.join('<div class="card">'+('<a href="/poetry/">'+esc(s)+'</a><p>'+str(len(index))+' source records</p>' if i==0 else '<a href="/sections/'+str(i+1)+'/">'+esc(s)+'</a><p>'+str(knowledge_counts[i+1])+' editorial entries</p>')+'</div>' for i,s in enumerate(SECTIONS))+'</div>'
+    stats=[(len(index),"Literary source records"),(len(dictionary),"Dictionary entries (draft)"),(annotated,"Aligned annotation overlays"),(review,"Records requiring markup review"),(sum(knowledge_counts.values()),"Knowledge entries (draft)")]
     write("index.html",page("An Archive of Human Thought",'<p class="muted">Literature · Wisdom · Ideas</p><h1>An Archive of Human Thought.</h1><p>Explore literature and the ideas that shape the way we understand the world.</p><p><a href="/poetry/">Explore the poetry library →</a> · <a href="/dictionary/">Open dictionary</a></p><div class="grid">'+''.join('<div class="card"><div class="stat">'+str(n)+'</div>'+esc(label)+'</div>' for n,label in stats)+'</div><h2>Explore the archive</h2>'+sections))
     write("about/index.html",page("About",'<h1>About AirArchives</h1><p>A data-first archive of human thought. The initial collection uses the CC0 Ghalib web edition. The original edition, variants and draft annotation status are preserved. Contemporary copyrighted texts require permission.</p><p><a href="https://github.com/akggautamasar/AirxArchives">Source repository</a> · <a href="https://github.com/saadatm/ghalib">Ghalib source edition</a></p>'))
     print(json.dumps({"source_records":len(index),"dictionary_entries":len(dictionary),"aligned_overlays":annotated,"markup_review":review,"forms":dict(types)},ensure_ascii=False))
