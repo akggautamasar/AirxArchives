@@ -1,0 +1,1685 @@
+[
+  {
+    "id": "ghalib-9f63874c5ac3267b",
+    "record_id": "ghalib-9f63874c5ac3267b",
+    "source_blob_sha": "9f63874c5ac3267be9d9ccda5e7b0a6a75fc6963",
+    "urdu": [
+      "دل ہی تو ہے نہ سنگ و خشت، درد سے بھر نہ آئے کیوں؟",
+      "روئیں گے ہم ہزار بار کوئی ہمیں ستائے کیوں؟",
+      "دَیر نہیں، حرم نہیں، در نہیں، آستاں نہیں",
+      "بیٹھے ہیں رہ گزر پہ ہم، غیر ہمیں اُٹھائے کیوں؟",
+      "جب وہ جمالِ دل فروز، صورتِ مہرِ نیم روز",
+      "آپ ہی ہو نظارہ سوز پردے میں منہ چھپائے کیوں؟",
+      "دشنۂ غمزہ جاں ستاں، ناوکِ ناز بے پناہ",
+      "تیرا ہی عکسِ رُخ سہی، سامنے تیرے آئے کیوں؟",
+      "قیدِ حیات و بندِ غم اصل میں دونوں ایک ہیں",
+      "موت سے پہلے آدمی غم سے نجات پائے کیوں؟",
+      "حسن اور اس پہ حسنِ ظن، رہ گئی بوالہوس کی شرم",
+      "اپنے پہ اعتماد ہے غیر کو آزمائے کیوں؟",
+      "واں وہ غرورِ عزّ و ناز، یاں یہ حجابِ پاس وضع",
+      "راہ میں ہم ملیں کہاں، بزم میں وہ بلائے کیوں؟",
+      "ہاں وہ نہیں خدا پرست، جاؤ وہ بے وفا سہی",
+      "جس کو ہوں دین و دل عزیز اس کی گلی میں جائے کیوں؟",
+      "غالبؔ خستہ کے بغیر کون سے کام بند ہیں",
+      "روئیے زار زار کیا؟ کیجیے ہائے ہائے کیوں؟"
+    ],
+    "hi": [
+      "दिल ही तो है न संग ओ ख़िश्त, दर्द से भर न आए क्यों?",
+      "रोएँगे हम हज़ार बार कोई हमें सताए क्यों?",
+      "दैर नहीं, हरम नहीं, दर नहीं, आस्ताँ नहीं",
+      "बैठे हैं रह-गुज़र पे हम, ग़ैर हमें उठाए क्यों?",
+      "जब वो जमाल-ए-दिल-फ़रोज़, सूरत-ए-महर-ए-नीम-रोज़",
+      "आप ही हो नज़ारा-सोज़ पर्दे में मुँह छुपाए क्यों?",
+      "दश्ना-ए-ग़म्ज़ा जाँ-स्ताँ, नावक-ए-नाज़ बे-पनाह",
+      "तेरा ही अक्स-ए-रुख़ सही, सामने तेरे आए क्यों?",
+      "क़ैद-ए-हयात ओ बंद-ए-ग़म अस्ल में दोनों एक हैं",
+      "मौत से पहले आदमी ग़म से निजात पाए क्यों?",
+      "हुस्न और उस पे हुस्न-ए-ज़न, रह गई बुलहवस की शर्म",
+      "अपने पे एतमाद है ग़ैर को आज़माए क्यों?",
+      "वाँ वो ग़ुरूर-ए-इज़्ज़ ओ नाज़, याँ ये हिजाब-ए-पास-ए-वज़्अ",
+      "राह में हम मिलें कहाँ, बज़्म में वो बुलाए क्यों?",
+      "हाँ वो नहीं ख़ुदा-परस्त, जाओ वो बे-वफ़ा सही",
+      "जिस को हों दीन ओ दिल अज़ीज़ उस की गली में जाए क्यों?",
+      "ग़ालिब ख़स्ता के बग़ैर कौन से काम बंद हैं",
+      "रोइए ज़ार ज़ार क्या? कीजिए हाय हाय क्यों?"
+    ],
+    "roman": [
+      "Dil hi to hai na sang o khisht, dard se bhar na aaye kyun?",
+      "Royenge ham hazaar baar koi hamein sataaye kyun?",
+      "Dair nahin, haram nahin, dar nahin, aastaan nahin",
+      "Baithe hain rahguzar pe ham, ghair hamein uthaaye kyun?",
+      "Jab vo jamaal-e-dil-faroz, soorat-e-mehr-e-neem-roz",
+      "Aap hi ho nazaara-soz parde mein munh chhupaaye kyun?",
+      "Dashna-e-ghamza jaan-staan, naavak-e-naaz bepanaah",
+      "Tera hi aks-e-rukh sahi, saamne tere aaye kyun?",
+      "Qaid-e-hayaat o band-e-gham asl mein donon ek hain",
+      "Maut se pehle aadmi gham se nijaat paaye kyun?",
+      "Husn aur us pe husn-e-zan, rah gayi bulhavas ki sharm",
+      "Apne pe etemaad hai ghair ko aazmaaye kyun?",
+      "Vaan vo ghuroor-e-izz o naaz, yaan ye hijaab-e-paas-e-vaz",
+      "Raah mein ham milen kahaan, bazm mein vo bulaaye kyun?",
+      "Haan vo nahin Khuda-parast, jaao vo bevafa sahi",
+      "Jis ko hon deen o dil azeez us ki gali mein jaaye kyun?",
+      "Ghalib khasta ke baghair kaun se kaam band hain",
+      "Roiye zaar zaar kya? Kijiye haaye haaye kyun?"
+    ],
+    "english_lines": [
+      "It is only a heart, not stone and brick; why should it not swell with pain?",
+      "I shall weep a thousand times; why should anyone torment me?",
+      "It is neither a temple nor a sanctuary, neither a doorway nor a threshold.",
+      "I sit by the public road; why should a stranger drive me away?",
+      "When that heart-illuminating beauty is like the midday sun,",
+      "And is itself dazzling enough to burn the gaze, why conceal its face behind a veil?",
+      "The dagger of the coy glance takes lives; the arrow of coquetry is irresistible.",
+      "Even if it is the reflection of your own face, why should it dare appear before you?",
+      "The prison of life and the bondage of grief are in essence the same.",
+      "Why should a person find release from grief before death?",
+      "Beauty, and besides it a favourable opinion of others: the lustful one's shame is left intact.",
+      "Secure in its own worth, why should the beloved put the rival to the test?",
+      "There, the beloved's pride in honour and charm; here, my reserve in observing propriety.",
+      "Where could we meet on the road, and why would the beloved invite me to the gathering?",
+      "Yes, the beloved is no worshipper of God; granted, let the beloved be unfaithful.",
+      "Why should anyone who holds faith and heart dear enter the beloved's lane?",
+      "What affairs have come to a halt without broken-hearted Ghalib?",
+      "Why weep bitterly? Why cry out in lament?"
+    ],
+    "translation_hi": "दिल पत्थर नहीं है, इसलिए पीड़ा और आँसू स्वाभाविक हैं। कवि राह में बैठने के अपने अधिकार, प्रिय के अप्रतिरोध्य सौंदर्य, जीवन और दुःख के संबंध तथा प्रेम में मर्यादा पर सवाल उठाता है। अंत में वह अपनी अनुपस्थिति के महत्व पर व्यंग्य करता है।",
+    "translation_en": "The speaker defends the heart's vulnerability, challenges social exclusion, reflects on beauty and the inseparability of life and grief, and ends by questioning the need to mourn him.",
+    "interpretation_hi": "'क्यों' की रदीफ़ से कवि अपने दुःख का बचाव और सामाजिक अपेक्षाओं पर प्रश्न दोनों करता है। प्रिय के सौंदर्य और प्रेमी की असुरक्षा के बीच असमानता कई शेरों का आधार है। अंतिम शेर में आत्म-व्यंग्य है।",
+    "interpretation_en": "The interrogative refrain kyun makes vulnerability a subject of argument rather than a mere confession. Images of stone, the public road, dazzling beauty and captivity create contrasting perspectives. The final couplet turns the questioning toward the poet himself.",
+    "themes": [
+      "vulnerability",
+      "grief",
+      "beauty",
+      "dignity",
+      "irony"
+    ],
+    "review_status": "draft",
+    "tokens": [
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 0,
+        "surface": "دل",
+        "meaning_hi": "हृदय",
+        "meaning_en": "heart"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 1,
+        "surface": "ہی",
+        "meaning_hi": "ही",
+        "meaning_en": "only"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 2,
+        "surface": "تو",
+        "meaning_hi": "तो",
+        "meaning_en": "emphasis"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 3,
+        "surface": "ہے",
+        "meaning_hi": "है",
+        "meaning_en": "is"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 4,
+        "surface": "نہ",
+        "meaning_hi": "न",
+        "meaning_en": "not"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 5,
+        "surface": "سنگ",
+        "meaning_hi": "पत्थर",
+        "meaning_en": "stone"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 6,
+        "surface": "و",
+        "meaning_hi": "और",
+        "meaning_en": "and"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 7,
+        "surface": "خشت",
+        "meaning_hi": "ईंट",
+        "meaning_en": "brick"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 8,
+        "surface": "درد",
+        "meaning_hi": "पीड़ा",
+        "meaning_en": "pain"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 9,
+        "surface": "سے",
+        "meaning_hi": "से",
+        "meaning_en": "with"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 10,
+        "surface": "بھر",
+        "meaning_hi": "भर",
+        "meaning_en": "fill"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 11,
+        "surface": "نہ",
+        "meaning_hi": "न",
+        "meaning_en": "not"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 12,
+        "surface": "آئے",
+        "meaning_hi": "आए",
+        "meaning_en": "well up"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 13,
+        "surface": "کیوں",
+        "meaning_hi": "क्यों",
+        "meaning_en": "why"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 0,
+        "surface": "روئیں",
+        "meaning_hi": "रोएँ",
+        "meaning_en": "weep"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 1,
+        "surface": "گے",
+        "meaning_hi": "गे",
+        "meaning_en": "will"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 2,
+        "surface": "ہم",
+        "meaning_hi": "हम",
+        "meaning_en": "I"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 3,
+        "surface": "ہزار",
+        "meaning_hi": "हज़ार",
+        "meaning_en": "thousand"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 4,
+        "surface": "بار",
+        "meaning_hi": "बार",
+        "meaning_en": "times"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 5,
+        "surface": "کوئی",
+        "meaning_hi": "कोई",
+        "meaning_en": "anyone"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 6,
+        "surface": "ہمیں",
+        "meaning_hi": "हमें",
+        "meaning_en": "me"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 7,
+        "surface": "ستائے",
+        "meaning_hi": "सताए",
+        "meaning_en": "torment"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 8,
+        "surface": "کیوں",
+        "meaning_hi": "क्यों",
+        "meaning_en": "why"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 0,
+        "token": 0,
+        "surface": "دَیر",
+        "meaning_hi": "मंदिर",
+        "meaning_en": "temple"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 0,
+        "token": 1,
+        "surface": "نہیں",
+        "meaning_hi": "नहीं",
+        "meaning_en": "not"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 0,
+        "token": 2,
+        "surface": "حرم",
+        "meaning_hi": "पवित्र स्थल",
+        "meaning_en": "sanctuary"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 0,
+        "token": 3,
+        "surface": "نہیں",
+        "meaning_hi": "नहीं",
+        "meaning_en": "not"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 0,
+        "token": 4,
+        "surface": "در",
+        "meaning_hi": "द्वार",
+        "meaning_en": "doorway"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 0,
+        "token": 5,
+        "surface": "نہیں",
+        "meaning_hi": "नहीं",
+        "meaning_en": "not"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 0,
+        "token": 6,
+        "surface": "آستاں",
+        "meaning_hi": "दहलीज़",
+        "meaning_en": "threshold"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 0,
+        "token": 7,
+        "surface": "نہیں",
+        "meaning_hi": "नहीं",
+        "meaning_en": "not"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 1,
+        "token": 0,
+        "surface": "بیٹھے",
+        "meaning_hi": "बैठे",
+        "meaning_en": "seated"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 1,
+        "token": 1,
+        "surface": "ہیں",
+        "meaning_hi": "हैं",
+        "meaning_en": "am"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 1,
+        "token": 2,
+        "surface": "رہ",
+        "meaning_hi": "राह",
+        "meaning_en": "road"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 1,
+        "token": 3,
+        "surface": "گزر",
+        "meaning_hi": "गुज़र",
+        "meaning_en": "passage"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 1,
+        "token": 4,
+        "surface": "پہ",
+        "meaning_hi": "पर",
+        "meaning_en": "on"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 1,
+        "token": 5,
+        "surface": "ہم",
+        "meaning_hi": "हम",
+        "meaning_en": "I"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 1,
+        "token": 6,
+        "surface": "غیر",
+        "meaning_hi": "पराया",
+        "meaning_en": "stranger"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 1,
+        "token": 7,
+        "surface": "ہمیں",
+        "meaning_hi": "हमें",
+        "meaning_en": "me"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 1,
+        "token": 8,
+        "surface": "اُٹھائے",
+        "meaning_hi": "उठाए",
+        "meaning_en": "remove"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 1,
+        "token": 9,
+        "surface": "کیوں",
+        "meaning_hi": "क्यों",
+        "meaning_en": "why"
+      },
+      {
+        "block": 0,
+        "stanza": 2,
+        "line": 0,
+        "token": 0,
+        "surface": "جب",
+        "meaning_hi": "जब",
+        "meaning_en": "when"
+      },
+      {
+        "block": 0,
+        "stanza": 2,
+        "line": 0,
+        "token": 1,
+        "surface": "وہ",
+        "meaning_hi": "वह",
+        "meaning_en": "that"
+      },
+      {
+        "block": 0,
+        "stanza": 2,
+        "line": 0,
+        "token": 2,
+        "surface": "جمالِ",
+        "meaning_hi": "सौंदर्य",
+        "meaning_en": "beauty"
+      },
+      {
+        "block": 0,
+        "stanza": 2,
+        "line": 0,
+        "token": 3,
+        "surface": "دل",
+        "meaning_hi": "हृदय",
+        "meaning_en": "heart"
+      },
+      {
+        "block": 0,
+        "stanza": 2,
+        "line": 0,
+        "token": 4,
+        "surface": "فروز",
+        "meaning_hi": "प्रकाशित करने वाला",
+        "meaning_en": "illuminating"
+      },
+      {
+        "block": 0,
+        "stanza": 2,
+        "line": 0,
+        "token": 5,
+        "surface": "صورتِ",
+        "meaning_hi": "रूप",
+        "meaning_en": "likeness"
+      },
+      {
+        "block": 0,
+        "stanza": 2,
+        "line": 0,
+        "token": 6,
+        "surface": "مہرِ",
+        "meaning_hi": "सूर्य",
+        "meaning_en": "sun"
+      },
+      {
+        "block": 0,
+        "stanza": 2,
+        "line": 0,
+        "token": 7,
+        "surface": "نیم",
+        "meaning_hi": "आधा",
+        "meaning_en": "half"
+      },
+      {
+        "block": 0,
+        "stanza": 2,
+        "line": 0,
+        "token": 8,
+        "surface": "روز",
+        "meaning_hi": "दिन",
+        "meaning_en": "day"
+      },
+      {
+        "block": 0,
+        "stanza": 2,
+        "line": 1,
+        "token": 0,
+        "surface": "آپ",
+        "meaning_hi": "स्वयं",
+        "meaning_en": "itself"
+      },
+      {
+        "block": 0,
+        "stanza": 2,
+        "line": 1,
+        "token": 1,
+        "surface": "ہی",
+        "meaning_hi": "ही",
+        "meaning_en": "emphasis"
+      },
+      {
+        "block": 0,
+        "stanza": 2,
+        "line": 1,
+        "token": 2,
+        "surface": "ہو",
+        "meaning_hi": "हो",
+        "meaning_en": "is"
+      },
+      {
+        "block": 0,
+        "stanza": 2,
+        "line": 1,
+        "token": 3,
+        "surface": "نظارہ",
+        "meaning_hi": "दृष्टि",
+        "meaning_en": "gaze"
+      },
+      {
+        "block": 0,
+        "stanza": 2,
+        "line": 1,
+        "token": 4,
+        "surface": "سوز",
+        "meaning_hi": "जलाने वाला",
+        "meaning_en": "burning"
+      },
+      {
+        "block": 0,
+        "stanza": 2,
+        "line": 1,
+        "token": 5,
+        "surface": "پردے",
+        "meaning_hi": "पर्दा",
+        "meaning_en": "veil"
+      },
+      {
+        "block": 0,
+        "stanza": 2,
+        "line": 1,
+        "token": 6,
+        "surface": "میں",
+        "meaning_hi": "में",
+        "meaning_en": "behind"
+      },
+      {
+        "block": 0,
+        "stanza": 2,
+        "line": 1,
+        "token": 7,
+        "surface": "منہ",
+        "meaning_hi": "मुँह",
+        "meaning_en": "face"
+      },
+      {
+        "block": 0,
+        "stanza": 2,
+        "line": 1,
+        "token": 8,
+        "surface": "چھپائے",
+        "meaning_hi": "छुपाए",
+        "meaning_en": "hide"
+      },
+      {
+        "block": 0,
+        "stanza": 2,
+        "line": 1,
+        "token": 9,
+        "surface": "کیوں",
+        "meaning_hi": "क्यों",
+        "meaning_en": "why"
+      },
+      {
+        "block": 0,
+        "stanza": 3,
+        "line": 0,
+        "token": 0,
+        "surface": "دشنۂ",
+        "meaning_hi": "कटार",
+        "meaning_en": "dagger"
+      },
+      {
+        "block": 0,
+        "stanza": 3,
+        "line": 0,
+        "token": 1,
+        "surface": "غمزہ",
+        "meaning_hi": "कटाक्ष",
+        "meaning_en": "coy glance"
+      },
+      {
+        "block": 0,
+        "stanza": 3,
+        "line": 0,
+        "token": 2,
+        "surface": "جاں",
+        "meaning_hi": "प्राण",
+        "meaning_en": "life"
+      },
+      {
+        "block": 0,
+        "stanza": 3,
+        "line": 0,
+        "token": 3,
+        "surface": "ستاں",
+        "meaning_hi": "लेने वाला",
+        "meaning_en": "taking"
+      },
+      {
+        "block": 0,
+        "stanza": 3,
+        "line": 0,
+        "token": 4,
+        "surface": "ناوکِ",
+        "meaning_hi": "तीर",
+        "meaning_en": "arrow"
+      },
+      {
+        "block": 0,
+        "stanza": 3,
+        "line": 0,
+        "token": 5,
+        "surface": "ناز",
+        "meaning_hi": "नखरा",
+        "meaning_en": "coquetry"
+      },
+      {
+        "block": 0,
+        "stanza": 3,
+        "line": 0,
+        "token": 6,
+        "surface": "بے",
+        "meaning_hi": "बिना",
+        "meaning_en": "without"
+      },
+      {
+        "block": 0,
+        "stanza": 3,
+        "line": 0,
+        "token": 7,
+        "surface": "پناہ",
+        "meaning_hi": "आश्रय",
+        "meaning_en": "refuge (no escape)"
+      },
+      {
+        "block": 0,
+        "stanza": 3,
+        "line": 1,
+        "token": 0,
+        "surface": "تیرا",
+        "meaning_hi": "तेरा",
+        "meaning_en": "your"
+      },
+      {
+        "block": 0,
+        "stanza": 3,
+        "line": 1,
+        "token": 1,
+        "surface": "ہی",
+        "meaning_hi": "ही",
+        "meaning_en": "own"
+      },
+      {
+        "block": 0,
+        "stanza": 3,
+        "line": 1,
+        "token": 2,
+        "surface": "عکسِ",
+        "meaning_hi": "प्रतिबिंब",
+        "meaning_en": "reflection"
+      },
+      {
+        "block": 0,
+        "stanza": 3,
+        "line": 1,
+        "token": 3,
+        "surface": "رُخ",
+        "meaning_hi": "चेहरा",
+        "meaning_en": "face"
+      },
+      {
+        "block": 0,
+        "stanza": 3,
+        "line": 1,
+        "token": 4,
+        "surface": "سہی",
+        "meaning_hi": "सही",
+        "meaning_en": "even if"
+      },
+      {
+        "block": 0,
+        "stanza": 3,
+        "line": 1,
+        "token": 5,
+        "surface": "سامنے",
+        "meaning_hi": "सामने",
+        "meaning_en": "before"
+      },
+      {
+        "block": 0,
+        "stanza": 3,
+        "line": 1,
+        "token": 6,
+        "surface": "تیرے",
+        "meaning_hi": "तेरे",
+        "meaning_en": "you"
+      },
+      {
+        "block": 0,
+        "stanza": 3,
+        "line": 1,
+        "token": 7,
+        "surface": "آئے",
+        "meaning_hi": "आए",
+        "meaning_en": "appear"
+      },
+      {
+        "block": 0,
+        "stanza": 3,
+        "line": 1,
+        "token": 8,
+        "surface": "کیوں",
+        "meaning_hi": "क्यों",
+        "meaning_en": "why"
+      },
+      {
+        "block": 0,
+        "stanza": 4,
+        "line": 0,
+        "token": 0,
+        "surface": "قیدِ",
+        "meaning_hi": "क़ैद",
+        "meaning_en": "imprisonment"
+      },
+      {
+        "block": 0,
+        "stanza": 4,
+        "line": 0,
+        "token": 1,
+        "surface": "حیات",
+        "meaning_hi": "जीवन",
+        "meaning_en": "life"
+      },
+      {
+        "block": 0,
+        "stanza": 4,
+        "line": 0,
+        "token": 2,
+        "surface": "و",
+        "meaning_hi": "और",
+        "meaning_en": "and"
+      },
+      {
+        "block": 0,
+        "stanza": 4,
+        "line": 0,
+        "token": 3,
+        "surface": "بندِ",
+        "meaning_hi": "बंधन",
+        "meaning_en": "bondage"
+      },
+      {
+        "block": 0,
+        "stanza": 4,
+        "line": 0,
+        "token": 4,
+        "surface": "غم",
+        "meaning_hi": "दुःख",
+        "meaning_en": "grief"
+      },
+      {
+        "block": 0,
+        "stanza": 4,
+        "line": 0,
+        "token": 5,
+        "surface": "اصل",
+        "meaning_hi": "मूल",
+        "meaning_en": "essence"
+      },
+      {
+        "block": 0,
+        "stanza": 4,
+        "line": 0,
+        "token": 6,
+        "surface": "میں",
+        "meaning_hi": "में",
+        "meaning_en": "in"
+      },
+      {
+        "block": 0,
+        "stanza": 4,
+        "line": 0,
+        "token": 7,
+        "surface": "دونوں",
+        "meaning_hi": "दोनों",
+        "meaning_en": "both"
+      },
+      {
+        "block": 0,
+        "stanza": 4,
+        "line": 0,
+        "token": 8,
+        "surface": "ایک",
+        "meaning_hi": "एक",
+        "meaning_en": "one"
+      },
+      {
+        "block": 0,
+        "stanza": 4,
+        "line": 0,
+        "token": 9,
+        "surface": "ہیں",
+        "meaning_hi": "हैं",
+        "meaning_en": "are"
+      },
+      {
+        "block": 0,
+        "stanza": 4,
+        "line": 1,
+        "token": 0,
+        "surface": "موت",
+        "meaning_hi": "मृत्यु",
+        "meaning_en": "death"
+      },
+      {
+        "block": 0,
+        "stanza": 4,
+        "line": 1,
+        "token": 1,
+        "surface": "سے",
+        "meaning_hi": "से",
+        "meaning_en": "from"
+      },
+      {
+        "block": 0,
+        "stanza": 4,
+        "line": 1,
+        "token": 2,
+        "surface": "پہلے",
+        "meaning_hi": "पहले",
+        "meaning_en": "before"
+      },
+      {
+        "block": 0,
+        "stanza": 4,
+        "line": 1,
+        "token": 3,
+        "surface": "آدمی",
+        "meaning_hi": "मनुष्य",
+        "meaning_en": "person"
+      },
+      {
+        "block": 0,
+        "stanza": 4,
+        "line": 1,
+        "token": 4,
+        "surface": "غم",
+        "meaning_hi": "दुःख",
+        "meaning_en": "grief"
+      },
+      {
+        "block": 0,
+        "stanza": 4,
+        "line": 1,
+        "token": 5,
+        "surface": "سے",
+        "meaning_hi": "से",
+        "meaning_en": "from"
+      },
+      {
+        "block": 0,
+        "stanza": 4,
+        "line": 1,
+        "token": 6,
+        "surface": "نجات",
+        "meaning_hi": "मुक्ति",
+        "meaning_en": "release"
+      },
+      {
+        "block": 0,
+        "stanza": 4,
+        "line": 1,
+        "token": 7,
+        "surface": "پائے",
+        "meaning_hi": "पाए",
+        "meaning_en": "obtain"
+      },
+      {
+        "block": 0,
+        "stanza": 4,
+        "line": 1,
+        "token": 8,
+        "surface": "کیوں",
+        "meaning_hi": "क्यों",
+        "meaning_en": "why"
+      },
+      {
+        "block": 0,
+        "stanza": 5,
+        "line": 0,
+        "token": 0,
+        "surface": "حسن",
+        "meaning_hi": "सौंदर्य",
+        "meaning_en": "beauty"
+      },
+      {
+        "block": 0,
+        "stanza": 5,
+        "line": 0,
+        "token": 1,
+        "surface": "اور",
+        "meaning_hi": "और",
+        "meaning_en": "and"
+      },
+      {
+        "block": 0,
+        "stanza": 5,
+        "line": 0,
+        "token": 2,
+        "surface": "اس",
+        "meaning_hi": "उस",
+        "meaning_en": "that"
+      },
+      {
+        "block": 0,
+        "stanza": 5,
+        "line": 0,
+        "token": 3,
+        "surface": "پہ",
+        "meaning_hi": "पर",
+        "meaning_en": "in addition"
+      },
+      {
+        "block": 0,
+        "stanza": 5,
+        "line": 0,
+        "token": 4,
+        "surface": "حسنِ",
+        "meaning_hi": "अच्छाई",
+        "meaning_en": "goodness"
+      },
+      {
+        "block": 0,
+        "stanza": 5,
+        "line": 0,
+        "token": 5,
+        "surface": "ظن",
+        "meaning_hi": "धारणा",
+        "meaning_en": "opinion"
+      },
+      {
+        "block": 0,
+        "stanza": 5,
+        "line": 0,
+        "token": 6,
+        "surface": "رہ",
+        "meaning_hi": "रह",
+        "meaning_en": "remain"
+      },
+      {
+        "block": 0,
+        "stanza": 5,
+        "line": 0,
+        "token": 7,
+        "surface": "گئی",
+        "meaning_hi": "गई",
+        "meaning_en": "did"
+      },
+      {
+        "block": 0,
+        "stanza": 5,
+        "line": 0,
+        "token": 8,
+        "surface": "بوالہوس",
+        "meaning_hi": "वासना का लोभी",
+        "meaning_en": "lustful person"
+      },
+      {
+        "block": 0,
+        "stanza": 5,
+        "line": 0,
+        "token": 9,
+        "surface": "کی",
+        "meaning_hi": "की",
+        "meaning_en": "of"
+      },
+      {
+        "block": 0,
+        "stanza": 5,
+        "line": 0,
+        "token": 10,
+        "surface": "شرم",
+        "meaning_hi": "लाज",
+        "meaning_en": "shame"
+      },
+      {
+        "block": 0,
+        "stanza": 5,
+        "line": 1,
+        "token": 0,
+        "surface": "اپنے",
+        "meaning_hi": "स्वयं",
+        "meaning_en": "oneself"
+      },
+      {
+        "block": 0,
+        "stanza": 5,
+        "line": 1,
+        "token": 1,
+        "surface": "پہ",
+        "meaning_hi": "पर",
+        "meaning_en": "upon"
+      },
+      {
+        "block": 0,
+        "stanza": 5,
+        "line": 1,
+        "token": 2,
+        "surface": "اعتماد",
+        "meaning_hi": "विश्वास",
+        "meaning_en": "confidence"
+      },
+      {
+        "block": 0,
+        "stanza": 5,
+        "line": 1,
+        "token": 3,
+        "surface": "ہے",
+        "meaning_hi": "है",
+        "meaning_en": "is"
+      },
+      {
+        "block": 0,
+        "stanza": 5,
+        "line": 1,
+        "token": 4,
+        "surface": "غیر",
+        "meaning_hi": "प्रतिद्वंद्वी",
+        "meaning_en": "rival"
+      },
+      {
+        "block": 0,
+        "stanza": 5,
+        "line": 1,
+        "token": 5,
+        "surface": "کو",
+        "meaning_hi": "को",
+        "meaning_en": "object marker"
+      },
+      {
+        "block": 0,
+        "stanza": 5,
+        "line": 1,
+        "token": 6,
+        "surface": "آزمائے",
+        "meaning_hi": "परखे",
+        "meaning_en": "test"
+      },
+      {
+        "block": 0,
+        "stanza": 5,
+        "line": 1,
+        "token": 7,
+        "surface": "کیوں",
+        "meaning_hi": "क्यों",
+        "meaning_en": "why"
+      },
+      {
+        "block": 0,
+        "stanza": 6,
+        "line": 0,
+        "token": 0,
+        "surface": "واں",
+        "meaning_hi": "वहाँ",
+        "meaning_en": "there"
+      },
+      {
+        "block": 0,
+        "stanza": 6,
+        "line": 0,
+        "token": 1,
+        "surface": "وہ",
+        "meaning_hi": "वह",
+        "meaning_en": "that"
+      },
+      {
+        "block": 0,
+        "stanza": 6,
+        "line": 0,
+        "token": 2,
+        "surface": "غرورِ",
+        "meaning_hi": "अभिमान",
+        "meaning_en": "pride"
+      },
+      {
+        "block": 0,
+        "stanza": 6,
+        "line": 0,
+        "token": 3,
+        "surface": "عزّ",
+        "meaning_hi": "सम्मान",
+        "meaning_en": "honour"
+      },
+      {
+        "block": 0,
+        "stanza": 6,
+        "line": 0,
+        "token": 4,
+        "surface": "و",
+        "meaning_hi": "और",
+        "meaning_en": "and"
+      },
+      {
+        "block": 0,
+        "stanza": 6,
+        "line": 0,
+        "token": 5,
+        "surface": "ناز",
+        "meaning_hi": "नाज़",
+        "meaning_en": "charm"
+      },
+      {
+        "block": 0,
+        "stanza": 6,
+        "line": 0,
+        "token": 6,
+        "surface": "یاں",
+        "meaning_hi": "यहाँ",
+        "meaning_en": "here"
+      },
+      {
+        "block": 0,
+        "stanza": 6,
+        "line": 0,
+        "token": 7,
+        "surface": "یہ",
+        "meaning_hi": "यह",
+        "meaning_en": "this"
+      },
+      {
+        "block": 0,
+        "stanza": 6,
+        "line": 0,
+        "token": 8,
+        "surface": "حجابِ",
+        "meaning_hi": "संकोच",
+        "meaning_en": "reserve"
+      },
+      {
+        "block": 0,
+        "stanza": 6,
+        "line": 0,
+        "token": 9,
+        "surface": "پاس",
+        "meaning_hi": "लिहाज़",
+        "meaning_en": "regard"
+      },
+      {
+        "block": 0,
+        "stanza": 6,
+        "line": 0,
+        "token": 10,
+        "surface": "وضع",
+        "meaning_hi": "मर्यादा",
+        "meaning_en": "propriety"
+      },
+      {
+        "block": 0,
+        "stanza": 6,
+        "line": 1,
+        "token": 0,
+        "surface": "راہ",
+        "meaning_hi": "राह",
+        "meaning_en": "road"
+      },
+      {
+        "block": 0,
+        "stanza": 6,
+        "line": 1,
+        "token": 1,
+        "surface": "میں",
+        "meaning_hi": "में",
+        "meaning_en": "in"
+      },
+      {
+        "block": 0,
+        "stanza": 6,
+        "line": 1,
+        "token": 2,
+        "surface": "ہم",
+        "meaning_hi": "हम",
+        "meaning_en": "we"
+      },
+      {
+        "block": 0,
+        "stanza": 6,
+        "line": 1,
+        "token": 3,
+        "surface": "ملیں",
+        "meaning_hi": "मिलें",
+        "meaning_en": "meet"
+      },
+      {
+        "block": 0,
+        "stanza": 6,
+        "line": 1,
+        "token": 4,
+        "surface": "کہاں",
+        "meaning_hi": "कहाँ",
+        "meaning_en": "where"
+      },
+      {
+        "block": 0,
+        "stanza": 6,
+        "line": 1,
+        "token": 5,
+        "surface": "بزم",
+        "meaning_hi": "सभा",
+        "meaning_en": "gathering"
+      },
+      {
+        "block": 0,
+        "stanza": 6,
+        "line": 1,
+        "token": 6,
+        "surface": "میں",
+        "meaning_hi": "में",
+        "meaning_en": "in"
+      },
+      {
+        "block": 0,
+        "stanza": 6,
+        "line": 1,
+        "token": 7,
+        "surface": "وہ",
+        "meaning_hi": "वह",
+        "meaning_en": "beloved"
+      },
+      {
+        "block": 0,
+        "stanza": 6,
+        "line": 1,
+        "token": 8,
+        "surface": "بلائے",
+        "meaning_hi": "बुलाए",
+        "meaning_en": "invite"
+      },
+      {
+        "block": 0,
+        "stanza": 6,
+        "line": 1,
+        "token": 9,
+        "surface": "کیوں",
+        "meaning_hi": "क्यों",
+        "meaning_en": "why"
+      },
+      {
+        "block": 0,
+        "stanza": 7,
+        "line": 0,
+        "token": 0,
+        "surface": "ہاں",
+        "meaning_hi": "हाँ",
+        "meaning_en": "yes"
+      },
+      {
+        "block": 0,
+        "stanza": 7,
+        "line": 0,
+        "token": 1,
+        "surface": "وہ",
+        "meaning_hi": "वह",
+        "meaning_en": "beloved"
+      },
+      {
+        "block": 0,
+        "stanza": 7,
+        "line": 0,
+        "token": 2,
+        "surface": "نہیں",
+        "meaning_hi": "नहीं",
+        "meaning_en": "not"
+      },
+      {
+        "block": 0,
+        "stanza": 7,
+        "line": 0,
+        "token": 3,
+        "surface": "خدا",
+        "meaning_hi": "ईश्वर",
+        "meaning_en": "God"
+      },
+      {
+        "block": 0,
+        "stanza": 7,
+        "line": 0,
+        "token": 4,
+        "surface": "پرست",
+        "meaning_hi": "उपासक",
+        "meaning_en": "worshipper"
+      },
+      {
+        "block": 0,
+        "stanza": 7,
+        "line": 0,
+        "token": 5,
+        "surface": "جاؤ",
+        "meaning_hi": "जाओ",
+        "meaning_en": "very well"
+      },
+      {
+        "block": 0,
+        "stanza": 7,
+        "line": 0,
+        "token": 6,
+        "surface": "وہ",
+        "meaning_hi": "वह",
+        "meaning_en": "beloved"
+      },
+      {
+        "block": 0,
+        "stanza": 7,
+        "line": 0,
+        "token": 7,
+        "surface": "بے",
+        "meaning_hi": "बिना",
+        "meaning_en": "without"
+      },
+      {
+        "block": 0,
+        "stanza": 7,
+        "line": 0,
+        "token": 8,
+        "surface": "وفا",
+        "meaning_hi": "निष्ठा",
+        "meaning_en": "fidelity"
+      },
+      {
+        "block": 0,
+        "stanza": 7,
+        "line": 0,
+        "token": 9,
+        "surface": "سہی",
+        "meaning_hi": "सही",
+        "meaning_en": "granted"
+      },
+      {
+        "block": 0,
+        "stanza": 7,
+        "line": 1,
+        "token": 0,
+        "surface": "جس",
+        "meaning_hi": "जिस",
+        "meaning_en": "whoever"
+      },
+      {
+        "block": 0,
+        "stanza": 7,
+        "line": 1,
+        "token": 1,
+        "surface": "کو",
+        "meaning_hi": "को",
+        "meaning_en": "to"
+      },
+      {
+        "block": 0,
+        "stanza": 7,
+        "line": 1,
+        "token": 2,
+        "surface": "ہوں",
+        "meaning_hi": "हों",
+        "meaning_en": "are"
+      },
+      {
+        "block": 0,
+        "stanza": 7,
+        "line": 1,
+        "token": 3,
+        "surface": "دین",
+        "meaning_hi": "धर्म",
+        "meaning_en": "faith"
+      },
+      {
+        "block": 0,
+        "stanza": 7,
+        "line": 1,
+        "token": 4,
+        "surface": "و",
+        "meaning_hi": "और",
+        "meaning_en": "and"
+      },
+      {
+        "block": 0,
+        "stanza": 7,
+        "line": 1,
+        "token": 5,
+        "surface": "دل",
+        "meaning_hi": "हृदय",
+        "meaning_en": "heart"
+      },
+      {
+        "block": 0,
+        "stanza": 7,
+        "line": 1,
+        "token": 6,
+        "surface": "عزیز",
+        "meaning_hi": "प्रिय",
+        "meaning_en": "dear"
+      },
+      {
+        "block": 0,
+        "stanza": 7,
+        "line": 1,
+        "token": 7,
+        "surface": "اس",
+        "meaning_hi": "उस",
+        "meaning_en": "beloved"
+      },
+      {
+        "block": 0,
+        "stanza": 7,
+        "line": 1,
+        "token": 8,
+        "surface": "کی",
+        "meaning_hi": "की",
+        "meaning_en": "of"
+      },
+      {
+        "block": 0,
+        "stanza": 7,
+        "line": 1,
+        "token": 9,
+        "surface": "گلی",
+        "meaning_hi": "गली",
+        "meaning_en": "lane"
+      },
+      {
+        "block": 0,
+        "stanza": 7,
+        "line": 1,
+        "token": 10,
+        "surface": "میں",
+        "meaning_hi": "में",
+        "meaning_en": "into"
+      },
+      {
+        "block": 0,
+        "stanza": 7,
+        "line": 1,
+        "token": 11,
+        "surface": "جائے",
+        "meaning_hi": "जाए",
+        "meaning_en": "go"
+      },
+      {
+        "block": 0,
+        "stanza": 7,
+        "line": 1,
+        "token": 12,
+        "surface": "کیوں",
+        "meaning_hi": "क्यों",
+        "meaning_en": "why"
+      },
+      {
+        "block": 0,
+        "stanza": 8,
+        "line": 0,
+        "token": 0,
+        "surface": "غالبؔ",
+        "meaning_hi": "ग़ालिब",
+        "meaning_en": "Ghalib"
+      },
+      {
+        "block": 0,
+        "stanza": 8,
+        "line": 0,
+        "token": 1,
+        "surface": "خستہ",
+        "meaning_hi": "दुःखी",
+        "meaning_en": "broken-hearted"
+      },
+      {
+        "block": 0,
+        "stanza": 8,
+        "line": 0,
+        "token": 2,
+        "surface": "کے",
+        "meaning_hi": "के",
+        "meaning_en": "of"
+      },
+      {
+        "block": 0,
+        "stanza": 8,
+        "line": 0,
+        "token": 3,
+        "surface": "بغیر",
+        "meaning_hi": "बिना",
+        "meaning_en": "without"
+      },
+      {
+        "block": 0,
+        "stanza": 8,
+        "line": 0,
+        "token": 4,
+        "surface": "کون",
+        "meaning_hi": "कौन",
+        "meaning_en": "which"
+      },
+      {
+        "block": 0,
+        "stanza": 8,
+        "line": 0,
+        "token": 5,
+        "surface": "سے",
+        "meaning_hi": "से",
+        "meaning_en": "kind of"
+      },
+      {
+        "block": 0,
+        "stanza": 8,
+        "line": 0,
+        "token": 6,
+        "surface": "کام",
+        "meaning_hi": "काम",
+        "meaning_en": "affairs"
+      },
+      {
+        "block": 0,
+        "stanza": 8,
+        "line": 0,
+        "token": 7,
+        "surface": "بند",
+        "meaning_hi": "बंद",
+        "meaning_en": "halted"
+      },
+      {
+        "block": 0,
+        "stanza": 8,
+        "line": 0,
+        "token": 8,
+        "surface": "ہیں",
+        "meaning_hi": "हैं",
+        "meaning_en": "are"
+      },
+      {
+        "block": 0,
+        "stanza": 8,
+        "line": 1,
+        "token": 0,
+        "surface": "روئیے",
+        "meaning_hi": "रोइए",
+        "meaning_en": "weep"
+      },
+      {
+        "block": 0,
+        "stanza": 8,
+        "line": 1,
+        "token": 1,
+        "surface": "زار",
+        "meaning_hi": "बिलखकर",
+        "meaning_en": "bitterly"
+      },
+      {
+        "block": 0,
+        "stanza": 8,
+        "line": 1,
+        "token": 2,
+        "surface": "زار",
+        "meaning_hi": "बिलखकर",
+        "meaning_en": "bitterly (repetition)"
+      },
+      {
+        "block": 0,
+        "stanza": 8,
+        "line": 1,
+        "token": 3,
+        "surface": "کیا",
+        "meaning_hi": "क्या",
+        "meaning_en": "why"
+      },
+      {
+        "block": 0,
+        "stanza": 8,
+        "line": 1,
+        "token": 4,
+        "surface": "کیجیے",
+        "meaning_hi": "कीजिए",
+        "meaning_en": "do"
+      },
+      {
+        "block": 0,
+        "stanza": 8,
+        "line": 1,
+        "token": 5,
+        "surface": "ہائے",
+        "meaning_hi": "हाय",
+        "meaning_en": "alas"
+      },
+      {
+        "block": 0,
+        "stanza": 8,
+        "line": 1,
+        "token": 6,
+        "surface": "ہائے",
+        "meaning_hi": "हाय",
+        "meaning_en": "alas"
+      },
+      {
+        "block": 0,
+        "stanza": 8,
+        "line": 1,
+        "token": 7,
+        "surface": "کیوں",
+        "meaning_hi": "क्यों",
+        "meaning_en": "why"
+      }
+    ]
+  }
+]
