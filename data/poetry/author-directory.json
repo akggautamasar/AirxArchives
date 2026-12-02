@@ -1,0 +1,52 @@
+[
+  {
+    "id": "mirza-ghalib",
+    "name": "Mirza Ghalib",
+    "ur": "مرزا غالب",
+    "hi": "मिर्ज़ा ग़ालिब",
+    "years": "1797–1869",
+    "about": "Classical Urdu and Persian poet whose ghazals explore desire, ambiguity, mortality and existence.",
+    "source": "https://github.com/saadatm/ghalib",
+    "mode": "local_corpus"
+  },
+  {
+    "id": "ahmad-faraz",
+    "name": "Ahmad Faraz",
+    "ur": "احمد فراز",
+    "hi": "अहमद फ़राज़",
+    "years": "1931–2008",
+    "about": "Modern Urdu poet associated with romantic longing, separation and resistance.",
+    "source": "https://rekhta.org/poets/ahmad-faraz/ghazals",
+    "mode": "external_catalogue"
+  },
+  {
+    "id": "jaun-elia",
+    "name": "Jaun Elia",
+    "ur": "جون ایلیا",
+    "hi": "जौन एलिया",
+    "years": "1931–2002",
+    "about": "Urdu poet whose work engages with loss, irony and intellectual doubt.",
+    "source": "https://www.rekhta.org/poets/jaun-eliya/",
+    "mode": "external_catalogue"
+  },
+  {
+    "id": "mir-taqi-mir",
+    "name": "Mir Taqi Mir",
+    "ur": "میر تقی میر",
+    "hi": "मीर तक़ी मीर",
+    "years": "1723–1810",
+    "about": "A major classical Urdu poet known for his ghazals, whose collected writings also include prose.",
+    "source": "https://rekhta.org/poets/meer-taqi-meer/miiriyaat",
+    "mode": "external_catalogue"
+  },
+  {
+    "id": "daagh-dehlvi",
+    "name": "Daagh Dehlvi",
+    "ur": "داغ دہلوی",
+    "hi": "दाग़ देहलवी",
+    "years": "1831–1905",
+    "about": "Classical Urdu ghazal poet associated with conversational idiom, love and lyrical expression.",
+    "source": "https://www.rekhta.org/poets/dagh-dehlvi/ghazals",
+    "mode": "external_catalogue"
+  }
+]
