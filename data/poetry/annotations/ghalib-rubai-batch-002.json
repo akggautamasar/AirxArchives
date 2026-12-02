@@ -1,0 +1,574 @@
+[
+  {
+    "id": "ghalib-727f946d1845e66d",
+    "hi": [
+      "इन सीम के बीजों को कोई क्या जाने",
+      "भेजे हैं जो अरमुग़ाँ शह-ए-वाला ने",
+      "गिन कर देवेंगे हम दुआएँ सौ बार",
+      "फ़िरोज़े की तस्बीह के, हैं ये दाने"
+    ],
+    "roman": [
+      "In seem ke beejon ko koi kya jaane",
+      "Bheje hain jo armughaan shah-e-waala ne",
+      "Gin kar devenge ham duaaen sau baar",
+      "Firoze ki tasbeeh ke, hain ye daane"
+    ],
+    "translation_hi": "इन चाँदी के बीजों की क़द्र कौन समझे, जिन्हें ऊँचे दर्जे के बादशाह ने भेंट में भेजा है? हम उन्हें गिनकर सौ बार दुआ देंगे; ये फ़िरोज़े की माला के मनके जैसे हैं।",
+    "translation_en": "Who can understand the worth of these silver seeds sent as a gift by the exalted king? Counting them, we shall offer prayers a hundred times; these are the beads of a turquoise rosary.",
+    "interpretation_hi": "भेंट के दानों को कवि प्रार्थना की माला में रूपांतरित करता है। गिनती, कृतज्ञता और दुआ की छवियाँ एक साथ आती हैं। भेंट की सटीक प्रकृति पर यहाँ निश्चित दावा नहीं किया गया है।",
+    "interpretation_en": "The speaker converts the imagery of a royal gift into beads of prayer, combining counting with gratitude. The exact historical gift is not asserted here.",
+    "themes": [
+      "gratitude",
+      "gift",
+      "prayer"
+    ],
+    "record_id": "ghalib-727f946d1845e66d",
+    "urdu": [
+      "اِن سیم کے بِیجوں کو کوئی کیا جانے",
+      "بھیجے ہیں جو اَرمُغاں شہِ والا نے",
+      "گِن کر دیویں گے ہم دُعائیں سَو بار",
+      "فیروزے کی تسبیح کے، ہیں یہ دانے"
+    ],
+    "review_status": "draft",
+    "tokens": [
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 0,
+        "surface": "اِن",
+        "meaning_hi": "इन",
+        "meaning_en": "these"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 1,
+        "surface": "سیم",
+        "meaning_hi": "चाँदी",
+        "meaning_en": "silver"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 2,
+        "surface": "کے",
+        "meaning_hi": "के",
+        "meaning_en": "of"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 3,
+        "surface": "بِیجوں",
+        "meaning_hi": "बीजों",
+        "meaning_en": "seeds"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 4,
+        "surface": "کو",
+        "meaning_hi": "को",
+        "meaning_en": "object marker"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 5,
+        "surface": "کوئی",
+        "meaning_hi": "कोई",
+        "meaning_en": "anyone"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 6,
+        "surface": "کیا",
+        "meaning_hi": "क्या",
+        "meaning_en": "what"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 7,
+        "surface": "جانے",
+        "meaning_hi": "जाने",
+        "meaning_en": "know"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 0,
+        "surface": "بھیجے",
+        "meaning_hi": "भेजे",
+        "meaning_en": "sent"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 1,
+        "surface": "ہیں",
+        "meaning_hi": "हैं",
+        "meaning_en": "have"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 2,
+        "surface": "جو",
+        "meaning_hi": "जो",
+        "meaning_en": "which"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 3,
+        "surface": "اَرمُغاں",
+        "meaning_hi": "भेंट",
+        "meaning_en": "gift"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 4,
+        "surface": "شہِ",
+        "meaning_hi": "बादशाह",
+        "meaning_en": "king"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 5,
+        "surface": "والا",
+        "meaning_hi": "उच्च",
+        "meaning_en": "exalted"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 6,
+        "surface": "نے",
+        "meaning_hi": "ने",
+        "meaning_en": "ergative marker"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 0,
+        "surface": "گِن",
+        "meaning_hi": "गिन",
+        "meaning_en": "count"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 1,
+        "surface": "کر",
+        "meaning_hi": "कर",
+        "meaning_en": "having done"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 2,
+        "surface": "دیویں",
+        "meaning_hi": "देंगे",
+        "meaning_en": "shall give"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 3,
+        "surface": "گے",
+        "meaning_hi": "गे",
+        "meaning_en": "future marker"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 4,
+        "surface": "ہم",
+        "meaning_hi": "हम",
+        "meaning_en": "we"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 5,
+        "surface": "دُعائیں",
+        "meaning_hi": "दुआएँ",
+        "meaning_en": "prayers"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 6,
+        "surface": "سَو",
+        "meaning_hi": "सौ",
+        "meaning_en": "hundred"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 7,
+        "surface": "بار",
+        "meaning_hi": "बार",
+        "meaning_en": "times"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 0,
+        "surface": "فیروزے",
+        "meaning_hi": "फ़िरोज़े",
+        "meaning_en": "turquoise"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 1,
+        "surface": "کی",
+        "meaning_hi": "की",
+        "meaning_en": "of"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 2,
+        "surface": "تسبیح",
+        "meaning_hi": "तस्बीह",
+        "meaning_en": "prayer beads"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 3,
+        "surface": "کے",
+        "meaning_hi": "के",
+        "meaning_en": "of"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 4,
+        "surface": "ہیں",
+        "meaning_hi": "हैं",
+        "meaning_en": "are"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 5,
+        "surface": "یہ",
+        "meaning_hi": "ये",
+        "meaning_en": "these"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 6,
+        "surface": "دانے",
+        "meaning_hi": "दाने",
+        "meaning_en": "beads"
+      }
+    ]
+  },
+  {
+    "id": "ghalib-952083ad090ea71f",
+    "hi": [
+      "ऐ रौशनी-ए-दीदा शहाबुद्दीन ख़ाँ",
+      "कटता है बताओ किस तरह से रमज़ाँ",
+      "होती है तरावीह से फ़ुर्सत कब तक",
+      "सुनते हो तरावीह में कितना क़ुरआँ"
+    ],
+    "roman": [
+      "Ai raushani-e-deeda Shahabuddin Khan",
+      "Katta hai bataao kis tarah se Ramazaan",
+      "Hoti hai taraaveeh se fursat kab tak",
+      "Sunte ho taraaveeh mein kitna Quran"
+    ],
+    "translation_hi": "ऐ आँखों की रोशनी शहाबुद्दीन ख़ाँ, बताओ रमज़ान कैसे बीत रहा है? तरावीह की नमाज़ से कब फ़ुर्सत होती है और उसमें कितना क़ुरआन सुनते हो?",
+    "translation_en": "O light of my eyes, Shahabuddin Khan, tell me how Ramadan is passing. When do you finish the Tarawih prayers, and how much of the Quran do you hear in them?",
+    "interpretation_hi": "कवि एक प्रिय व्यक्ति से रमज़ान की दिनचर्या के बारे में आत्मीय प्रश्न पूछता है। आँखों की रोशनी स्नेह का रूपक है।",
+    "interpretation_en": "The affectionate address turns ordinary questions about Ramadan observance into a compact expression of personal closeness. The exact relationship is not asserted.",
+    "themes": [
+      "affection",
+      "Ramadan",
+      "everyday life"
+    ],
+    "record_id": "ghalib-952083ad090ea71f",
+    "urdu": [
+      "اے روشنیٔ دیدہ شہاب الدیں خاں",
+      "کٹتا ہے بتاؤ کس طرح سے رَمَضاں",
+      "ہوتی ہے تراویح سے فرصت کب تک",
+      "سُنتے ہو تراویح میں کتنا قرآں"
+    ],
+    "review_status": "draft",
+    "tokens": [
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 0,
+        "surface": "اے",
+        "meaning_hi": "हे",
+        "meaning_en": "O"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 1,
+        "surface": "روشنیٔ",
+        "meaning_hi": "रोशनी",
+        "meaning_en": "light"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 2,
+        "surface": "دیدہ",
+        "meaning_hi": "आँख",
+        "meaning_en": "eye"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 3,
+        "surface": "شہاب",
+        "meaning_hi": "शहाब",
+        "meaning_en": "Shahab (name)"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 4,
+        "surface": "الدیں",
+        "meaning_hi": "उद्दीन",
+        "meaning_en": "uddin (name component)"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 5,
+        "surface": "خاں",
+        "meaning_hi": "ख़ाँ",
+        "meaning_en": "Khan (title)"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 0,
+        "surface": "کٹتا",
+        "meaning_hi": "बीतता",
+        "meaning_en": "passes"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 1,
+        "surface": "ہے",
+        "meaning_hi": "है",
+        "meaning_en": "is"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 2,
+        "surface": "بتاؤ",
+        "meaning_hi": "बताओ",
+        "meaning_en": "tell"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 3,
+        "surface": "کس",
+        "meaning_hi": "किस",
+        "meaning_en": "which"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 4,
+        "surface": "طرح",
+        "meaning_hi": "तरह",
+        "meaning_en": "manner"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 5,
+        "surface": "سے",
+        "meaning_hi": "से",
+        "meaning_en": "in"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 6,
+        "surface": "رَمَضاں",
+        "meaning_hi": "रमज़ान",
+        "meaning_en": "Ramadan"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 0,
+        "surface": "ہوتی",
+        "meaning_hi": "होती",
+        "meaning_en": "occurs"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 1,
+        "surface": "ہے",
+        "meaning_hi": "है",
+        "meaning_en": "is"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 2,
+        "surface": "تراویح",
+        "meaning_hi": "तरावीह",
+        "meaning_en": "Tarawih prayers"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 3,
+        "surface": "سے",
+        "meaning_hi": "से",
+        "meaning_en": "from"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 4,
+        "surface": "فرصت",
+        "meaning_hi": "फ़ुर्सत",
+        "meaning_en": "free time"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 5,
+        "surface": "کب",
+        "meaning_hi": "कब",
+        "meaning_en": "when"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 6,
+        "surface": "تک",
+        "meaning_hi": "तक",
+        "meaning_en": "by"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 0,
+        "surface": "سُنتے",
+        "meaning_hi": "सुनते",
+        "meaning_en": "listen"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 1,
+        "surface": "ہو",
+        "meaning_hi": "हो",
+        "meaning_en": "you do"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 2,
+        "surface": "تراویح",
+        "meaning_hi": "तरावीह",
+        "meaning_en": "Tarawih prayers"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 3,
+        "surface": "میں",
+        "meaning_hi": "में",
+        "meaning_en": "in"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 4,
+        "surface": "کتنا",
+        "meaning_hi": "कितना",
+        "meaning_en": "how much"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 5,
+        "surface": "قرآں",
+        "meaning_hi": "क़ुरआन",
+        "meaning_en": "Quran"
+      }
+    ]
+  }
+]
