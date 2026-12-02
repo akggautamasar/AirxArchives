@@ -1,0 +1,29 @@
+name: Import public-domain poetry
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/import-poetry.yml'
+permissions:
+  contents: write
+concurrency:
+  group: poetry-import
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Build pinned corpus
+        run: python3 scripts/import_ghalib.py
+      - name: Check output and commit
+        run: |
+          python3 -c 'import json; from pathlib import Path; p=Path("data/poetry/generated/coverage.json"); r=json.loads(p.read_text()); assert not r["missing"]; assert r["imported_source_paths"]==r["catalogue_entries"]; print({k:v for k,v in r.items() if k!="unresolved_vocabulary"})'
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/poetry/generated
+          if ! git diff --cached --quiet; then
+            git commit -m "Import pinned CC0 Ghalib corpus"
+            git push origin HEAD:main
+          fi
