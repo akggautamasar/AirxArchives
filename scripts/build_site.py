@@ -1,0 +1,146 @@
+#!/usr/bin/env python3
+"""Build the read-only AirArchives website from checked-in source records."""
+import html
+import json
+import re
+import unicodedata
+from collections import Counter
+from pathlib import Path
+from urllib.parse import urlparse
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data/poetry"
+OUT = ROOT / "dist"
+SECTIONS = ["Poetry & Literature", "Great Quotations", "Psychology", "Philosophy", "Logical Fallacies", "Mental Models", "Cognitive Biases", "Great Thinkers", "Books & Essays", "Thought Experiments", "Life & Wisdom", "Historical Ideas", "Human Behaviour", "Paradoxes", "Relationships", "Intellectual Concepts", "Schools of Thought", "Socratic Questions"]
+CSS = """
+:root{color-scheme:light;--paper:#f7f4ec;--ink:#262d2a;--muted:#59665d;--line:#d8ddd1;--card:#fffdf8;--accent:#215f50}
+[data-theme=dark]{color-scheme:dark;--paper:#141b19;--ink:#e8eee9;--muted:#b4c2b9;--line:#3c4b44;--card:#1c2622;--accent:#a6d8c4}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 system-ui,sans-serif}header,main,footer{max-width:1050px;margin:auto;padding:24px}header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line)}a{color:var(--accent)}header a{font-weight:700;text-decoration:none}.brand{font-family:Georgia,serif;font-size:27px}nav{display:flex;gap:16px;flex-wrap:wrap}h1,h2,h3{line-height:1.3}h1{font:clamp(32px,6vw,58px)/1.1 Georgia,serif;margin:20px 0}h2{font:28px Georgia,serif}.muted,small{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:12px}.card,article,aside{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}.card a{text-decoration:none;font-weight:700}.card p{margin:5px 0}.stat{font-size:30px;font-weight:700}.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}input,select,button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:9px 12px}input{width:min(100%,520px)}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}.urdu{font-family:"Noto Nastaliq Urdu","Noto Naskh Arabic",serif;line-height:2.5;font-size:clamp(24px,4vw,36px);text-align:center;direction:rtl}.word{font:inherit;line-height:inherit;padding:0 3px;border:0;border-bottom:1px dotted var(--accent);background:transparent}.word[data-level=none]{border-color:var(--line)}.word:hover{background:var(--paper)}.stanza{padding:12px 0;border-bottom:1px solid var(--line)}.translation{text-align:center;margin:0 0 8px}.meaning{position:sticky;bottom:0;box-shadow:0 -4px 22px #0002;z-index:3;max-height:36vh;overflow:auto}.meaning h3{margin:0}.notice{border-left:4px solid var(--accent);padding:10px 14px;background:var(--card)}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}footer{border-top:1px solid var(--line);text-align:center;margin-top:36px}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:9px;border-bottom:1px solid var(--line)}[hidden]{display:none!important}@media(max-width:540px){header,main,footer{padding:15px}.card,article,aside{padding:13px}}
+"""
+JS = """
+const $=s=>document.querySelector(s);
+try{document.documentElement.dataset.theme=localStorage.getItem('air-theme')||'light'}catch(e){}
+$('#theme').addEventListener('click',()=>{let t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;try{localStorage.setItem('air-theme',t)}catch(e){}});
+function norm(s){return s.normalize('NFKC').replace(/[\\u064b-\\u065f\\u0670\\u0640]/g,'').toLowerCase().trim()}
+const q=$('#query'),kind=$('#kind'),status=$('#status'),items=[...document.querySelectorAll('[data-search]')];
+function filter(){let n=0;for(const el of items){let ok=(!q||norm(el.dataset.search).includes(norm(q.value)))&&(!kind||!kind.value||el.dataset.kind===kind.value)&&(!status||!status.value||el.dataset.status===status.value);el.hidden=!ok;if(ok)n++}if($('#results'))$('#results').textContent=n+' results'}
+if(q){q.addEventListener('input',filter);if(kind)kind.addEventListener('change',filter);if(status)status.addEventListener('change',filter);filter()}
+document.addEventListener('click',e=>{const w=e.target.closest('.word');if(!w)return;const panel=$('#meaning');panel.hidden=false;$('#surface').textContent=w.textContent;$('#meaning-hi').textContent=w.dataset.hi||'अर्थ उपलब्ध नहीं';$('#meaning-en').textContent=w.dataset.en||'Meaning not yet available';$('#meaning-level').textContent=w.dataset.level==='context'?'Contextual annotation (draft, unless reviewed)':w.dataset.level==='candidate'?'General dictionary candidate — not a contextual interpretation':'Pending annotation';});
+if($('#close-meaning'))$('#close-meaning').addEventListener('click',()=>$('#meaning').hidden=true);
+if($('#random'))$('#random').addEventListener('click',()=>{const a=items.filter(x=>!x.hidden).map(x=>x.querySelector('a')).filter(Boolean);if(a.length)location.href=a[Math.floor(Math.random()*a.length)].href});
+"""
+def esc(v):
+    return html.escape(str(v if v is not None else ""), quote=True)
+def read(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+def write(path, content):
+    p=OUT/path
+    p.parent.mkdir(parents=True,exist_ok=True)
+    p.write_text(content,encoding="utf-8")
+def page(title,body):
+    return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(title)+' | AirArchives</title><link rel="stylesheet" href="/assets/site.css"><script src="/assets/site.js" defer></script></head><body><header><a class="brand" href="/">AirArchives</a><nav><a href="/poetry/">Poetry</a><a href="/dictionary/">Dictionary</a><a href="/about/">About</a><button id="theme" type="button">Light / dark</button></nav></header><main>'+body+'</main><footer>Made with ❤️ by Air · An Archive of Human Thought</footer></body></html>'
+def safe_url(v):
+    u=urlparse(v or "")
+    return v if u.scheme=="https" and u.netloc else ""
+def meaning_word(surface, a, overlay):
+    # Never use a contextual annotation unless the exact occurrence matches.
+    if overlay and overlay.get("surface")==surface and overlay.get("meaning_hi") and overlay.get("meaning_en"):
+        hi,en,level=overlay["meaning_hi"],overlay["meaning_en"],"context"
+    elif a and a.get("surface")==surface:
+        if a.get("contextual_hi") and a.get("contextual_en"):
+            hi,en,level=a["contextual_hi"],a["contextual_en"],"context"
+        else:
+            d=a.get("dictionary_candidates") or {}
+            hi,en,level=d.get("hi"),d.get("en"),"candidate" if d else "none"
+    else:
+        hi,en,level="","","none"
+    return '<button type="button" class="word" data-hi="'+esc(hi)+'" data-en="'+esc(en)+'" data-level="'+level+'">'+esc(surface)+'</button>'
+def tokenize_line(line, annotations, overlay, b,s,l):
+    # Preserve original punctuation and spaces; only annotate exact aligned tokens.
+    chunks=re.split(r"(\s+)",line)
+    result=[]; i=0
+    for chunk in chunks:
+        if not chunk or chunk.isspace():
+            result.append(esc(chunk)); continue
+        # Source tokens strip punctuation; preserve it separately for display.
+        m=re.match(r"^([^\w\u0600-\u06ff]*)(.*?)([^\w\u0600-\u06ff]*|[،؛؟]+)$",chunk)
+        prefix,core,suffix=m.groups() if m else ("",chunk,"")
+        core2=core.strip("،؛؟!.,:()[]«»")
+        if not core2:
+            result.append(esc(chunk));continue
+        if core2!=core:
+            pos=core.find(core2);prefix+=core[:pos];suffix=core[pos+len(core2):]+suffix;core=core2
+        key=(s,l,i)
+        result.extend([esc(prefix),meaning_word(core,annotations.get(key),overlay.get((b,s,l,i))),esc(suffix)])
+        i+=1
+    return "".join(result)
+def build():
+    OUT.mkdir(exist_ok=True)
+    write("assets/site.css",CSS);write("assets/site.js",JS)
+    base=DATA/"generated"
+    index=read(base/"index.json")
+    coverage=read(base/"coverage.json")
+    dictionary=read(DATA/"dictionary/seed.json")
+    overlays={}
+    for f in sorted((DATA/"annotations").glob("*.json")):
+        for a in read(f):
+            rid=a.get("record_id") or a.get("id")
+            if rid in overlays: raise ValueError("Duplicate annotation overlay: "+rid)
+            overlays[rid]=a
+    cards=[];types=Counter(); annotated=0;review=0
+    for entry in index:
+        r=read(base/entry["file"]);rid=r["id"]
+        if rid!=entry["id"] or not re.fullmatch(r"[a-z0-9-]+",rid):raise ValueError("Invalid record ID")
+        a=overlays.get(rid,{})
+        title=r.get("title_ur") or entry["path"]
+        kind=r.get("type","other");types[kind]+=1
+        blocks=r.get("blocks",[])
+        needs_review=not blocks or any(b.get("status")=="needs_markup_review" for b in blocks)
+        if needs_review:review+=1
+        # Overlay text must match parsed source in sequence before translations are displayed.
+        source_lines=[line for b in blocks for stanza in b.get("stanzas",[]) for line in stanza]
+        aligned=bool(a) and a.get("urdu")==source_lines
+        if aligned:annotated+=1
+        overlay={(x["block"],x["stanza"],x["line"],x["token"]):x for x in a.get("tokens",[])} if aligned else {}
+        reader=[]; line_no=0
+        for bi,b in enumerate(blocks):
+            if b.get("status")=="needs_markup_review":
+                reader.append('<p class="notice">This block requires textual review. Read the source edition below; unverified markup is not presented as a clean poem.</p>')
+                continue
+            lookup={(x["stanza"],x["line"],x["token"]):x for x in b.get("word_annotations",[])}
+            for si,stanza in enumerate(b.get("stanzas",[])):
+                reader.append('<div class="stanza">')
+                for li,line in enumerate(stanza):
+                    reader.append('<div class="urdu" lang="ur" dir="rtl">'+tokenize_line(line,lookup,overlay,bi,si,li)+'</div>')
+                    if aligned:
+                        for field,lang in [("hi","hi"),("roman","en")]:
+                            lines=a.get(field) or []
+                            if line_no<len(lines):reader.append('<p class="translation" lang="'+lang+'">'+esc(lines[line_no])+'</p>')
+                    line_no+=1
+                reader.append('</div>')
+        source=safe_url(r.get("source_url"))
+        interpretation=""
+        if aligned:
+            for field,label in [("translation_hi","हिंदी अर्थ"),("translation_en","English meaning"),("interpretation_hi","हिंदी व्याख्या"),("interpretation_en","Interpretation")]:
+                if a.get(field):interpretation+='<h2>'+label+'</h2><p>'+esc(a[field])+'</p>'
+        else:interpretation='<p class="notice">Translations and contextual meanings are incomplete. Dictionary suggestions are drafts, not verified literary interpretations.</p>'
+        status="review" if needs_review else "annotated" if aligned else "pending"
+        body='<p><a href="/poetry/">← Poetry library</a> · Mirza Ghalib · '+esc(kind)+'</p><h1 class="urdu" lang="ur">'+esc(title)+'</h1><p class="muted">Source record · '+esc(status)+' · '+esc(r.get("rights"))+'</p><article>'+("".join(reader) or '<p>No clean verse extracted yet.</p>')+'</article>'+interpretation
+        body+='<h2>Source and attribution</h2><p>Javeria Masood / Urdu Mehfil; web edition by Saadat. '+('<a href="'+esc(source)+'">Original source edition</a>' if source else 'Source link unavailable')+'</p><details><summary>Raw source and textual notes</summary><pre>'+esc(r.get("raw_pollen"))+'</pre></details><aside class="meaning" id="meaning" hidden aria-live="polite"><button id="close-meaning" type="button">Close</button><h3 id="surface" lang="ur"></h3><small id="meaning-level"></small><p id="meaning-hi" lang="hi"></p><p id="meaning-en"></p></aside>'
+        write("poetry/"+rid+"/index.html",page(title,body))
+        search=" ".join([title,entry["path"],kind,"Mirza Ghalib ग़ालिब غالب",*source_lines,*((a.get("hi") or []) if aligned else []),*((a.get("roman") or []) if aligned else []),*((a.get("themes") or []) if aligned else [])])
+        cards.append('<article class="card" data-search="'+esc(search)+'" data-kind="'+esc(kind)+'" data-status="'+status+'"><a href="/poetry/'+rid+'/"><div class="urdu" lang="ur">'+esc(title)+'</div></a><small>'+esc(kind)+' · '+status+'</small></article>')
+    options="".join('<option value="'+esc(k)+'">'+esc(k)+' ('+str(v)+')</option>' for k,v in sorted(types.items()))
+    body='<h1>Poetry &amp; Literature</h1><p>Mirza Ghalib · '+str(len(index))+' source records, including variants and non-ghazal forms.</p><div class="row"><label>Search <input id="query" type="search" placeholder="Urdu, Hindi, Roman Urdu where available"></label><label>Form <select id="kind"><option value="">All forms</option>'+options+'</select></label><label>Coverage <select id="status"><option value="">All</option><option value="annotated">Annotated</option><option value="pending">Pending annotation</option><option value="review">Markup review</option></select></label><button id="random">Random work</button></div><p id="results" aria-live="polite"></p><div class="grid">'+''.join(cards)+'</div>'
+    write("poetry/index.html",page("Poetry & Literature",body))
+    rows=[]
+    for word,d in sorted(dictionary.items()):
+        rows.append('<tr data-search="'+esc(" ".join([word,d.get("hi",""),d.get("en","")]))+'"><td lang="ur" dir="rtl">'+esc(word)+'</td><td lang="hi">'+esc(d.get("hi"))+'</td><td>'+esc(d.get("en"))+'</td></tr>')
+    write("dictionary/index.html",page("Literary dictionary",'<h1>Literary dictionary</h1><p>General Urdu vocabulary candidates. Contextual meanings are shown separately in the reader.</p><label>Search <input id="query" type="search" placeholder="Urdu, Hindi or English"></label><p id="results"></p><table><thead><tr><th>Urdu</th><th>Hindi</th><th>English</th></tr></thead><tbody>'+''.join(rows)+'</tbody></table>'))
+    sections='<div class="grid">'+''.join('<div class="card">'+('<a href="/poetry/">'+esc(s)+'</a><p>'+str(len(index))+' source records</p>' if i==0 else '<strong>'+esc(s)+'</strong><p class="muted">Planned · collection not published</p>')+'</div>' for i,s in enumerate(SECTIONS))+'</div>'
+    stats=[(len(index),"Literary source records"),(len(dictionary),"Dictionary entries (draft)"),(annotated,"Aligned annotation overlays"),(review,"Records requiring markup review")]
+    write("index.html",page("An Archive of Human Thought",'<p class="muted">Literature · Wisdom · Ideas</p><h1>An Archive of Human Thought.</h1><p>Explore literature and the ideas that shape the way we understand the world.</p><p><a href="/poetry/">Explore the poetry library →</a> · <a href="/dictionary/">Open dictionary</a></p><div class="grid">'+''.join('<div class="card"><div class="stat">'+str(n)+'</div>'+esc(label)+'</div>' for n,label in stats)+'</div><h2>Explore the archive</h2>'+sections))
+    write("about/index.html",page("About",'<h1>About AirArchives</h1><p>A data-first archive of human thought. The initial collection uses the CC0 Ghalib web edition. The original edition, variants and draft annotation status are preserved. Contemporary copyrighted texts require permission.</p><p><a href="https://github.com/akggautamasar/AirxArchives">Source repository</a> · <a href="https://github.com/saadatm/ghalib">Ghalib source edition</a></p>'))
+    print(json.dumps({"source_records":len(index),"dictionary_entries":len(dictionary),"aligned_overlays":annotated,"markup_review":review,"forms":dict(types)},ensure_ascii=False))
+if __name__=="__main__":
+    build()
