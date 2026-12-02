@@ -10,3 +10,11 @@
 - Static website: all sections navigable, individual readers, bilingual explainers, source links, related reading, universal keyword search, local bookmarks and notes, mobile-friendly styles. No account sync, admin panel or semantic search yet.
 - Build verification workflow: https://github.com/akggautamasar/AirxArchives/actions/runs/46927402911
 - Live deployment not verified. Next: resolve source markup safely; annotate complete ghazals; acquire licensed additional corpora; expand verified quotations and evidence-backed articles; test browser interactions and deployment.
+
+## Poetry-first enrichment update
+
+- Seven fully enriched draft source records: four rubaiyat, two short ghazal records and the 10-couplet Ishq mujh ko nahin ghazal (134 tokens). Total 301 contextual word occurrences across seven records. Full line-by-line Devanagari, Roman Urdu (Hinglish), English and Urdu.
+- Default poetry browse filter shows fully enriched drafts; unfinished records remain accessible through All source records. Completion audit generated at /poetry/coverage.json. Completion requires exact source-line alignment, all three language renderings, complete contextual Hindi/English word coverage and both interpretations.
+- The Ishq ghazal uses a source-specific extraction that removes a verified footnote marker; raw source remains intact. Translations and contextual meanings remain editorial drafts.
+- Extended CI: https://github.com/akggautamasar/AirxArchives/actions/runs/46928527320
+- Remaining: enrich the other source records in batches; prioritize ghazals, resolve textual markup and validate meanings. Live deployment not verified.
