@@ -4,6 +4,7 @@ on:
     paths:
       - 'scripts/build_site.py'
       - 'data/poetry/**'
+      - 'data/knowledge/**'
       - '.github/workflows/verify-site.yml'
   pull_request:
   workflow_dispatch:
@@ -30,3 +31,25 @@ jobs:
               assert Path(p).is_file(),p
           print('Verified',len(index),'literary reader pages')
           PY
+      - name: Verify knowledge and navigation
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          from html.parser import HTMLParser
+          root=Path('dist')
+          entries=json.loads(Path('data/knowledge/entries.json').read_text())
+          assert {x['section'] for x in entries}==set(range(2,19))
+          for x in entries:
+              assert (root/'ideas'/x['id']/'index.html').is_file(),x['id']
+          class Links(HTMLParser):
+              def handle_starttag(self,tag,attrs):
+                  for key,value in attrs:
+                      if key in ('href','src') and value and value.startswith('/') and not value.startswith('//'):
+                          p=root/value.lstrip('/').split('#')[0].split('?')[0]
+                          assert p.is_file() or (p/'index.html').is_file(),(file,value)
+          for file in root.rglob('*.html'):
+              Links().feed(file.read_text(encoding='utf-8'))
+          print('Verified knowledge entries:',len(entries))
+          PY
+          node --check dist/assets/site.js
