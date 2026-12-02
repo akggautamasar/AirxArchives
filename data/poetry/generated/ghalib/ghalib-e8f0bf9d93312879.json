@@ -1,0 +1,718 @@
+{
+  "id": "ghalib-e8f0bf9d93312879",
+  "author_id": "mirza-ghalib",
+  "type": "other",
+  "title_ur": "وفا جفا کی طلب گار ہوتی آئی ہے",
+  "source_path": "ضمیمہ-اول/وفا-جفا-کی-طلب-گار-ہوتی-آئی-ہے.html.pm",
+  "source_blob_sha": "e8f0bf9d93312879b7e3887a24f321e98a7c7a01",
+  "source_commit": "03fcabc61d8b00dc7415aeaddc009957688e4f8c",
+  "source_url": "https://github.com/saadatm/ghalib/blob/03fcabc61d8b00dc7415aeaddc009957688e4f8c/%D8%B6%D9%85%DB%8C%D9%85%DB%81-%D8%A7%D9%88%D9%84/%D9%88%D9%81%D8%A7-%D8%AC%D9%81%D8%A7-%DA%A9%DB%8C-%D8%B7%D9%84%D8%A8-%DA%AF%D8%A7%D8%B1-%DB%81%D9%88%D8%AA%DB%8C-%D8%A2%D8%A6%DB%8C-%DB%81%DB%92.html.pm",
+  "rights": "CC0-1.0",
+  "raw_pollen": "#lang pollen\n\n◊(define-meta title \"وفا جفا کی طلب گار ہوتی آئی ہے\")\n\n◊غزل{\nوفا جفا کی طلب گار ہوتی آئی ہے\nازل کے دن سے یہ اے یار ہوتی آئی ہے\n\nجوابِ جنّتِ بزمِ نشاطِ جاناں ہے\nمری نگاہ جو خونبار ہوتی آئی ہے\n\nنموئے جوشِ جنوں وحشیو! مبارک باد\nبہار ہدیۂ انظار ہوتی آئی ہے\n\nدل و دماغِ وفا پیشگاں کی خیر نہیں\nجگر سے آہِ شرر بار ہوتی آئی ہے\n\n}\n",
+  "blocks": [
+    {
+      "type": "ghazal",
+      "status": "parsed_unreviewed",
+      "stanzas": [
+        [
+          "وفا جفا کی طلب گار ہوتی آئی ہے",
+          "ازل کے دن سے یہ اے یار ہوتی آئی ہے"
+        ],
+        [
+          "جوابِ جنّتِ بزمِ نشاطِ جاناں ہے",
+          "مری نگاہ جو خونبار ہوتی آئی ہے"
+        ],
+        [
+          "نموئے جوشِ جنوں وحشیو! مبارک باد",
+          "بہار ہدیۂ انظار ہوتی آئی ہے"
+        ],
+        [
+          "دل و دماغِ وفا پیشگاں کی خیر نہیں",
+          "جگر سے آہِ شرر بار ہوتی آئی ہے"
+        ]
+      ],
+      "word_annotations": [
+        {
+          "stanza": 0,
+          "line": 0,
+          "token": 0,
+          "surface": "وفا",
+          "dictionary_candidates": {
+            "hi": "निष्ठा",
+            "en": "faithfulness",
+            "status": "draft_dictionary_candidate"
+          },
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "dictionary_candidate"
+        },
+        {
+          "stanza": 0,
+          "line": 0,
+          "token": 1,
+          "surface": "جفا",
+          "dictionary_candidates": {
+            "hi": "निर्दयता",
+            "en": "cruelty",
+            "status": "draft_dictionary_candidate"
+          },
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "dictionary_candidate"
+        },
+        {
+          "stanza": 0,
+          "line": 0,
+          "token": 2,
+          "surface": "کی",
+          "dictionary_candidates": {
+            "hi": "की",
+            "en": "of",
+            "status": "draft_dictionary_candidate"
+          },
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "dictionary_candidate"
+        },
+        {
+          "stanza": 0,
+          "line": 0,
+          "token": 3,
+          "surface": "طلب",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 0,
+          "line": 0,
+          "token": 4,
+          "surface": "گار",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 0,
+          "line": 0,
+          "token": 5,
+          "surface": "ہوتی",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 0,
+          "line": 0,
+          "token": 6,
+          "surface": "آئی",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 0,
+          "line": 0,
+          "token": 7,
+          "surface": "ہے",
+          "dictionary_candidates": {
+            "hi": "है",
+            "en": "is",
+            "status": "draft_dictionary_candidate"
+          },
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "dictionary_candidate"
+        },
+        {
+          "stanza": 0,
+          "line": 1,
+          "token": 0,
+          "surface": "ازل",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 0,
+          "line": 1,
+          "token": 1,
+          "surface": "کے",
+          "dictionary_candidates": {
+            "hi": "के",
+            "en": "of",
+            "status": "draft_dictionary_candidate"
+          },
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "dictionary_candidate"
+        },
+        {
+          "stanza": 0,
+          "line": 1,
+          "token": 2,
+          "surface": "دن",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 0,
+          "line": 1,
+          "token": 3,
+          "surface": "سے",
+          "dictionary_candidates": {
+            "hi": "से",
+            "en": "from; with",
+            "status": "draft_dictionary_candidate"
+          },
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "dictionary_candidate"
+        },
+        {
+          "stanza": 0,
+          "line": 1,
+          "token": 4,
+          "surface": "یہ",
+          "dictionary_candidates": {
+            "hi": "यह",
+            "en": "this",
+            "status": "draft_dictionary_candidate"
+          },
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "dictionary_candidate"
+        },
+        {
+          "stanza": 0,
+          "line": 1,
+          "token": 5,
+          "surface": "اے",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 0,
+          "line": 1,
+          "token": 6,
+          "surface": "یار",
+          "dictionary_candidates": {
+            "hi": "प्रिय, मित्र",
+            "en": "beloved; friend",
+            "status": "draft_dictionary_candidate"
+          },
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "dictionary_candidate"
+        },
+        {
+          "stanza": 0,
+          "line": 1,
+          "token": 7,
+          "surface": "ہوتی",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 0,
+          "line": 1,
+          "token": 8,
+          "surface": "آئی",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 0,
+          "line": 1,
+          "token": 9,
+          "surface": "ہے",
+          "dictionary_candidates": {
+            "hi": "है",
+            "en": "is",
+            "status": "draft_dictionary_candidate"
+          },
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "dictionary_candidate"
+        },
+        {
+          "stanza": 1,
+          "line": 0,
+          "token": 0,
+          "surface": "جوابِ",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 1,
+          "line": 0,
+          "token": 1,
+          "surface": "جنّتِ",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 1,
+          "line": 0,
+          "token": 2,
+          "surface": "بزمِ",
+          "dictionary_candidates": {
+            "hi": "सभा",
+            "en": "gathering",
+            "status": "draft_dictionary_candidate"
+          },
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "dictionary_candidate"
+        },
+        {
+          "stanza": 1,
+          "line": 0,
+          "token": 3,
+          "surface": "نشاطِ",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 1,
+          "line": 0,
+          "token": 4,
+          "surface": "جاناں",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 1,
+          "line": 0,
+          "token": 5,
+          "surface": "ہے",
+          "dictionary_candidates": {
+            "hi": "है",
+            "en": "is",
+            "status": "draft_dictionary_candidate"
+          },
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "dictionary_candidate"
+        },
+        {
+          "stanza": 1,
+          "line": 1,
+          "token": 0,
+          "surface": "مری",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 1,
+          "line": 1,
+          "token": 1,
+          "surface": "نگاہ",
+          "dictionary_candidates": {
+            "hi": "दृष्टि",
+            "en": "gaze",
+            "status": "draft_dictionary_candidate"
+          },
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "dictionary_candidate"
+        },
+        {
+          "stanza": 1,
+          "line": 1,
+          "token": 2,
+          "surface": "جو",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 1,
+          "line": 1,
+          "token": 3,
+          "surface": "خونبار",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 1,
+          "line": 1,
+          "token": 4,
+          "surface": "ہوتی",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 1,
+          "line": 1,
+          "token": 5,
+          "surface": "آئی",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 1,
+          "line": 1,
+          "token": 6,
+          "surface": "ہے",
+          "dictionary_candidates": {
+            "hi": "है",
+            "en": "is",
+            "status": "draft_dictionary_candidate"
+          },
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "dictionary_candidate"
+        },
+        {
+          "stanza": 2,
+          "line": 0,
+          "token": 0,
+          "surface": "نموئے",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 2,
+          "line": 0,
+          "token": 1,
+          "surface": "جوشِ",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 2,
+          "line": 0,
+          "token": 2,
+          "surface": "جنوں",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 2,
+          "line": 0,
+          "token": 3,
+          "surface": "وحشیو",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 2,
+          "line": 0,
+          "token": 4,
+          "surface": "مبارک",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 2,
+          "line": 0,
+          "token": 5,
+          "surface": "باد",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 2,
+          "line": 1,
+          "token": 0,
+          "surface": "بہار",
+          "dictionary_candidates": {
+            "hi": "वसंत",
+            "en": "spring",
+            "status": "draft_dictionary_candidate"
+          },
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "dictionary_candidate"
+        },
+        {
+          "stanza": 2,
+          "line": 1,
+          "token": 1,
+          "surface": "ہدیۂ",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 2,
+          "line": 1,
+          "token": 2,
+          "surface": "انظار",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 2,
+          "line": 1,
+          "token": 3,
+          "surface": "ہوتی",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 2,
+          "line": 1,
+          "token": 4,
+          "surface": "آئی",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 2,
+          "line": 1,
+          "token": 5,
+          "surface": "ہے",
+          "dictionary_candidates": {
+            "hi": "है",
+            "en": "is",
+            "status": "draft_dictionary_candidate"
+          },
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "dictionary_candidate"
+        },
+        {
+          "stanza": 3,
+          "line": 0,
+          "token": 0,
+          "surface": "دل",
+          "dictionary_candidates": {
+            "hi": "हृदय, मन",
+            "en": "heart; mind",
+            "status": "draft_dictionary_candidate"
+          },
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "dictionary_candidate"
+        },
+        {
+          "stanza": 3,
+          "line": 0,
+          "token": 1,
+          "surface": "و",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 3,
+          "line": 0,
+          "token": 2,
+          "surface": "دماغِ",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 3,
+          "line": 0,
+          "token": 3,
+          "surface": "وفا",
+          "dictionary_candidates": {
+            "hi": "निष्ठा",
+            "en": "faithfulness",
+            "status": "draft_dictionary_candidate"
+          },
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "dictionary_candidate"
+        },
+        {
+          "stanza": 3,
+          "line": 0,
+          "token": 4,
+          "surface": "پیشگاں",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 3,
+          "line": 0,
+          "token": 5,
+          "surface": "کی",
+          "dictionary_candidates": {
+            "hi": "की",
+            "en": "of",
+            "status": "draft_dictionary_candidate"
+          },
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "dictionary_candidate"
+        },
+        {
+          "stanza": 3,
+          "line": 0,
+          "token": 6,
+          "surface": "خیر",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 3,
+          "line": 0,
+          "token": 7,
+          "surface": "نہیں",
+          "dictionary_candidates": {
+            "hi": "नहीं",
+            "en": "not",
+            "status": "draft_dictionary_candidate"
+          },
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "dictionary_candidate"
+        },
+        {
+          "stanza": 3,
+          "line": 1,
+          "token": 0,
+          "surface": "جگر",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 3,
+          "line": 1,
+          "token": 1,
+          "surface": "سے",
+          "dictionary_candidates": {
+            "hi": "से",
+            "en": "from; with",
+            "status": "draft_dictionary_candidate"
+          },
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "dictionary_candidate"
+        },
+        {
+          "stanza": 3,
+          "line": 1,
+          "token": 2,
+          "surface": "آہِ",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 3,
+          "line": 1,
+          "token": 3,
+          "surface": "شرر",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 3,
+          "line": 1,
+          "token": 4,
+          "surface": "بار",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 3,
+          "line": 1,
+          "token": 5,
+          "surface": "ہوتی",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 3,
+          "line": 1,
+          "token": 6,
+          "surface": "آئی",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 3,
+          "line": 1,
+          "token": 7,
+          "surface": "ہے",
+          "dictionary_candidates": {
+            "hi": "है",
+            "en": "is",
+            "status": "draft_dictionary_candidate"
+          },
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "dictionary_candidate"
+        }
+      ]
+    }
+  ],
+  "translation_hi": null,
+  "translation_en": null,
+  "transliteration_hi": null,
+  "transliteration_roman": null,
+  "interpretation": null,
+  "review_status": "annotations_pending"
+}

@@ -1,0 +1,217 @@
+{
+  "id": "ghalib-f1f3066aacdd61c7",
+  "author_id": "mirza-ghalib",
+  "type": "other",
+  "title_ur": "پتنگِ کاغذی",
+  "source_path": "دیوان/مثنوی/پتنگ-کاغذی.html.pm",
+  "source_blob_sha": "f1f3066aacdd61c70af03fedde040c1b67ae0529",
+  "source_commit": "03fcabc61d8b00dc7415aeaddc009957688e4f8c",
+  "source_url": "https://github.com/saadatm/ghalib/blob/03fcabc61d8b00dc7415aeaddc009957688e4f8c/%D8%AF%DB%8C%D9%88%D8%A7%D9%86/%D9%85%D8%AB%D9%86%D9%88%DB%8C/%D9%BE%D8%AA%D9%86%DA%AF-%DA%A9%D8%A7%D8%BA%D8%B0%DB%8C.html.pm",
+  "rights": "CC0-1.0",
+  "raw_pollen": "#lang pollen\n\n◊(define-meta title \"پتنگِ کاغذی\")\n\n◊سرخی{پتنگِ کاغذی}\n\n◊مثنوی{\nایک دن مثلِ پتنگِ کاغذی\nلے کے دل سر رشتۂ آزادگی\n\nخود بخود کچھ ہم سے کَنیانے لگا\nاس قدر بگڑا کہ سر کھانے لگا\n\nمیں نے کہا اے دل، ہوائے دلبراں\nبس کہ تیرے حق میں رکھتی ہے زیاں\n\nبیچ میں ان کے نہ آنا زینہار\nیہ نہیں ہیں گے کِسے کے یارِ غار\n\nگورے پنڈے پر نہ کر ان کے نظر\nکھینچ لیتے ہیں یہ ڈورے ڈال کر\n\n◊ح['شروع]{شعر} اب تو مِل جائے گی ان سے تیری گانٹھ\nلیکن آخر کو پڑے گی ایسی سانٹھ\n\nسخت مشکل ہو گا سلجھانا تجھے\nقہر ہے، دل ان میں الجھانا تجھے\n\nیہ جو محفل میں بڑھاتے ہیں تجھے\nبھول مت اس پر اُڑاتے ہیں تجھے\n\nایک دن تجھ کو لڑا دیں گے کہیں\nمفت میں ناحق کٹا دیں گے کہیں\n\nدل نے سن کر، کانپ کر، کھا پیچ و تاب\nغوطے میں جا کر، دیا کٹ کر جواب\n\nرشتۂ در گردنم افگندہ دوست\nمی بُرد ہر جا کہ خاطر خواہِ اوست\n\n}\n\n◊حاشیہ[\"شعر\"]{نسخۂ مہرؔ میں یہ شعر اس طرح درج ہے: ◊علامت{؎}\n    ◊شعر{اب تو مِل جائے گی ان سے تیری سانٹھ\n    لیکن آخر کو پڑے گی ایسی گانٹھ}\n◊حم{جویریہ مسعود}}\n",
+  "blocks": [
+    {
+      "type": "masnavi",
+      "status": "needs_markup_review",
+      "raw_block": "\nایک دن مثلِ پتنگِ کاغذی\nلے کے دل سر رشتۂ آزادگی\n\nخود بخود کچھ ہم سے کَنیانے لگا\nاس قدر بگڑا کہ سر کھانے لگا\n\nمیں نے کہا اے دل، ہوائے دلبراں\nبس کہ تیرے حق میں رکھتی ہے زیاں\n\nبیچ میں ان کے نہ آنا زینہار\nیہ نہیں ہیں گے کِسے کے یارِ غار\n\nگورے پنڈے پر نہ کر ان کے نظر\nکھینچ لیتے ہیں یہ ڈورے ڈال کر\n\n◊ح['شروع]{شعر} اب تو مِل جائے گی ان سے تیری گانٹھ\nلیکن آخر کو پڑے گی ایسی سانٹھ\n\nسخت مشکل ہو گا سلجھانا تجھے\nقہر ہے، دل ان میں الجھانا تجھے\n\nیہ جو محفل میں بڑھاتے ہیں تجھے\nبھول مت اس پر اُڑاتے ہیں تجھے\n\nایک دن تجھ کو لڑا دیں گے کہیں\nمفت میں ناحق کٹا دیں گے کہیں\n\nدل نے سن کر، کانپ کر، کھا پیچ و تاب\nغوطے میں جا کر، دیا کٹ کر جواب\n\nرشتۂ در گردنم افگندہ دوست\nمی بُرد ہر جا کہ خاطر خواہِ اوست\n\n"
+    },
+    {
+      "type": "couplet",
+      "status": "parsed_unreviewed",
+      "stanzas": [
+        [
+          "اب تو مِل جائے گی ان سے تیری سانٹھ",
+          "لیکن آخر کو پڑے گی ایسی گانٹھ"
+        ]
+      ],
+      "word_annotations": [
+        {
+          "stanza": 0,
+          "line": 0,
+          "token": 0,
+          "surface": "اب",
+          "dictionary_candidates": {
+            "hi": "अब",
+            "en": "now",
+            "status": "draft_dictionary_candidate"
+          },
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "dictionary_candidate"
+        },
+        {
+          "stanza": 0,
+          "line": 0,
+          "token": 1,
+          "surface": "تو",
+          "dictionary_candidates": {
+            "hi": "तो, तू",
+            "en": "then; you",
+            "status": "draft_dictionary_candidate"
+          },
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "dictionary_candidate"
+        },
+        {
+          "stanza": 0,
+          "line": 0,
+          "token": 2,
+          "surface": "مِل",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 0,
+          "line": 0,
+          "token": 3,
+          "surface": "جائے",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 0,
+          "line": 0,
+          "token": 4,
+          "surface": "گی",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 0,
+          "line": 0,
+          "token": 5,
+          "surface": "ان",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 0,
+          "line": 0,
+          "token": 6,
+          "surface": "سے",
+          "dictionary_candidates": {
+            "hi": "से",
+            "en": "from; with",
+            "status": "draft_dictionary_candidate"
+          },
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "dictionary_candidate"
+        },
+        {
+          "stanza": 0,
+          "line": 0,
+          "token": 7,
+          "surface": "تیری",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 0,
+          "line": 0,
+          "token": 8,
+          "surface": "سانٹھ",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 0,
+          "line": 1,
+          "token": 0,
+          "surface": "لیکن",
+          "dictionary_candidates": {
+            "hi": "लेकिन",
+            "en": "but",
+            "status": "draft_dictionary_candidate"
+          },
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "dictionary_candidate"
+        },
+        {
+          "stanza": 0,
+          "line": 1,
+          "token": 1,
+          "surface": "آخر",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 0,
+          "line": 1,
+          "token": 2,
+          "surface": "کو",
+          "dictionary_candidates": {
+            "hi": "को",
+            "en": "to",
+            "status": "draft_dictionary_candidate"
+          },
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "dictionary_candidate"
+        },
+        {
+          "stanza": 0,
+          "line": 1,
+          "token": 3,
+          "surface": "پڑے",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 0,
+          "line": 1,
+          "token": 4,
+          "surface": "گی",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 0,
+          "line": 1,
+          "token": 5,
+          "surface": "ایسی",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 0,
+          "line": 1,
+          "token": 6,
+          "surface": "گانٹھ",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        }
+      ]
+    }
+  ],
+  "translation_hi": null,
+  "translation_en": null,
+  "transliteration_hi": null,
+  "transliteration_roman": null,
+  "interpretation": null,
+  "review_status": "annotations_pending"
+}

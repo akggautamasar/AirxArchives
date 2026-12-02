@@ -1,0 +1,195 @@
+{
+  "id": "ghalib-72699f22d59d0e5b",
+  "author_id": "mirza-ghalib",
+  "type": "other",
+  "title_ur": "متفرقات",
+  "source_path": "دیوان/متفرقات.html.pm",
+  "source_blob_sha": "72699f22d59d0e5b3fdb10ca8036e2f3265363a1",
+  "source_commit": "03fcabc61d8b00dc7415aeaddc009957688e4f8c",
+  "source_url": "https://github.com/saadatm/ghalib/blob/03fcabc61d8b00dc7415aeaddc009957688e4f8c/%D8%AF%DB%8C%D9%88%D8%A7%D9%86/%D9%85%D8%AA%D9%81%D8%B1%D9%82%D8%A7%D8%AA.html.pm",
+  "rights": "CC0-1.0",
+  "raw_pollen": "#lang pollen\n\n◊(define-meta title \"متفرقات\")\n\n◊سرخی{متفرقات}\n\n◊شعر{\n◊ح['شروع]{مصرع} جس دن سے کہ ہم خستہ گرفتارِ بلا ہیں\nکپڑوں میں جوئیں، بخیے کے ٹانکوں سے سوا ہیں\n}\n\n◊separator-ornament\n\n◊شعر{\nہلاکِ بے خبری نغمۂ وجود و عدم\nجہان و اہلِ جہاں سے جہاں جہاں فریاد\n}\n\n◊حاشیہ[\"مصرع\"]{نسخۂ رضا میں یہ مصرع یوں ہے: ◊علامت{؏} جس دن سے کہ ہم غمزدہ زنجیر بپا ہیں ◊حم{جویریہ مسعود}}\n",
+  "blocks": [
+    {
+      "type": "couplet",
+      "status": "needs_markup_review",
+      "raw_block": "\n◊ح['شروع]{مصرع} جس دن سے کہ ہم خستہ گرفتارِ بلا ہیں\nکپڑوں میں جوئیں، بخیے کے ٹانکوں سے سوا ہیں\n"
+    },
+    {
+      "type": "couplet",
+      "status": "parsed_unreviewed",
+      "stanzas": [
+        [
+          "ہلاکِ بے خبری نغمۂ وجود و عدم",
+          "جہان و اہلِ جہاں سے جہاں جہاں فریاد"
+        ]
+      ],
+      "word_annotations": [
+        {
+          "stanza": 0,
+          "line": 0,
+          "token": 0,
+          "surface": "ہلاکِ",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 0,
+          "line": 0,
+          "token": 1,
+          "surface": "بے",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 0,
+          "line": 0,
+          "token": 2,
+          "surface": "خبری",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 0,
+          "line": 0,
+          "token": 3,
+          "surface": "نغمۂ",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 0,
+          "line": 0,
+          "token": 4,
+          "surface": "وجود",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 0,
+          "line": 0,
+          "token": 5,
+          "surface": "و",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 0,
+          "line": 0,
+          "token": 6,
+          "surface": "عدم",
+          "dictionary_candidates": {
+            "hi": "अनस्तित्व",
+            "en": "nonexistence",
+            "status": "draft_dictionary_candidate"
+          },
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "dictionary_candidate"
+        },
+        {
+          "stanza": 0,
+          "line": 1,
+          "token": 0,
+          "surface": "جہان",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 0,
+          "line": 1,
+          "token": 1,
+          "surface": "و",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 0,
+          "line": 1,
+          "token": 2,
+          "surface": "اہلِ",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 0,
+          "line": 1,
+          "token": 3,
+          "surface": "جہاں",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 0,
+          "line": 1,
+          "token": 4,
+          "surface": "سے",
+          "dictionary_candidates": {
+            "hi": "से",
+            "en": "from; with",
+            "status": "draft_dictionary_candidate"
+          },
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "dictionary_candidate"
+        },
+        {
+          "stanza": 0,
+          "line": 1,
+          "token": 5,
+          "surface": "جہاں",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 0,
+          "line": 1,
+          "token": 6,
+          "surface": "جہاں",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        },
+        {
+          "stanza": 0,
+          "line": 1,
+          "token": 7,
+          "surface": "فریاد",
+          "dictionary_candidates": null,
+          "contextual_hi": null,
+          "contextual_en": null,
+          "status": "needs_meaning"
+        }
+      ]
+    }
+  ],
+  "translation_hi": null,
+  "translation_en": null,
+  "transliteration_hi": null,
+  "transliteration_roman": null,
+  "interpretation": null,
+  "review_status": "annotations_pending"
+}
