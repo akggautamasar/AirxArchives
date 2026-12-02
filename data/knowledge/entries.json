@@ -1,0 +1,576 @@
+[
+  {
+    "section": 2,
+    "id": "examined-life",
+    "title": "The unexamined life",
+    "hi_title": "अपरिक्षित जीवन",
+    "description": "In Plato’s Apology, Socrates connects a worthwhile life with questioning oneself.",
+    "hi": "सुकरात के अनुसार अपने विश्वासों और कर्मों की जाँच करना जीवन का महत्वपूर्ण हिस्सा है।",
+    "example": "Ask what evidence supports a conviction you have held for years.",
+    "sources": [
+      "https://www.gutenberg.org/ebooks/1656"
+    ],
+    "status": "editorial_draft",
+    "kind": "paraphrase_not_quote"
+  },
+  {
+    "section": 2,
+    "id": "marcus-judgment",
+    "title": "Judgment and events",
+    "hi_title": "निर्णय और घटनाएँ",
+    "description": "Marcus Aurelius repeatedly reflects on how judgments shape our responses to events. This entry is a paraphrase, not a verbatim quotation.",
+    "hi": "घटनाओं पर हमारी प्रतिक्रिया हमारे आकलन से प्रभावित होती है।",
+    "example": "Distinguish what happened from the story you tell about it.",
+    "sources": [
+      "https://www.gutenberg.org/ebooks/2680"
+    ],
+    "status": "editorial_draft",
+    "kind": "paraphrase_not_quote"
+  },
+  {
+    "section": 3,
+    "id": "cognitive-dissonance",
+    "title": "Cognitive dissonance",
+    "hi_title": "संज्ञानात्मक विसंगति",
+    "description": "Conflicting beliefs or actions can create discomfort and motivate changes in belief or behavior.",
+    "hi": "जब विश्वास और व्यवहार में टकराव होता है तो मानसिक असहजता पैदा हो सकती है।",
+    "example": "Someone who values honesty rationalizes a lie. Changing behavior is another possible response.",
+    "sources": [
+      "https://openstax.org/books/psychology-2e/pages/12-2-self-presentation"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 3,
+    "id": "reconstructive-memory",
+    "title": "Reconstructive memory",
+    "hi_title": "पुनर्निर्माणशील स्मृति",
+    "description": "Remembering is not a perfect recording; later information and expectations can change recollection.",
+    "hi": "यादें हूबहू रिकॉर्डिंग नहीं होतीं; बाद की जानकारी उन्हें बदल सकती है।",
+    "example": "A leading question can influence what a witness recalls.",
+    "sources": [
+      "https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 3,
+    "id": "social-role",
+    "title": "Social roles",
+    "hi_title": "सामाजिक भूमिकाएँ",
+    "description": "Groups develop expectations for how members behave in particular positions. Individuals can accept, negotiate or resist them.",
+    "hi": "समूह में अलग-अलग भूमिकाओं से व्यवहार की अपेक्षाएँ जुड़ी होती हैं।",
+    "example": "A supervisor behaves differently at work and among friends.",
+    "sources": [
+      "https://openstax.org/books/psychology-2e/pages/12-2-self-presentation"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 4,
+    "id": "stoicism",
+    "title": "Stoicism",
+    "hi_title": "स्टोइक दर्शन",
+    "description": "An ancient philosophical tradition that connects a good life with virtue, reason and living in accordance with nature.",
+    "hi": "यह दर्शन विवेक और सद्गुण को अच्छे जीवन का आधार मानता है।",
+    "example": "Respond to an insult without making revenge your purpose.",
+    "sources": [
+      "https://plato.stanford.edu/entries/stoicism/"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 4,
+    "id": "existentialism",
+    "title": "Existentialism",
+    "hi_title": "अस्तित्ववाद",
+    "description": "A varied philosophical movement emphasizing situated freedom, responsibility and the challenge of making sense of existence.",
+    "hi": "अस्तित्ववाद चुनाव, स्वतंत्रता और जिम्मेदारी के प्रश्नों पर विचार करता है।",
+    "example": "Consider whether your career reflects your own commitments or inherited expectations.",
+    "sources": [
+      "https://plato.stanford.edu/archives/sum2012/entries/existentialism/"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 4,
+    "id": "personal-identity",
+    "title": "Personal identity",
+    "hi_title": "व्यक्तिगत पहचान",
+    "description": "The question of what makes a person the same individual across time despite changes in body, memory and character.",
+    "hi": "समय के साथ बदलाव होने पर भी व्यक्ति वही कैसे रहता है?",
+    "example": "Consider a person with extensive memory loss; identity is not settled by a simple intuition.",
+    "sources": [
+      "https://plato.stanford.edu/entries/locke-personal-Identity/"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 5,
+    "id": "straw-man",
+    "title": "Straw man",
+    "hi_title": "कुतर्क द्वारा विकृतिकरण",
+    "description": "Misrepresent a position and refute the distorted version rather than engaging the actual argument.",
+    "hi": "किसी के तर्क को बदलकर उसके कमजोर रूप पर हमला करना।",
+    "example": "A proposes reducing overtime. B responds that A wants everyone to stop working.",
+    "sources": [
+      "https://iep.utm.edu/fallacy/"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 5,
+    "id": "ad-hominem",
+    "title": "Ad hominem",
+    "hi_title": "व्यक्तिगत आक्षेप",
+    "description": "Reject a claim by attacking its speaker when the personal trait is irrelevant to the reasoning.",
+    "hi": "तर्क की जगह व्यक्ति पर अप्रासंगिक हमला करना।",
+    "example": "Dismissing a calculation solely because its author is unpopular.",
+    "sources": [
+      "https://iep.utm.edu/fallacy/"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 5,
+    "id": "false-dilemma",
+    "title": "False dilemma",
+    "hi_title": "झूठा द्विविकल्प",
+    "description": "Treat two alternatives as exhaustive when other meaningful options exist.",
+    "hi": "कई विकल्प होने पर केवल दो विकल्प दिखाना।",
+    "example": "Either support this exact policy or you oppose all reform.",
+    "sources": [
+      "https://iep.utm.edu/fallacy/"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 5,
+    "id": "appeal-ignorance",
+    "title": "Appeal to ignorance",
+    "hi_title": "अज्ञान का तर्क",
+    "description": "Treat the absence of evidence against a claim as proof that the claim is true, without adequate grounds.",
+    "hi": "खंडन न मिलने को प्रमाण मान लेना।",
+    "example": "No one disproved the rumor, so it must be true.",
+    "sources": [
+      "https://iep.utm.edu/fallacy/"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 5,
+    "id": "circular-reasoning",
+    "title": "Circular reasoning",
+    "hi_title": "चक्रीय तर्क",
+    "description": "Assume the disputed conclusion in the premises instead of supplying independent support.",
+    "hi": "निष्कर्ष को ही आधार मानकर उसी को सिद्ध करना।",
+    "example": "This rule is correct because it is the right rule.",
+    "sources": [
+      "https://iep.utm.edu/fallacy/"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 6,
+    "id": "inversion",
+    "title": "Inversion",
+    "hi_title": "उलटी दिशा से सोचना",
+    "description": "Frame a problem by asking what would cause failure, then consider prevention. This is a practical heuristic, not a guarantee.",
+    "hi": "सफलता के बजाय असफलता के कारणों को पहचानकर उनसे बचने की योजना बनाना।",
+    "example": "For exam preparation, list what causes missed revision, then remove those obstacles.",
+    "sources": [
+      "https://openstax.org/books/psychology-2e/pages/7-3-problem-solving"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 6,
+    "id": "alternative-hypotheses",
+    "title": "Alternative hypotheses",
+    "hi_title": "वैकल्पिक परिकल्पनाएँ",
+    "description": "Generate multiple explanations before choosing one and ask what observations distinguish them.",
+    "hi": "एक घटना के कई संभावित कारण सोचकर उनकी जाँच करना।",
+    "example": "A website fails: investigate DNS, server health and application errors separately.",
+    "sources": [
+      "https://openstax.org/books/psychology-2e/pages/7-3-problem-solving"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 7,
+    "id": "confirmation-bias",
+    "title": "Confirmation bias",
+    "hi_title": "पुष्टिकरण पूर्वाग्रह",
+    "description": "People may preferentially seek or interpret information supporting an existing belief.",
+    "hi": "लोग अपने मौजूदा विश्वास से मेल खाने वाली जानकारी को अधिक महत्व दे सकते हैं।",
+    "example": "Read a strong opposing argument before concluding that all evidence agrees with you.",
+    "sources": [
+      "https://openstax.org/books/psychology-2e/pages/7-3-problem-solving"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 7,
+    "id": "anchoring",
+    "title": "Anchoring bias",
+    "hi_title": "प्रारंभिक संकेत का प्रभाव",
+    "description": "An initial number or reference point can influence later estimates even when it is not informative.",
+    "hi": "शुरुआती संख्या बाद के आकलन को प्रभावित कर सकती है।",
+    "example": "Estimate a fair price independently before looking at a seller’s original price.",
+    "sources": [
+      "https://openstax.org/books/psychology-2e/pages/7-3-problem-solving"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 7,
+    "id": "hindsight-bias",
+    "title": "Hindsight bias",
+    "hi_title": "पश्चदृष्टि पूर्वाग्रह",
+    "description": "Once an outcome is known, people may remember it as more predictable than it was.",
+    "hi": "परिणाम जानने के बाद लगता है कि वह पहले से स्पष्ट था।",
+    "example": "Record predictions before an event instead of reconstructing them afterwards.",
+    "sources": [
+      "https://openstax.org/books/psychology-2e/pages/8-3-problems-with-memory"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 8,
+    "id": "socrates",
+    "title": "Socrates",
+    "hi_title": "सुकरात",
+    "description": "A classical Greek philosopher known largely through accounts by others, especially Plato. His questioning challenges claims to knowledge and examines ethical life.",
+    "hi": "यूनानी दार्शनिक जिन्होंने प्रश्नों के माध्यम से ज्ञान और नैतिकता की जाँच की।",
+    "example": "Read the Apology and distinguish Plato’s literary portrayal from historical certainty.",
+    "sources": [
+      "https://www.gutenberg.org/ebooks/1656"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 8,
+    "id": "marcus-aurelius",
+    "title": "Marcus Aurelius",
+    "hi_title": "मार्कस ऑरेलियस",
+    "description": "Roman emperor and Stoic writer whose personal reflections explore judgment, duty and mortality.",
+    "hi": "रोमन सम्राट और स्टोइक विचारक जिन्होंने कर्तव्य और आत्मसंयम पर लिखा।",
+    "example": "Read Meditations as personal exercises rather than a systematic textbook.",
+    "sources": [
+      "https://www.gutenberg.org/ebooks/2680"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 8,
+    "id": "john-locke",
+    "title": "John Locke",
+    "hi_title": "जॉन लॉक",
+    "description": "An early modern philosopher whose account of personal identity emphasizes consciousness and raises questions about responsibility.",
+    "hi": "आधुनिक युग के दार्शनिक जिन्होंने चेतना और व्यक्तिगत पहचान पर विचार किया।",
+    "example": "Ask whether memory alone is sufficient for personal continuity.",
+    "sources": [
+      "https://plato.stanford.edu/entries/locke-personal-Identity/"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 9,
+    "id": "meditations",
+    "title": "Meditations",
+    "hi_title": "मेडिटेशन्स",
+    "description": "A collection of Marcus Aurelius’s private philosophical reflections, available in historical translations.",
+    "hi": "आत्मचिंतन, सद्गुण और जीवन की अस्थिरता पर लेखन का संग्रह।",
+    "example": "Read one passage slowly and identify its practical claim; compare translations.",
+    "sources": [
+      "https://www.gutenberg.org/ebooks/2680"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 9,
+    "id": "apology",
+    "title": "Apology",
+    "hi_title": "सुकरात का पक्ष",
+    "description": "Plato’s literary account of Socrates defending his way of life at trial.",
+    "hi": "सुकरात की विचारशील जीवन-पद्धति का पक्ष प्रस्तुत करने वाला प्लेटो का ग्रंथ।",
+    "example": "Separate the legal defense from the philosophical defense of questioning.",
+    "sources": [
+      "https://www.gutenberg.org/ebooks/1656"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 10,
+    "id": "prince-cobbler",
+    "title": "Prince and cobbler",
+    "hi_title": "राजकुमार और मोची",
+    "description": "Locke imagines the consciousness of a prince transferred to a cobbler’s body, testing intuitions about personal identity.",
+    "hi": "यदि राजकुमार की चेतना मोची के शरीर में आ जाए तो वह कौन होगा?",
+    "example": "Compare bodily continuity, psychological continuity and legal responsibility.",
+    "sources": [
+      "https://plato.stanford.edu/entries/locke-personal-Identity/"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 10,
+    "id": "memory-transfer",
+    "title": "Memory transfer",
+    "hi_title": "स्मृति हस्तांतरण",
+    "description": "Imagine two people receiving identical memories of a third. Could both be numerically identical to that person? An original reflection inspired by identity debates.",
+    "hi": "दो लोगों को एक ही व्यक्ति की स्मृतियाँ मिलें तो उनकी पहचान क्या होगी?",
+    "example": "If identity is one-to-one, explain what duplication challenges.",
+    "sources": [
+      "https://plato.stanford.edu/entries/locke-personal-Identity/"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 11,
+    "id": "judgment-pause",
+    "title": "Separate fact from judgment",
+    "hi_title": "तथ्य और आकलन",
+    "description": "A practical reflection inspired by Stoicism: identify observable events before evaluating what they mean.",
+    "hi": "घटना और उसकी अपनी व्याख्या को अलग पहचानें।",
+    "example": "A friend has not replied; that alone does not establish rejection.",
+    "sources": [
+      "https://plato.stanford.edu/entries/stoicism/"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 11,
+    "id": "examine-assumptions",
+    "title": "Examine assumptions",
+    "hi_title": "मान्यताओं की जाँच",
+    "description": "A Socratic-inspired practice: clarify what you believe, why you believe it and what might change your mind.",
+    "hi": "अपने विश्वास, उनके कारण और उन्हें बदलने वाले प्रमाण की जाँच करें।",
+    "example": "Write a belief and one possible counterexample.",
+    "sources": [
+      "https://www.gutenberg.org/ebooks/1656"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 12,
+    "id": "enlightenment",
+    "title": "The Enlightenment",
+    "hi_title": "प्रबोधन काल",
+    "description": "An intellectual movement with diverse commitments to inquiry, reason and criticism of inherited authority; its legacy is contested.",
+    "hi": "तर्क, स्वतंत्र जाँच और परंपरागत सत्ता की आलोचना से जुड़ा बौद्धिक आंदोलन।",
+    "example": "Compare the ideals of universal reason with historical exclusions.",
+    "sources": [
+      "https://plato.stanford.edu/archives/win2021/entries/enlightenment/"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 12,
+    "id": "ancient-stoa",
+    "title": "The ancient Stoa",
+    "hi_title": "प्राचीन स्टोइक परंपरा",
+    "description": "Stoicism originated in the Hellenistic world and developed through Greek and Roman thinkers.",
+    "hi": "हेलेनिस्टिक काल में आरंभ होकर यूनानी और रोमन विचारकों में विकसित परंपरा।",
+    "example": "Compare early Stoic theory with the practical reflections of Marcus Aurelius.",
+    "sources": [
+      "https://plato.stanford.edu/entries/stoicism/"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 13,
+    "id": "conformity",
+    "title": "Conformity",
+    "hi_title": "अनुरूपता",
+    "description": "People sometimes adjust judgments or behavior to match a group, due to social pressure or informational uncertainty.",
+    "hi": "समूह के अनुरूप अपने निर्णय या व्यवहार बदलना।",
+    "example": "A person publicly agrees with a group despite privately disagreeing.",
+    "sources": [
+      "https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 13,
+    "id": "obedience",
+    "title": "Obedience",
+    "hi_title": "आज्ञापालन",
+    "description": "Behavior can be shaped by instructions from a perceived authority; context and individual choices matter.",
+    "hi": "प्राधिकार वाले व्यक्ति के निर्देशों के प्रभाव में व्यवहार करना।",
+    "example": "Question whether an instruction is legitimate rather than assuming authority settles morality.",
+    "sources": [
+      "https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 14,
+    "id": "attachment",
+    "title": "Attachment",
+    "hi_title": "लगाव",
+    "description": "Attachment research examines enduring bonds and the role of responsive care, especially in development. It should not be used as a simplistic diagnosis.",
+    "hi": "लगाव के अध्ययन में भावनात्मक संबंधों और देखभाल की भूमिका देखी जाती है।",
+    "example": "A caregiver consistently responds to a child’s distress.",
+    "sources": [
+      "https://openstax.org/books/psychology-2e/pages/9-3-stages-of-development"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 14,
+    "id": "triangular-love",
+    "title": "Triangular theory of love",
+    "hi_title": "प्रेम का त्रिकोणीय सिद्धांत",
+    "description": "Sternberg’s model distinguishes intimacy, passion and commitment. It is a framework, not a universal relationship test.",
+    "hi": "यह मॉडल निकटता, आकर्षण और प्रतिबद्धता को अलग घटक मानता है।",
+    "example": "Discuss which aspects of a relationship are important to each person.",
+    "sources": [
+      "https://openstax.org/books/psychology-2e/pages/12-key-terms"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 15,
+    "id": "heuristics",
+    "title": "Heuristics",
+    "hi_title": "अनुमानात्मक नियम",
+    "description": "Simple decision shortcuts can reduce effort but may fail in unfamiliar situations.",
+    "hi": "त्वरित निर्णय के सरल नियम उपयोगी हो सकते हैं पर हमेशा सही नहीं होते।",
+    "example": "Estimating travel time from a familiar route without checking current conditions.",
+    "sources": [
+      "https://openstax.org/books/psychology-2e/pages/7-3-problem-solving"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 15,
+    "id": "consciousness-continuity",
+    "title": "Psychological continuity",
+    "hi_title": "मनोवैज्ञानिक निरंतरता",
+    "description": "A family of identity accounts relating persistence to connected mental states over time.",
+    "hi": "समय के साथ मानसिक अवस्थाओं के संबंध से पहचान समझने का दृष्टिकोण।",
+    "example": "Consider gradual changes in memory and personality rather than a single dramatic event.",
+    "sources": [
+      "https://plato.stanford.edu/entries/locke-personal-Identity/"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 16,
+    "id": "duplication-paradox",
+    "title": "Duplication problem",
+    "hi_title": "प्रतिरूपण की समस्या",
+    "description": "If two future people are psychologically continuous with one earlier person, a simple continuity rule can conflict with ordinary numerical identity.",
+    "hi": "दो प्रतिरूपों की स्थिति में एक व्यक्ति की निरंतर पहचान का प्रश्न उठता है।",
+    "example": "Can two distinct people each be the very same original person?",
+    "sources": [
+      "https://plato.stanford.edu/entries/locke-personal-Identity/"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 16,
+    "id": "ignorance-knowledge",
+    "title": "Knowing one's ignorance",
+    "hi_title": "अपने अज्ञान का ज्ञान",
+    "description": "A Socratic tension: recognizing the limits of one's knowledge may itself be a kind of understanding. This is a philosophical puzzle, not a formal contradiction.",
+    "hi": "अपने ज्ञान की सीमा पहचानना भी समझ का एक रूप हो सकता है।",
+    "example": "Distinguish knowing a fact from knowing you lack evidence about it.",
+    "sources": [
+      "https://www.gutenberg.org/ebooks/1656"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 17,
+    "id": "stoic-school",
+    "title": "The Stoic school",
+    "hi_title": "स्टोइक विचारधारा",
+    "description": "A school combining ethics, logic and natural philosophy, with virtue central to flourishing.",
+    "hi": "नीतिशास्त्र, तर्क और प्रकृति-दर्शन को जोड़ने वाली परंपरा।",
+    "example": "Compare the school’s ethical claims with contemporary self-help adaptations.",
+    "sources": [
+      "https://plato.stanford.edu/entries/stoicism/"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 17,
+    "id": "existentialist-tradition",
+    "title": "Existentialist tradition",
+    "hi_title": "अस्तित्ववादी विचारधारा",
+    "description": "A diverse tradition concerned with freedom, situated existence and responsibility; its thinkers disagree on religion and ethics.",
+    "hi": "स्वतंत्रता, अस्तित्व और जिम्मेदारी पर केंद्रित विविध विचारधारा।",
+    "example": "Compare religious and nonreligious accounts of existential commitment.",
+    "sources": [
+      "https://plato.stanford.edu/archives/sum2012/entries/existentialism/"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 18,
+    "id": "what-would-change",
+    "title": "What would change your mind?",
+    "hi_title": "आपका विचार क्या बदल सकता है?",
+    "description": "An original Socratic-style prompt for distinguishing a revisable belief from a fixed commitment.",
+    "hi": "कौन-सा प्रमाण आपके विचार को बदल सकता है?",
+    "example": "Name a possible observation, then ask whether you would accept it.",
+    "sources": [
+      "https://www.gutenberg.org/ebooks/1656"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  },
+  {
+    "section": 18,
+    "id": "what-is-fair",
+    "title": "What makes an action fair?",
+    "hi_title": "किस कर्म को न्यायपूर्ण कहेंगे?",
+    "description": "An original reflection prompt: compare intentions, outcomes, rules and equal treatment.",
+    "hi": "न्याय तय करने में उद्देश्य, परिणाम और नियमों की क्या भूमिका है?",
+    "example": "Imagine swapping places with the person affected by a decision.",
+    "sources": [
+      "https://www.gutenberg.org/ebooks/1656"
+    ],
+    "status": "editorial_draft",
+    "kind": "original_explainer"
+  }
+]
