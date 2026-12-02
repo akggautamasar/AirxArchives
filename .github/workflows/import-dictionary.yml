@@ -1,0 +1,40 @@
+name: Import open Urdu dictionary
+on:
+  push:
+    paths:
+      - '.github/workflows/import-dictionary.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: airarchives-dictionary-import
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Match open dictionary to poetry
+        run: python3 scripts/import_open_dictionary.py
+      - name: Verify and commit lexical data
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path('data/poetry/dictionary')
+          d=json.loads((p/'wiktionary-candidates.json').read_text())
+          r=json.loads((p/'lexical-coverage.json').read_text())
+          assert d['license']=='CC BY-SA 4.0'
+          assert len(d['entries'])==r['dictionary_entries']>0
+          assert r['english_candidate_occurrences']>=r['seed_candidate_occurrences']
+          print(r)
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/poetry/dictionary/wiktionary-candidates.json data/poetry/dictionary/lexical-coverage.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Import corpus-matched open Urdu lexical candidates"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
