@@ -90,3 +90,22 @@ jobs:
           assert b("◊ق{دل\nجان\n}")['stanzas']==[['دل','جان']]
           assert b("◊نامعلوم{دل}\nجان")['status']=='needs_markup_review'
           PY
+      - name: Verify lexical imports and preview coverage
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path('data/poetry/dictionary')
+          lex=json.loads((p/'wiktionary-candidates.json').read_text())
+          editorial=json.loads((p/'editorial-gloss-candidates.json').read_text())
+          assert lex['license']=='CC BY-SA 4.0'
+          assert len(lex['entries'])>1000
+          assert len(editorial['entries'])>400
+          report=json.loads(Path('dist/poetry/coverage.json').read_text())
+          assert report['complete_drafts']>=14
+          assert report['lexical_preview']['lines']>0
+          html=Path('dist/dictionary/index.html').read_text()
+          assert 'CC BY-SA 4.0' in html and 'Earlier poetic usage' in html
+          print('Lexical coverage:',json.loads((p/'lexical-coverage.json').read_text()))
+          print('Script preview coverage:',report['lexical_preview'])
+          PY
