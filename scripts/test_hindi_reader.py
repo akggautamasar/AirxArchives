@@ -52,6 +52,25 @@ class HindiReaderTests(unittest.TestCase):
         glosses = {w["data-hi"] for w in words if w["data-roman"]=="nikle"}
         self.assertTrue({"पूरे हुए","प्राण छूट जाएँ"}.issubset(glosses))
 
+    def test_faraz_reading_guides_are_link_only_and_discoverable(self):
+        data = json.loads((POETRY.parents[1] / "data/poetry/collections/ahmad-faraz.json").read_text())
+        root = POETRY / "ahmad-faraz"
+        catalogue = (root / "index.html").read_text()
+        search = (POETRY.parent / "search/index.html").read_text()
+        self.assertIn("/poetry/ahmad-faraz/", (POETRY / "index.html").read_text())
+        self.assertEqual({w["kind"] for w in data["works"]}, {"ghazal", "nazm"})
+        self.assertGreaterEqual(len(data["works"]), 12)
+        for entry in data["works"]:
+            with self.subTest(entry["id"]):
+                path = f"/poetry/ahmad-faraz/{entry['id']}/"
+                self.assertIn(path, catalogue)
+                self.assertIn(path, search)
+                markup = (root / entry["id"] / "index.html").read_text()
+                self.assertIn('<html lang="hi">', markup)
+                self.assertIn(entry["source"], markup)
+                self.assertNotIn('class="verse-line"', markup)
+                self.assertEqual(len(Buttons(markup).words), len(entry["words"]))
+
     def test_pending_record_does_not_pretend_to_be_hindi(self):
         markup = (POETRY / "ghalib-e837ba0a537f80d2/index.html").read_text()
         self.assertNotIn('class="verse-line"', markup)

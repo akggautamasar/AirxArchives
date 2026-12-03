@@ -6,7 +6,7 @@ import re
 from collections import Counter
 from pathlib import Path
 from urllib.parse import urlparse
-from hindi_reader import interactive_line
+from hindi_reader import interactive_line, word_button
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data/poetry"
@@ -30,7 +30,7 @@ CSS = """
 .meaning h2{font:700 1.5rem/1.3 system-ui,sans-serif;margin:0}.meaning p{margin:3px 0;overflow-wrap:anywhere}
 .meaning #word-spelling{color:var(--muted);margin-bottom:10px}
 .meaning #close-meaning{float:right;margin:0 0 5px 12px;min-height:44px;min-width:44px;padding:5px}
-.reader-intro{margin:0 0 12px}.poetry-card-title{font-size:1.22rem;line-height:1.55;overflow-wrap:anywhere}
+.vocabulary .word{min-height:44px;padding:4px 8px}.reader-intro{margin:0 0 12px}.poetry-card-title{font-size:1.22rem;line-height:1.55;overflow-wrap:anywhere}
 @media(max-width:640px){.meaning{inset:auto 0 0!important;width:100%;max-width:none;border-radius:16px 16px 0 0;padding:16px 16px max(16px,env(safe-area-inset-bottom));max-height:42vh}.verse-line .word{min-height:42px}.poetry-catalog select{max-width:min(80vw,360px)}}
 
 """
@@ -86,7 +86,7 @@ function setLocal(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true
 const save=$('#save-entry'),note=$('#private-note'),key=location.pathname;
 if(save){const sync=()=>save.textContent=getLocal('air-saved')[key]?(save.dataset.remove||'Remove from reading list'):(save.dataset.save||'Save to reading list');sync();save.addEventListener('click',()=>{let v=getLocal('air-saved');if(v[key])delete v[key];else v[key]=save.dataset.title;if(setLocal('air-saved',v))sync();else alert('Local storage unavailable')})}
 if(note){note.value=getLocal('air-notes')[key]||'';note.addEventListener('change',()=>{let v=getLocal('air-notes');if(note.value)v[key]=note.value;else delete v[key];if(!setLocal('air-notes',v))alert('Local storage unavailable')})}
-const saved=$('#saved-list');if(saved){const v=getLocal('air-saved'),notes=getLocal('air-notes');for(const path of new Set([...Object.keys(v),...Object.keys(notes)])){if(!/^\\/(poetry|ideas|authors)\\/[a-z0-9-]+\\/$/.test(path))continue;const card=document.createElement('article'),a=document.createElement('a'),p=document.createElement('p');a.href=path;a.textContent=v[path]||path;p.textContent=notes[path]||'';card.append(a,p);saved.append(card)}if(!saved.children.length)saved.textContent='No saved entries or notes yet.'}
+const saved=$('#saved-list');if(saved){const v=getLocal('air-saved'),notes=getLocal('air-notes');for(const path of new Set([...Object.keys(v),...Object.keys(notes)])){if(!/^\\/(poetry|ideas|authors)\\/[a-z0-9-]+(?:\\/[a-z0-9-]+)?\\/$/.test(path))continue;const card=document.createElement('article'),a=document.createElement('a'),p=document.createElement('p');a.href=path;a.textContent=v[path]||path;p.textContent=notes[path]||'';card.append(a,p);saved.append(card)}if(!saved.children.length)saved.textContent='No saved entries or notes yet.'}
 
 """
 def esc(v):
@@ -115,12 +115,62 @@ def save_controls(title, lang="en"):
         return '<section class="card"><h2>मेरी पढ़ाई</h2><button id="save-entry" data-title="'+esc(title)+'" data-save="रचना सहेजें" data-remove="सूची से हटाएँ">रचना सहेजें</button><p><label for="private-note">निजी टिप्पणी</label></p><textarea id="private-note" rows="3" placeholder="यह रचना पढ़कर आपको क्या लगा?"></textarea><p><small>यह टिप्पणी सिर्फ़ इसी ब्राउज़र में रहेगी।</small></p></section>'
     return '<section class="card"><h2>Your reading space</h2><button id="save-entry" data-title="'+esc(title)+'">Save to reading list</button><p><label for="private-note">Private reading note</label></p><textarea id="private-note" rows="3" placeholder="What did this make you think about?"></textarea><p><small>Saved only in this browser, not synced.</small></p></section>'
 
+def meaning_panel(note):
+    return ('<aside class="meaning" id="meaning" hidden role="region" aria-labelledby="surface">'
+            '<button id="close-meaning" type="button" aria-label="अर्थ बंद करें">×</button>'
+            '<div aria-live="polite"><h2 id="surface"></h2><p id="word-spelling" lang="hi-Latn"></p>'
+            '<p id="meaning-hi"></p><small>'+esc(note)+'</small></div></aside>')
+
+def external_poetry():
+    """Curated reading guides; copyrighted poems are never copied into this archive."""
+    collection=read(DATA/"collections/ahmad-faraz.json")
+    base="/poetry/ahmad-faraz/"
+    poet=collection["poet"]
+    cards=[]; ids=set(); forms={"ghazal":"ग़ज़ल","nazm":"नज़्म"}; counts=Counter()
+    for r in collection["works"]:
+        rid=r["id"]
+        if rid in ids or not re.fullmatch(r"[a-z0-9-]+",rid):raise ValueError("Invalid reading guide ID")
+        ids.add(rid)
+        kind=r["kind"]; form=forms[kind]; counts[kind]+=1
+        title=r["title"]
+        source=safe_url(r["source"])
+        parsed=urlparse(source)
+        if parsed.netloc!="www.rekhta.org" or not parsed.path.startswith("/"+kind+"s/") or not parsed.path.endswith("-ahmad-faraz-"+kind+"s"):
+            raise ValueError("Invalid Faraz source: "+rid)
+        words=r["words"]
+        if not words or any(len(w)!=3 or not all(isinstance(x,str) and x.strip() for x in w) for w in words):
+            raise ValueError("Missing Faraz word guide: "+rid)
+        vocab=" ".join(word_button(hi,roman,[meaning]) for hi,roman,meaning in words)
+        path=base+rid+"/"
+        body=('<p><a href="'+base+'">← '+esc(poet)+' की रचनाएँ</a> · '+form+'</p>'
+              '<h1 class="poetry-heading">'+esc(title)+'</h1><p class="muted">'+esc(poet)+'</p>'
+              '<article><h2>पढ़ते समय ध्यान दें</h2><p>'+esc(r["note_hi"])+'</p></article>'
+              '<section><h2>चुने हुए शब्द</h2><p>हिंदी अर्थ और रोमन उच्चारण के लिए शब्द पर टैप करें।</p>'
+              '<p class="row vocabulary">'+vocab+'</p></section>'
+              '<p class="notice">यह परिचय और शब्द-सहायता है। पूरी रचना नीचे दिए स्रोत पर पढ़ें।</p>'
+              '<p><a class="primary" href="'+esc(source)+'">रेख़्ता पर पूरी रचना पढ़ें ↗</a></p>')
+        write(path.strip("/")+"/index.html",poetry_page(title,body+meaning_panel("चुने हुए शब्द का हिंदी अर्थ")+save_controls(title,lang="hi")))
+        query=" ".join([poet,"अहमद फराज अहमद फ़राज़ Ahmed Faraz Ahmad Faraz",title,r["roman"],form,r["note_hi"],*[v for w in words for v in w]])
+        cards.append('<article class="card" data-search="'+esc(query)+'" data-kind="'+kind+'"><small lang="hi">'+esc(poet)+' · '+form+' · स्रोत-लिंक</small><h3><a class="poetry-card-title" lang="hi" href="'+path+'">'+esc(title)+'</a></h3><p lang="hi">'+esc(r["note_hi"])+'</p></article>')
+    links=" · ".join('<a href="'+esc(safe_url(url))+'">'+esc(label)+'</a>' for label,url in collection["catalogues"].items())
+    body=('<p><a href="/poetry/">← कविता-संग्रह</a></p><h1>'+esc(poet)+'</h1>'
+          '<p class="muted">'+esc(collection["years"])+' · '+str(counts["ghazal"])+' ग़ज़लें · '+str(counts["nazm"])+' नज़्में</p>'
+          '<p>'+esc(collection["bio_hi"])+'</p>'
+          '<p class="notice">हर प्रविष्टि में सरल हिंदी परिचय, चुने हुए शब्दों के टैप करने योग्य अर्थ और पूरी रचना का स्रोत-लिंक है। मूल कविताएँ यहाँ पुनर्प्रकाशित नहीं हैं।</p>'
+          '<p>'+links+'</p><div class="row"><label>खोजें <input id="query" type="search" placeholder="रंजिश, ख़्वाब या ranjish"></label>'
+          '<label>रचना का प्रकार <select id="kind"><option value="">सभी</option><option value="ghazal">ग़ज़ल</option><option value="nazm">नज़्म</option></select></label></div>'
+          '<p id="results" aria-live="polite"></p><div class="grid">'+''.join(cards)+'</div>')
+    write("poetry/ahmad-faraz/index.html",poetry_page(poet,body+save_controls(poet,lang="hi")))
+    return cards
+
 def authors():
     people=read(DATA/"author-directory.json")
     cards=[]
     for p in people:
         link="/authors/"+p["id"]+"/"
         local='<p><a href="/poetry/">Explore the local Ghalib collection</a></p>' if p["mode"]=="local_corpus" else '<p class="notice">External catalogue only. Full works have not been imported.</p>'
+        if p["id"]=="ahmad-faraz":
+            local='<p><a class="primary" lang="hi" href="/poetry/ahmad-faraz/">ग़ज़लें और नज़्में पढ़ें →</a></p>'
         body='<h1>'+esc(p["name"])+'</h1><p class="urdu" lang="ur">'+esc(p["ur"])+'</p><h2 lang="hi">'+esc(p["hi"])+'</h2><p>'+esc(p["years"])+'</p><article>'+esc(p["about"])+'</article>'+local+'<p><a href="'+esc(safe_url(p["source"]))+'">Explore original source catalogue</a></p>'
         write("authors/"+p["id"]+"/index.html",page(p["name"],body+save_controls(p["name"])))
         cards.append('<article class="card" data-search="'+esc(" ".join([p["name"],p["hi"],p["ur"],p["about"]]))+'"><h3><a href="'+link+'">'+esc(p["name"])+'</a></h3><p lang="ur" dir="rtl">'+esc(p["ur"])+'</p><p>'+esc(p["years"])+'</p><small>'+esc(p["mode"].replace("_"," "))+'</small></article>')
@@ -158,6 +208,7 @@ def build():
     write("assets/site.css",CSS);write("assets/site.js",JS)
     knowledge_counts,knowledge_cards=knowledge_sections()
     author_cards=authors()
+    external_cards=external_poetry()
     base=DATA/"generated"
     index=read(base/"index.json")
     coverage=read(base/"coverage.json")
@@ -247,13 +298,13 @@ def build():
         body='<p><a href="/poetry/">← कविता-संग्रह</a> · मिर्ज़ा ग़ालिब · '+esc(forms)+'</p><h1 class="poetry-heading">'+esc(hindi_title)+'</h1><p class="muted">'+label+'</p>'+poem+interpretation
         body+='<h2>मूल पाठ और स्रोत</h2><p>जावेरिया मसूद / उर्दू महफ़िल। डिजिटल संस्करण: सआदत। '+('<a href="'+esc(source)+'">मूल संस्करण देखें</a>' if source else 'मूल स्रोत का लिंक उपलब्ध नहीं है।')+'</p>'
         if clickable:
-            body+='<aside class="meaning" id="meaning" hidden role="region" aria-labelledby="surface"><button id="close-meaning" type="button" aria-label="अर्थ बंद करें">×</button><div aria-live="polite"><h2 id="surface"></h2><p id="word-spelling" lang="hi-Latn"></p><p id="meaning-hi"></p><small>इस पंक्ति में शब्द का अर्थ · संपादन शेष</small></div></aside>'
+            body+=meaning_panel("इस पंक्ति में शब्द का अर्थ · संपादन शेष")
         write("poetry/"+rid+"/index.html",poetry_page(hindi_title,body+save_controls(hindi_title,lang="hi")))
         search=" ".join([title,entry["path"],kind,forms,"Mirza Ghalib ग़ालिब غالب",hindi_title,*source_lines,*((a.get("hi") or []) if aligned else []),*((a.get("roman") or []) if aligned else []),*((a.get("english_lines") or []) if aligned else []),*((a.get("themes") or []) if aligned else [])])
         cards.append('<article class="card" data-search="'+esc(search)+'" data-kind="'+esc(kind)+'" data-status="'+status+'"><a class="poetry-card-title" lang="hi" href="/poetry/'+rid+'/">'+esc(hindi_title)+'</a><br><small lang="hi">'+esc(forms)+' · '+label+'</small></article>')
     write("poetry/coverage.json",json.dumps({"records":len(index),"complete_drafts":completed,"entries":audit},ensure_ascii=False,indent=2))
     options="".join('<option value="'+esc(k)+'">'+esc(form_names.get(k,"अन्य रचना"))+' ('+str(v)+')</option>' for k,v in sorted(types.items()))
-    body='<h1>कविता और शायरी</h1><p>मिर्ज़ा ग़ालिब की रचनाएँ देवनागरी में पढ़ें। किसी शब्द पर टैप करके उसका रोमन उच्चारण और सरल हिंदी अर्थ देखें।</p><p class="muted">'+str(completed)+' रचनाएँ शब्दार्थ सहित उपलब्ध हैं। संग्रह में कुल '+str(len(index))+' स्रोत प्रविष्टियाँ हैं, जिनमें अलग-अलग पाठ और अन्य रचना-रूप भी शामिल हैं।</p><div class="row poetry-catalog"><label>खोजें <input id="query" type="search" placeholder="जैसे: दिल, ग़ालिब या ishq"></label><label>रचना का प्रकार <select id="kind"><option value="">सभी प्रकार</option>'+options+'</select></label><label>उपलब्धता <select id="status"><option value="complete" selected>अर्थ सहित</option><option value="">सभी स्रोत प्रविष्टियाँ</option><option value="annotated">कुछ अर्थ बाकी</option><option value="pending">हिंदी पाठ बाकी</option><option value="review">मूल पाठ की जाँच बाकी</option></select></label><button id="random" type="button">कोई रचना खोलें</button></div><p id="results" aria-live="polite"></p><div class="grid">'+''.join(cards)+'</div>'
+    body='<h1>कविता और शायरी</h1><section class="card"><h2>अहमद फ़राज़</h2><p>चुनी हुई ग़ज़लें और नज़्में: हिंदी परिचय, शब्दार्थ और मूल रचना के लिंक।</p><a href="/poetry/ahmad-faraz/">फ़राज़ का संग्रह खोलें →</a></section><h2>मिर्ज़ा ग़ालिब की रचनाएँ</h2><p>मिर्ज़ा ग़ालिब की रचनाएँ देवनागरी में पढ़ें। किसी शब्द पर टैप करके उसका रोमन उच्चारण और सरल हिंदी अर्थ देखें।</p><p class="muted">'+str(completed)+' रचनाएँ शब्दार्थ सहित उपलब्ध हैं। संग्रह में कुल '+str(len(index))+' स्रोत प्रविष्टियाँ हैं, जिनमें अलग-अलग पाठ और अन्य रचना-रूप भी शामिल हैं।</p><div class="row poetry-catalog"><label>खोजें <input id="query" type="search" placeholder="जैसे: दिल, ग़ालिब या ishq"></label><label>रचना का प्रकार <select id="kind"><option value="">सभी प्रकार</option>'+options+'</select></label><label>उपलब्धता <select id="status"><option value="complete" selected>अर्थ सहित</option><option value="">सभी स्रोत प्रविष्टियाँ</option><option value="annotated">कुछ अर्थ बाकी</option><option value="pending">हिंदी पाठ बाकी</option><option value="review">मूल पाठ की जाँच बाकी</option></select></label><button id="random" type="button">कोई रचना खोलें</button></div><p id="results" aria-live="polite"></p><div class="grid">'+''.join(cards)+'</div>'
     write("poetry/index.html",poetry_page("कविता और शायरी",body))
     rows=[]
     for word,d in sorted(dictionary.items()):
@@ -268,7 +319,7 @@ def build():
     sections='<div class="grid">'+''.join('<div class="card">'+('<a href="/poetry/">'+esc(s)+'</a><p>'+str(len(index))+' source records</p>' if i==0 else '<a href="/sections/'+str(i+1)+'/">'+esc(s)+'</a><p>'+str(knowledge_counts[i+1])+' editorial entries</p>')+'</div>' for i,s in enumerate(SECTIONS))+'</div>'
     stats=[(len(index),"Literary source records"),(len(dictionary),"Dictionary entries (draft)"),(completed,"Fully enriched poetry drafts"),(annotated,"Aligned annotation overlays"),(review,"Records requiring markup review"),(sum(knowledge_counts.values()),"Knowledge entries (draft)")]
     write("index.html",page("An Archive of Human Thought",'<p class="muted">Literature · Wisdom · Ideas</p><h1>An Archive of Human Thought.</h1><p>Explore literature and the ideas that shape the way we understand the world.</p><p><a class="primary" href="/search/">Explore the archive →</a> <a href="/poetry/">Read poetry</a> · <a href="/dictionary/">Open dictionary</a></p><div class="feature"><div><small>FEATURED IDEA</small><h2>What would change your mind?</h2><p>Discover the art of questioning your own assumptions.</p><a href="/ideas/what-would-change/">Explore the question</a></div><div><small>FEATURED POET</small><h2>Mirza Ghalib</h2><p>Explore the language of desire, longing and existence.</p><a href="/authors/mirza-ghalib/">Meet the poet</a></div></div><div class="grid">'+''.join('<div class="card"><div class="stat">'+str(n)+'</div>'+esc(label)+'</div>' for n,label in stats)+'</div><h2>Explore the archive</h2>'+sections))
-    write("search/index.html",page("Universal search",'<h1>Search AirArchives</h1><p>Search indexed poetry, poets and intellectual entries in their available languages.</p><label>Search <input id="query" type="search" placeholder="Desire, Ghalib, philosophy, عشق"></label><p id="results" aria-live="polite"></p><div class="grid">'+''.join(author_cards+[c for _,c in knowledge_cards]+cards)+'</div>'))
+    write("search/index.html",page("Universal search",'<h1>Search AirArchives</h1><p>Search indexed poetry, poets and intellectual entries in their available languages.</p><label>Search <input id="query" type="search" placeholder="Desire, Ghalib, philosophy, عشق"></label><p id="results" aria-live="polite"></p><div class="grid">'+''.join(author_cards+external_cards+[c for _,c in knowledge_cards]+cards)+'</div>'))
     write("saved/index.html",page("My reading list",'<h1>My reading list</h1><p>Bookmarks and notes are stored locally on this device.</p><div id="saved-list"></div>'))
     write("about/index.html",page("About",'<h1>About AirArchives</h1><p>A data-first archive of human thought. The initial collection uses the CC0 Ghalib web edition. The original edition, variants and draft annotation status are preserved. Contemporary copyrighted texts require permission.</p><p><a href="https://github.com/akggautamasar/AirxArchives">Source repository</a> · <a href="https://github.com/saadatm/ghalib">Ghalib source edition</a></p>'))
     print(json.dumps({"source_records":len(index),"dictionary_entries":len(dictionary),"aligned_overlays":annotated,"markup_review":review,"forms":dict(types)},ensure_ascii=False))
