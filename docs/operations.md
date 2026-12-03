@@ -97,3 +97,13 @@ Compare restored state and inspect any interrupted job before running it. Stop a
 ## Local verification
 
 `python3 -m unittest discover -s ops -v` exercises HTTP generation with an isolated fixture model, pause/resume and checkpointing, redundant-job skips, failures/retries, endpoint protections, SQLite catalogue/export, non-overwriting backups, path checks and checkout locking. It does not assert model quality or that an Oracle host is already deployed. The Vercel release is separate from optional Oracle provisioning.
+
+
+## Oracle Airarchiveingest bridge
+
+The separate ingestion manager now exports reviewed records with private evidence and drafts removed. In the manager download **approved ZIP**, not private review ZIP. In a trusted checkout of AirxArchives:
+```
+python3 scripts/import_ingested_release.py /path/to/poetry-approved.zip --confirm-publication
+python3 scripts/build_site.py
+```
+Review the staged data file and generated /poetry/archive/ pages. The importer refuses pending records, held records, unknown source paths, invalid hashes, missing attribution, and conflicting published IDs. Only commit the reviewed JSONL after verifying all text, source URLs and publication rights. The static site does not connect to the private Oracle server. No draft corpus is included in this upgrade.
