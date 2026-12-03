@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-03",
+  "export_sha256": "dfb1d761a35e85bf5a78e64044afd347f6f06024ea2d39fa7a51494956dd65d4",
+  "records": 9169,
+  "ghazals": 625,
+  "couplets": 8544,
+  "poet_count": 16,
+  "ghazals_hindi": 616,
+  "ghazals_urdu": 623,
+  "ghazals_roman": 625,
+  "dictionary_matched_ghazals": 625,
+  "draft_dictionary_occurrences": 158146,
+  "english_translations": 0,
+  "approved_records": 0,
+  "pending_records": 9169,
+  "held_couplets": 8544,
+  "poets": [
+    {
+      "poet": "Akbar Allahabadi",
+      "name_hi": "अकबर इलाहाबादी",
+      "ghazals": 49,
+      "couplets": 0,
+      "hindi": 49,
+      "urdu": 49,
+      "roman": 49
+    },
+    {
+      "poet": "Allama Iqbal",
+      "name_hi": "अल्लामा इक़बाल",
+      "ghazals": 46,
+      "couplets": 444,
+      "hindi": 39,
+      "urdu": 46,
+      "roman": 46
+    },
+    {
+      "poet": "Altaf Hussain Hali",
+      "name_hi": "अल्ताफ़ हुसैन हाली",
+      "ghazals": 27,
+      "couplets": 0,
+      "hindi": 27,
+      "urdu": 27,
+      "roman": 27
+    },
+    {
+      "poet": "Amir Khusrau",
+      "name_hi": "अमीर ख़ुसरो",
+      "ghazals": 1,
+      "couplets": 0,
+      "hindi": 1,
+      "urdu": 1,
+      "roman": 1
+    },
+    {
+      "poet": "Bahadur Shah Zafar",
+      "name_hi": "बहादुर शाह ज़फ़र",
+      "ghazals": 50,
+      "couplets": 0,
+      "hindi": 50,
+      "urdu": 50,
+      "roman": 50
+    },
+    {
+      "poet": "Daagh Dehlvi",
+      "name_hi": "दाग़ देहलवी",
+      "ghazals": 48,
+      "couplets": 0,
+      "hindi": 48,
+      "urdu": 48,
+      "roman": 48
+    },
+    {
+      "poet": "Haider Ali Atish",
+      "name_hi": "हैदर अली आतिश",
+      "ghazals": 0,
+      "couplets": 1330,
+      "hindi": 0,
+      "urdu": 0,
+      "roman": 0
+    },
+    {
+      "poet": "Jigar Moradabadi",
+      "name_hi": "जिगर मुरादाबादी",
+      "ghazals": 50,
+      "couplets": 0,
+      "hindi": 50,
+      "urdu": 50,
+      "roman": 50
+    },
+    {
+      "poet": "Mir Anees",
+      "name_hi": "मीर अनीस",
+      "ghazals": 9,
+      "couplets": 0,
+      "hindi": 9,
+      "urdu": 9,
+      "roman": 9
+    },
+    {
+      "poet": "Mir Taqi Mir",
+      "name_hi": "मीर तक़ी मीर",
+      "ghazals": 44,
+      "couplets": 2601,
+      "hindi": 44,
+      "urdu": 44,
+      "roman": 44
+    },
+    {
+      "poet": "Mirza Ghalib",
+      "name_hi": "मिर्ज़ा ग़ालिब",
+      "ghazals": 235,
+      "couplets": 18,
+      "hindi": 233,
+      "urdu": 233,
+      "roman": 235
+    },
+    {
+      "poet": "Nazm Tabatabai",
+      "name_hi": "नज़्म तबातबाई",
+      "ghazals": 26,
+      "couplets": 0,
+      "hindi": 26,
+      "urdu": 26,
+      "roman": 26
+    },
+    {
+      "poet": "Nazeer Akbarabadi",
+      "name_hi": "नज़ीर अकबराबादी",
+      "ghazals": 0,
+      "couplets": 1605,
+      "hindi": 0,
+      "urdu": 0,
+      "roman": 0
+    },
+    {
+      "poet": "Riyaz Khairabadi",
+      "name_hi": "रियाज़ ख़ैराबादी",
+      "ghazals": 0,
+      "couplets": 1686,
+      "hindi": 0,
+      "urdu": 0,
+      "roman": 0
+    },
+    {
+      "poet": "Siraj Aurangabadi",
+      "name_hi": "सिराज औरंगाबादी",
+      "ghazals": 0,
+      "couplets": 860,
+      "hindi": 0,
+      "urdu": 0,
+      "roman": 0
+    },
+    {
+      "poet": "Wali Deccani",
+      "name_hi": "वली दकनी",
+      "ghazals": 40,
+      "couplets": 0,
+      "hindi": 40,
+      "urdu": 40,
+      "roman": 40
+    }
+  ],
+  "sources": [
+    {
+      "label": "Rekhta",
+      "url": "https://www.rekhta.org/"
+    },
+    {
+      "label": "Multilingual ghazal source",
+      "url": "https://github.com/amir9ume/urdu_ghazals_rekhta"
+    },
+    {
+      "label": "Hindi CSV",
+      "url": "https://huggingface.co/datasets/ReySajju742/Hindi-Poetry-Dataset"
+    },
+    {
+      "label": "Urdu CSV",
+      "url": "https://huggingface.co/datasets/ReySajju742/Urdu-Poetry-Dataset"
+    },
+    {
+      "label": "Roman Urdu CSV",
+      "url": "https://huggingface.co/datasets/ReySajju742/English-Urdu-Dataset"
+    },
+    {
+      "label": "Research couplet source — publication hold",
+      "url": "https://github.com/Fizza-Rubab/Poet-Ghazal-Dataset"
+    }
+  ]
+}
