@@ -423,6 +423,9 @@ def build():
     write("poetry/coverage.json",json.dumps({"records":len(index),"complete_drafts":completed,"entries":audit},ensure_ascii=False,indent=2))
     options="".join('<option value="'+esc(k)+'">'+esc(form_names.get(k,"अन्य रचना"))+' ('+str(v)+')</option>' for k,v in sorted(types.items()))
     body='<h1>कविता और शायरी</h1><p><a href="/authors/">शायरों की सूची: अलग-अलग भाषाओं और दौर की रचनाएँ</a></p><section class="card"><h2>अहमद फ़राज़</h2><p>चुनी हुई ग़ज़लें और नज़्में: हिंदी परिचय, शब्दार्थ और मूल रचना के लिंक।</p><a href="/poetry/ahmad-faraz/">फ़राज़ का संग्रह खोलें →</a></section><h2>मिर्ज़ा ग़ालिब की रचनाएँ</h2><p>मिर्ज़ा ग़ालिब की रचनाएँ देवनागरी में पढ़ें। किसी शब्द पर टैप करके उसका रोमन उच्चारण और सरल हिंदी अर्थ देखें।</p><p class="muted">'+str(completed)+' रचनाएँ शब्दार्थ सहित उपलब्ध हैं। संग्रह में कुल '+str(len(index))+' स्रोत प्रविष्टियाँ हैं, जिनमें अलग-अलग पाठ और अन्य रचना-रूप भी शामिल हैं।</p><div class="row poetry-catalog"><label>खोजें <input id="query" type="search" placeholder="जैसे: दिल, ग़ालिब या ishq"></label><label>रचना का प्रकार <select id="kind"><option value="">सभी प्रकार</option>'+options+'</select></label><label>उपलब्धता <select id="status"><option value="complete" selected>अर्थ सहित</option><option value="">सभी स्रोत प्रविष्टियाँ</option><option value="annotated">कुछ अर्थ बाकी</option><option value="pending">हिंदी पाठ बाकी</option><option value="review">मूल पाठ की जाँच बाकी</option></select></label><button id="random" type="button">कोई रचना खोलें</button></div><p id="results" aria-live="polite"></p><div class="grid">'+''.join(cards)+'</div>'
+    from ingested_archive import render as render_ingested
+    ingested_count=render_ingested(ROOT,write,poetry_page)
+    body=body.replace("<h1>कविता और शायरी</h1>",'<h1>कविता और शायरी</h1><p><a href="/poetry/archive/">विस्तारित संग्रह · '+str(ingested_count)+' समीक्षित रचनाएँ</a></p>',1)
     write("poetry/index.html",poetry_page("कविता और शायरी",body))
     rows=[]
     for word,d in sorted(dictionary.items()):
@@ -467,7 +470,7 @@ def build():
     write("discovery/catalogue.jsonl",discovery.jsonl(docs.values()))
     meta={"build_date":discovery.RELEASE_DATE,"sections":len(SECTIONS),"source_records":len(index),"complete_poetry_drafts":completed,
           "pending_poetry_records":len(index)-completed,"source_markup_review":review,"interactive_word_occurrences":sum(x["interactive_words"] for x in audit),
-          "faraz_guides":len(collection["works"]),"poet_profiles":len(people),"dictionary_candidates":len(dictionary),
+          "ingested_reviewed_records":ingested_count,"faraz_guides":len(collection["works"]),"poet_profiles":len(people),"dictionary_candidates":len(dictionary),
           "knowledge_entries":len(records),"graph_nodes":len(graph.export()["nodes"]),"typed_edges":len(graph.edges),"by_section":dict(knowledge_counts),
           "reviews":{"poetry":"editorial drafts; structural coverage is not scholarly review","dictionary":"contextual suggestions and general lexical candidates shown separately","personal_data":"browser-only"}}
     write("discovery/manifest.json",json.dumps(meta,ensure_ascii=False,indent=2))
