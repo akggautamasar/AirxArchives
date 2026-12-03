@@ -2,51 +2,1281 @@
   {
     "id": "mirza-ghalib",
     "name": "Mirza Ghalib",
-    "ur": "مرزا غالب",
     "hi": "मिर्ज़ा ग़ालिब",
+    "ur": "مرزا غالب",
     "years": "1797–1869",
-    "about": "Classical Urdu and Persian poet whose ghazals explore desire, ambiguity, mortality and existence.",
+    "languages": [
+      "Urdu",
+      "Persian"
+    ],
+    "era": "Classical",
+    "about": "Ghazals test the limits of desire and reason; the Persian and Urdu writings make up distinct parts of his work.",
+    "about_hi": "ग़ालिब की ग़ज़लों में इच्छा, विडंबना और अर्थ के कई स्तर साथ चलते हैं। उन्होंने उर्दू और फ़ारसी दोनों में लिखा।",
     "source": "https://github.com/saadatm/ghalib",
-    "mode": "local_corpus"
+    "mode": "local_corpus",
+    "rights_note": "Source edition and annotation status are documented for the local corpus.",
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "संग्रह में मौजूद मूल संस्करण और शब्दार्थ की स्थिति अलग-अलग दर्ज है।"
   },
   {
     "id": "ahmad-faraz",
     "name": "Ahmad Faraz",
-    "ur": "احمد فراز",
     "hi": "अहमद फ़राज़",
+    "ur": "احمد فراز",
     "years": "1931–2008",
-    "about": "Modern Urdu poet associated with romantic longing, separation and resistance.",
-    "source": "https://rekhta.org/poets/ahmad-faraz/ghazals",
-    "mode": "external_catalogue"
+    "languages": [
+      "Urdu"
+    ],
+    "era": "Contemporary",
+    "about": "His ghazals explore closeness and separation, while several nazms speak directly about resistance and expression.",
+    "about_hi": "उनकी ग़ज़लों में प्रेम और जुदाई हैं; कई नज़्में असहमति और बोलने की आज़ादी का सवाल उठाती हैं।",
+    "source": "https://www.rekhta.org/poets/ahmad-faraz",
+    "mode": "external_catalogue",
+    "rights_note": "Links and original notes only. Check work-specific permission before reproducing full text or translations.",
+    "aliases": [
+      "Ahmed Faraz",
+      "अहमद फराज़"
+    ],
+    "catalogue_links": [
+      {
+        "label": "जीवन परिचय",
+        "url": "https://www.rekhta.org/poets/ahmad-faraz/profile"
+      },
+      {
+        "label": "ग़ज़लें",
+        "url": "https://www.rekhta.org/poets/ahmad-faraz/ghazals"
+      },
+      {
+        "label": "नज़्में",
+        "url": "https://www.rekhta.org/poets/ahmad-faraz/nazms"
+      },
+      {
+        "label": "शेर",
+        "url": "https://www.rekhta.org/poets/ahmad-faraz/couplets"
+      },
+      {
+        "label": "ई-किताबें",
+        "url": "https://www.rekhta.org/poets/ahmad-faraz/ebooks"
+      }
+    ],
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "यहाँ केवल स्रोत-लिंक और परिचय हैं। पूरा पाठ, अनुवाद या रिकॉर्डिंग पुनर्प्रकाशित करने से पहले उस संस्करण की अनुमति जाँचें।"
   },
   {
     "id": "jaun-elia",
     "name": "Jaun Elia",
-    "ur": "جون ایلیا",
     "hi": "जौन एलिया",
+    "ur": "جون ایلیا",
     "years": "1931–2002",
-    "about": "Urdu poet whose work engages with loss, irony and intellectual doubt.",
-    "source": "https://www.rekhta.org/poets/jaun-eliya/",
-    "mode": "external_catalogue"
+    "languages": [
+      "Urdu"
+    ],
+    "era": "Contemporary",
+    "about": "Skeptical, self-questioning ghazals pair an intimate speaking voice with irony and uncertainty.",
+    "about_hi": "बातचीत जैसे लहजे वाली ग़ज़लों में वे अपने विश्वासों, रिश्तों और उदासी पर भी सवाल करते हैं।",
+    "source": "https://www.rekhta.org/poets/jaun-eliya",
+    "mode": "external_catalogue",
+    "rights_note": "Links and original notes only. Check work-specific permission before reproducing full text or translations.",
+    "aliases": [
+      "Jaun Eliya",
+      "John Elia"
+    ],
+    "catalogue_links": [
+      {
+        "label": "जीवन परिचय",
+        "url": "https://www.rekhta.org/poets/jaun-eliya/profile"
+      },
+      {
+        "label": "ग़ज़लें",
+        "url": "https://www.rekhta.org/poets/jaun-eliya/ghazals"
+      },
+      {
+        "label": "नज़्में",
+        "url": "https://www.rekhta.org/poets/jaun-eliya/nazms"
+      },
+      {
+        "label": "शेर",
+        "url": "https://www.rekhta.org/poets/jaun-eliya/couplets"
+      },
+      {
+        "label": "ई-किताबें",
+        "url": "https://www.rekhta.org/poets/jaun-eliya/ebooks"
+      }
+    ],
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "यहाँ केवल स्रोत-लिंक और परिचय हैं। पूरा पाठ, अनुवाद या रिकॉर्डिंग पुनर्प्रकाशित करने से पहले उस संस्करण की अनुमति जाँचें।"
   },
   {
     "id": "mir-taqi-mir",
     "name": "Mir Taqi Mir",
-    "ur": "میر تقی میر",
     "hi": "मीर तक़ी मीर",
+    "ur": "میر تقی میر",
     "years": "1723–1810",
-    "about": "A major classical Urdu poet known for his ghazals, whose collected writings also include prose.",
-    "source": "https://rekhta.org/poets/meer-taqi-meer/miiriyaat",
-    "mode": "external_catalogue"
+    "languages": [
+      "Urdu",
+      "Persian"
+    ],
+    "era": "Classical",
+    "about": "The classical Urdu ghazal owes much to his flexible register, from plain expressions of sorrow to densely allusive verse.",
+    "about_hi": "मीर के यहाँ दुख की सीधी अभिव्यक्ति भी है और ऐसे शेर भी हैं जो किसी पुराने काव्य-संकेत से खुलते हैं।",
+    "source": "https://www.rekhta.org/poets/meer-taqi-meer",
+    "mode": "external_catalogue",
+    "rights_note": "External source only. Check the rights of each edition, translation and recording before reuse.",
+    "aliases": [
+      "Meer Taqi Meer"
+    ],
+    "catalogue_links": [
+      {
+        "label": "जीवन परिचय",
+        "url": "https://www.rekhta.org/poets/meer-taqi-meer/profile"
+      },
+      {
+        "label": "ग़ज़लें",
+        "url": "https://www.rekhta.org/poets/meer-taqi-meer/ghazals"
+      },
+      {
+        "label": "नज़्में",
+        "url": "https://www.rekhta.org/poets/meer-taqi-meer/nazms"
+      },
+      {
+        "label": "शेर",
+        "url": "https://www.rekhta.org/poets/meer-taqi-meer/couplets"
+      },
+      {
+        "label": "ई-किताबें",
+        "url": "https://www.rekhta.org/poets/meer-taqi-meer/ebooks"
+      }
+    ],
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "यहाँ केवल स्रोत-लिंक और परिचय हैं। पूरा पाठ, अनुवाद या रिकॉर्डिंग पुनर्प्रकाशित करने से पहले उस संस्करण की अनुमति जाँचें।"
+  },
+  {
+    "id": "faiz-ahmad-faiz",
+    "name": "Faiz Ahmad Faiz",
+    "hi": "फ़ैज़ अहमद फ़ैज़",
+    "ur": "فیض احمد فیض",
+    "years": "1911–1984",
+    "languages": [
+      "Urdu"
+    ],
+    "era": "Modern",
+    "about": "Uses the imagery of classical love poetry to talk about solidarity, political repression and hope without abandoning lyric intimacy.",
+    "about_hi": "फ़ैज़ प्रेम-कविता की परिचित छवियों से सामूहिक दुख, राजनीतिक दमन और उम्मीद की बात भी कहते हैं।",
+    "source": "https://www.rekhta.org/poets/faiz-ahmad-faiz",
+    "mode": "external_catalogue",
+    "rights_note": "Links and original notes only. Check work-specific permission before reproducing full text or translations.",
+    "catalogue_links": [
+      {
+        "label": "जीवन परिचय",
+        "url": "https://www.rekhta.org/poets/faiz-ahmad-faiz/profile"
+      },
+      {
+        "label": "ग़ज़लें",
+        "url": "https://www.rekhta.org/poets/faiz-ahmad-faiz/ghazals"
+      },
+      {
+        "label": "नज़्में",
+        "url": "https://www.rekhta.org/poets/faiz-ahmad-faiz/nazms"
+      },
+      {
+        "label": "शेर",
+        "url": "https://www.rekhta.org/poets/faiz-ahmad-faiz/couplets"
+      },
+      {
+        "label": "ई-किताबें",
+        "url": "https://www.rekhta.org/poets/faiz-ahmad-faiz/ebooks"
+      }
+    ],
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "यहाँ केवल स्रोत-लिंक और परिचय हैं। पूरा पाठ, अनुवाद या रिकॉर्डिंग पुनर्प्रकाशित करने से पहले उस संस्करण की अनुमति जाँचें।"
+  },
+  {
+    "id": "allama-iqbal",
+    "name": "Allama Iqbal",
+    "hi": "अल्लामा इक़बाल",
+    "ur": "علامہ اقبال",
+    "years": "1877–1938",
+    "languages": [
+      "Urdu",
+      "Persian"
+    ],
+    "era": "Modern",
+    "about": "An Urdu and Persian poet-philosopher whose writings explore selfhood, action and community; khudi is a central idea.",
+    "about_hi": "उर्दू और फ़ारसी की उनकी रचनाएँ आत्मबोध, कर्म और समुदाय पर विचार करती हैं। ‘ख़ुदी’ उनकी एक केंद्रीय संकल्पना है।",
+    "source": "https://www.rekhta.org/poets/allama-iqbal",
+    "mode": "external_catalogue",
+    "rights_note": "External source only. Check the rights of each edition, translation and recording before reuse.",
+    "aliases": [
+      "Muhammad Iqbal"
+    ],
+    "catalogue_links": [
+      {
+        "label": "जीवन परिचय",
+        "url": "https://www.rekhta.org/poets/allama-iqbal/profile"
+      },
+      {
+        "label": "ग़ज़लें",
+        "url": "https://www.rekhta.org/poets/allama-iqbal/ghazals"
+      },
+      {
+        "label": "नज़्में",
+        "url": "https://www.rekhta.org/poets/allama-iqbal/nazms"
+      },
+      {
+        "label": "शेर",
+        "url": "https://www.rekhta.org/poets/allama-iqbal/couplets"
+      },
+      {
+        "label": "ई-किताबें",
+        "url": "https://www.rekhta.org/poets/allama-iqbal/ebooks"
+      }
+    ],
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "यहाँ केवल स्रोत-लिंक और परिचय हैं। पूरा पाठ, अनुवाद या रिकॉर्डिंग पुनर्प्रकाशित करने से पहले उस संस्करण की अनुमति जाँचें।"
   },
   {
     "id": "daagh-dehlvi",
     "name": "Daagh Dehlvi",
-    "ur": "داغ دہلوی",
     "hi": "दाग़ देहलवी",
+    "ur": "داغ دہلوی",
     "years": "1831–1905",
-    "about": "Classical Urdu ghazal poet associated with conversational idiom, love and lyrical expression.",
-    "source": "https://www.rekhta.org/poets/dagh-dehlvi/ghazals",
-    "mode": "external_catalogue"
+    "languages": [
+      "Urdu"
+    ],
+    "era": "Classical",
+    "about": "A ghazal poet noted for idiomatic Delhi Urdu and for dramatic turns in everyday speech.",
+    "about_hi": "दाग़ मुहावरेदार दिल्ली की उर्दू और बातचीत की चुटीली अदायगी को ग़ज़ल में लाते हैं।",
+    "source": "https://www.rekhta.org/poets/dagh-dehlvi",
+    "mode": "external_catalogue",
+    "rights_note": "External source only. Check the rights of each edition, translation and recording before reuse.",
+    "aliases": [
+      "Dagh Dehlvi"
+    ],
+    "catalogue_links": [
+      {
+        "label": "जीवन परिचय",
+        "url": "https://www.rekhta.org/poets/dagh-dehlvi/profile"
+      },
+      {
+        "label": "ग़ज़लें",
+        "url": "https://www.rekhta.org/poets/dagh-dehlvi/ghazals"
+      },
+      {
+        "label": "नज़्में",
+        "url": "https://www.rekhta.org/poets/dagh-dehlvi/nazms"
+      },
+      {
+        "label": "शेर",
+        "url": "https://www.rekhta.org/poets/dagh-dehlvi/couplets"
+      },
+      {
+        "label": "ई-किताबें",
+        "url": "https://www.rekhta.org/poets/dagh-dehlvi/ebooks"
+      }
+    ],
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "यहाँ केवल स्रोत-लिंक और परिचय हैं। पूरा पाठ, अनुवाद या रिकॉर्डिंग पुनर्प्रकाशित करने से पहले उस संस्करण की अनुमति जाँचें।"
+  },
+  {
+    "id": "parveen-shakir",
+    "name": "Parveen Shakir",
+    "hi": "परवीन शाकिर",
+    "ur": "پروین شاکر",
+    "years": "1952–1994",
+    "languages": [
+      "Urdu"
+    ],
+    "era": "Contemporary",
+    "about": "Her poetry foregrounds women's experiences of intimacy, autonomy and public expectations.",
+    "about_hi": "प्रेम और अपने निर्णय लेने की स्वतंत्रता के बीच टकराव को उनकी कविता स्त्री के अनुभव से देखती है।",
+    "source": "https://www.rekhta.org/poets/parveen-shakir",
+    "mode": "external_catalogue",
+    "rights_note": "Links and original notes only. Check work-specific permission before reproducing full text or translations.",
+    "catalogue_links": [
+      {
+        "label": "जीवन परिचय",
+        "url": "https://www.rekhta.org/poets/parveen-shakir/profile"
+      },
+      {
+        "label": "ग़ज़लें",
+        "url": "https://www.rekhta.org/poets/parveen-shakir/ghazals"
+      },
+      {
+        "label": "नज़्में",
+        "url": "https://www.rekhta.org/poets/parveen-shakir/nazms"
+      },
+      {
+        "label": "शेर",
+        "url": "https://www.rekhta.org/poets/parveen-shakir/couplets"
+      },
+      {
+        "label": "ई-किताबें",
+        "url": "https://www.rekhta.org/poets/parveen-shakir/ebooks"
+      }
+    ],
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "यहाँ केवल स्रोत-लिंक और परिचय हैं। पूरा पाठ, अनुवाद या रिकॉर्डिंग पुनर्प्रकाशित करने से पहले उस संस्करण की अनुमति जाँचें।"
+  },
+  {
+    "id": "bashir-badr",
+    "name": "Bashir Badr",
+    "hi": "बशीर बद्र",
+    "ur": "بشیر بدر",
+    "years": "1935–2026",
+    "languages": [
+      "Urdu"
+    ],
+    "era": "Contemporary",
+    "about": "An accessible modern ghazal voice whose everyday images often carry reflections on belonging and loss.",
+    "about_hi": "उनकी परिचित, रोज़मर्रा की भाषा में अपनापन, अकेलापन और बिछड़ने का अनुभव उभरता है।",
+    "source": "https://www.rekhta.org/poets/bashir-badr",
+    "mode": "external_catalogue",
+    "rights_note": "Links and original notes only. Check work-specific permission before reproducing full text or translations.",
+    "catalogue_links": [
+      {
+        "label": "जीवन परिचय",
+        "url": "https://www.rekhta.org/poets/bashir-badr/profile"
+      },
+      {
+        "label": "ग़ज़लें",
+        "url": "https://www.rekhta.org/poets/bashir-badr/ghazals"
+      },
+      {
+        "label": "शेर",
+        "url": "https://www.rekhta.org/poets/bashir-badr/couplets"
+      },
+      {
+        "label": "ई-किताबें",
+        "url": "https://www.rekhta.org/poets/bashir-badr/ebooks"
+      }
+    ],
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "यहाँ केवल स्रोत-लिंक और परिचय हैं। पूरा पाठ, अनुवाद या रिकॉर्डिंग पुनर्प्रकाशित करने से पहले उस संस्करण की अनुमति जाँचें।"
+  },
+  {
+    "id": "sahir-ludhianvi",
+    "name": "Sahir Ludhianvi",
+    "hi": "साहिर लुधियानवी",
+    "ur": "ساحر لدھیانوی",
+    "years": "1921–1980",
+    "languages": [
+      "Urdu",
+      "Hindustani"
+    ],
+    "era": "Modern",
+    "about": "His published poems and Hindi film lyrics often put romantic feeling alongside questions of class, work and war.",
+    "about_hi": "साहिर की प्रकाशित कविता और फ़िल्मी गीतों में प्रेम के साथ श्रम, सामाजिक असमानता और युद्ध का सवाल भी उठता है।",
+    "source": "https://www.rekhta.org/poets/sahir-ludhianvi",
+    "mode": "external_catalogue",
+    "rights_note": "Links and original notes only. Check work-specific permission before reproducing full text or translations.",
+    "catalogue_links": [
+      {
+        "label": "जीवन परिचय",
+        "url": "https://www.rekhta.org/poets/sahir-ludhianvi/profile"
+      },
+      {
+        "label": "ग़ज़लें",
+        "url": "https://www.rekhta.org/poets/sahir-ludhianvi/ghazals"
+      },
+      {
+        "label": "नज़्में",
+        "url": "https://www.rekhta.org/poets/sahir-ludhianvi/nazms"
+      },
+      {
+        "label": "शेर",
+        "url": "https://www.rekhta.org/poets/sahir-ludhianvi/couplets"
+      },
+      {
+        "label": "ई-किताबें",
+        "url": "https://www.rekhta.org/poets/sahir-ludhianvi/ebooks"
+      }
+    ],
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "यहाँ केवल स्रोत-लिंक और परिचय हैं। पूरा पाठ, अनुवाद या रिकॉर्डिंग पुनर्प्रकाशित करने से पहले उस संस्करण की अनुमति जाँचें।"
+  },
+  {
+    "id": "majrooh-sultanpuri",
+    "name": "Majrooh Sultanpuri",
+    "hi": "मजरूह सुल्तानपुरी",
+    "ur": "مجروح سلطانپوری",
+    "years": "1919–2000",
+    "languages": [
+      "Urdu",
+      "Hindustani"
+    ],
+    "era": "Modern",
+    "about": "Wrote Urdu ghazals as well as Hindi film songs, two forms that showcase different sides of his verbal craft.",
+    "about_hi": "उनकी उर्दू ग़ज़लों और हिंदी फ़िल्मी गीतों में लय और भाषा के अलग-अलग कौशल दिखाई देते हैं।",
+    "source": "https://www.rekhta.org/poets/majrooh-sultanpuri",
+    "mode": "external_catalogue",
+    "rights_note": "Links and original notes only. Check work-specific permission before reproducing full text or translations.",
+    "catalogue_links": [
+      {
+        "label": "जीवन परिचय",
+        "url": "https://www.rekhta.org/poets/majrooh-sultanpuri/profile"
+      },
+      {
+        "label": "ग़ज़लें",
+        "url": "https://www.rekhta.org/poets/majrooh-sultanpuri/ghazals"
+      },
+      {
+        "label": "शेर",
+        "url": "https://www.rekhta.org/poets/majrooh-sultanpuri/couplets"
+      },
+      {
+        "label": "ई-किताबें",
+        "url": "https://www.rekhta.org/poets/majrooh-sultanpuri/ebooks"
+      }
+    ],
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "यहाँ केवल स्रोत-लिंक और परिचय हैं। पूरा पाठ, अनुवाद या रिकॉर्डिंग पुनर्प्रकाशित करने से पहले उस संस्करण की अनुमति जाँचें।"
+  },
+  {
+    "id": "rahat-indori",
+    "name": "Rahat Indori",
+    "hi": "राहत इंदौरी",
+    "ur": "راحت اندوری",
+    "years": "1950–2020",
+    "languages": [
+      "Urdu"
+    ],
+    "era": "Contemporary",
+    "about": "Known for forceful mushaira performance and for ghazals about dignity, city life and power.",
+    "about_hi": "मुशायरों में उनकी तेज़ अदायगी मशहूर थी। उनके शेर शहर, आत्मसम्मान और सत्ता की पड़ताल भी करते हैं।",
+    "source": "https://www.rekhta.org/poets/rahat-indori",
+    "mode": "external_catalogue",
+    "rights_note": "Links and original notes only. Check work-specific permission before reproducing full text or translations.",
+    "catalogue_links": [
+      {
+        "label": "जीवन परिचय",
+        "url": "https://www.rekhta.org/poets/rahat-indori/profile"
+      },
+      {
+        "label": "ग़ज़लें",
+        "url": "https://www.rekhta.org/poets/rahat-indori/ghazals"
+      },
+      {
+        "label": "शेर",
+        "url": "https://www.rekhta.org/poets/rahat-indori/couplets"
+      },
+      {
+        "label": "ई-किताबें",
+        "url": "https://www.rekhta.org/poets/rahat-indori/ebooks"
+      }
+    ],
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "यहाँ केवल स्रोत-लिंक और परिचय हैं। पूरा पाठ, अनुवाद या रिकॉर्डिंग पुनर्प्रकाशित करने से पहले उस संस्करण की अनुमति जाँचें।"
+  },
+  {
+    "id": "gulzar",
+    "name": "Gulzar",
+    "hi": "गुलज़ार",
+    "ur": "گلزار",
+    "years": "Born 1934",
+    "languages": [
+      "Urdu",
+      "Hindi",
+      "Hindustani"
+    ],
+    "era": "Contemporary",
+    "about": "Poet, lyricist and filmmaker who uses small sensory details to evoke memory, the passage of time and separation.",
+    "about_hi": "कवि, गीतकार और फ़िल्मकार गुलज़ार छोटी-छोटी अनुभूतियों से स्मृति, समय और बिछोह को सामने लाते हैं।",
+    "source": "https://www.rekhta.org/poets/gulzar",
+    "mode": "external_catalogue",
+    "rights_note": "Links and original notes only. Check work-specific permission before reproducing full text or translations.",
+    "catalogue_links": [
+      {
+        "label": "जीवन परिचय",
+        "url": "https://www.rekhta.org/poets/gulzar/profile"
+      },
+      {
+        "label": "ग़ज़लें",
+        "url": "https://www.rekhta.org/poets/gulzar/ghazals"
+      },
+      {
+        "label": "नज़्में",
+        "url": "https://www.rekhta.org/poets/gulzar/nazms"
+      },
+      {
+        "label": "शेर",
+        "url": "https://www.rekhta.org/poets/gulzar/couplets"
+      },
+      {
+        "label": "ई-किताबें",
+        "url": "https://www.rekhta.org/poets/gulzar/ebooks"
+      }
+    ],
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "यहाँ केवल स्रोत-लिंक और परिचय हैं। पूरा पाठ, अनुवाद या रिकॉर्डिंग पुनर्प्रकाशित करने से पहले उस संस्करण की अनुमति जाँचें।"
+  },
+  {
+    "id": "firaq-gorakhpuri",
+    "name": "Firaq Gorakhpuri",
+    "hi": "फ़िराक़ गोरखपुरी",
+    "ur": "فراق گورکھپوری",
+    "years": "1896–1982",
+    "languages": [
+      "Urdu"
+    ],
+    "era": "Modern",
+    "about": "His ghazals and rubaiyat bring Indian sensory imagery and local cultural settings into distinct classical forms.",
+    "about_hi": "उनकी ग़ज़लों और रुबाइयों में शास्त्रीय रूपों के साथ भारतीय परिवेश और संवेदनाएँ मिलती हैं।",
+    "source": "https://www.rekhta.org/poets/firaq-gorakhpuri",
+    "mode": "external_catalogue",
+    "rights_note": "Links and original notes only. Check work-specific permission before reproducing full text or translations.",
+    "catalogue_links": [
+      {
+        "label": "जीवन परिचय",
+        "url": "https://www.rekhta.org/poets/firaq-gorakhpuri/profile"
+      },
+      {
+        "label": "ग़ज़लें",
+        "url": "https://www.rekhta.org/poets/firaq-gorakhpuri/ghazals"
+      },
+      {
+        "label": "नज़्में",
+        "url": "https://www.rekhta.org/poets/firaq-gorakhpuri/nazms"
+      },
+      {
+        "label": "शेर",
+        "url": "https://www.rekhta.org/poets/firaq-gorakhpuri/couplets"
+      },
+      {
+        "label": "ई-किताबें",
+        "url": "https://www.rekhta.org/poets/firaq-gorakhpuri/ebooks"
+      }
+    ],
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "यहाँ केवल स्रोत-लिंक और परिचय हैं। पूरा पाठ, अनुवाद या रिकॉर्डिंग पुनर्प्रकाशित करने से पहले उस संस्करण की अनुमति जाँचें।"
+  },
+  {
+    "id": "jigar-moradabadi",
+    "name": "Jigar Moradabadi",
+    "hi": "जिगर मुरादाबादी",
+    "ur": "جگر مرادآبادی",
+    "years": "1890–1960",
+    "languages": [
+      "Urdu"
+    ],
+    "era": "Modern",
+    "about": "His musical ghazals and celebrated recitation helped connect the classical idiom with twentieth-century mushaira audiences.",
+    "about_hi": "उनकी लयपूर्ण ग़ज़लों और गायन-सरीखी अदायगी ने शास्त्रीय भाषा को बीसवीं सदी के मुशायरा श्रोताओं तक पहुँचाया।",
+    "source": "https://www.rekhta.org/poets/jigar-moradabadi",
+    "mode": "external_catalogue",
+    "rights_note": "Links and original notes only. Check work-specific permission before reproducing full text or translations.",
+    "catalogue_links": [
+      {
+        "label": "जीवन परिचय",
+        "url": "https://www.rekhta.org/poets/jigar-moradabadi/profile"
+      },
+      {
+        "label": "ग़ज़लें",
+        "url": "https://www.rekhta.org/poets/jigar-moradabadi/ghazals"
+      },
+      {
+        "label": "नज़्में",
+        "url": "https://www.rekhta.org/poets/jigar-moradabadi/nazms"
+      },
+      {
+        "label": "शेर",
+        "url": "https://www.rekhta.org/poets/jigar-moradabadi/couplets"
+      },
+      {
+        "label": "ई-किताबें",
+        "url": "https://www.rekhta.org/poets/jigar-moradabadi/ebooks"
+      }
+    ],
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "यहाँ केवल स्रोत-लिंक और परिचय हैं। पूरा पाठ, अनुवाद या रिकॉर्डिंग पुनर्प्रकाशित करने से पहले उस संस्करण की अनुमति जाँचें।"
+  },
+  {
+    "id": "akbar-allahabadi",
+    "name": "Akbar Allahabadi",
+    "hi": "अकबर इलाहाबादी",
+    "ur": "اکبر الہ آبادی",
+    "years": "1846–1921",
+    "languages": [
+      "Urdu"
+    ],
+    "era": "Modern",
+    "about": "Satire about English education, colonial manners and social ambition distinguishes much of his verse.",
+    "about_hi": "उनकी व्यंग्य-कविता अंग्रेज़ी शिक्षा, औपनिवेशिक तौर-तरीकों और ऊँचे दिखने की होड़ पर कटाक्ष करती है।",
+    "source": "https://www.rekhta.org/poets/akbar-allahabadi",
+    "mode": "external_catalogue",
+    "rights_note": "External source only. Check the rights of each edition, translation and recording before reuse.",
+    "catalogue_links": [
+      {
+        "label": "जीवन परिचय",
+        "url": "https://www.rekhta.org/poets/akbar-allahabadi/profile"
+      },
+      {
+        "label": "ग़ज़लें",
+        "url": "https://www.rekhta.org/poets/akbar-allahabadi/ghazals"
+      },
+      {
+        "label": "नज़्में",
+        "url": "https://www.rekhta.org/poets/akbar-allahabadi/nazms"
+      },
+      {
+        "label": "शेर",
+        "url": "https://www.rekhta.org/poets/akbar-allahabadi/couplets"
+      },
+      {
+        "label": "ई-किताबें",
+        "url": "https://www.rekhta.org/poets/akbar-allahabadi/ebooks"
+      }
+    ],
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "यहाँ केवल स्रोत-लिंक और परिचय हैं। पूरा पाठ, अनुवाद या रिकॉर्डिंग पुनर्प्रकाशित करने से पहले उस संस्करण की अनुमति जाँचें।"
+  },
+  {
+    "id": "nasir-kazmi",
+    "name": "Nasir Kazmi",
+    "hi": "नासिर काज़मी",
+    "ur": "ناصر کاظمی",
+    "years": "1925–1972",
+    "languages": [
+      "Urdu"
+    ],
+    "era": "Modern",
+    "about": "An Urdu ghazal poet whose night streets, empty houses and travel imagery often evoke memory and displacement.",
+    "about_hi": "रात के रास्ते, ख़ाली घर और सफ़र की छवियाँ उनकी ग़ज़लों में याद और उजड़ने का एहसास जगाती हैं।",
+    "source": "https://www.rekhta.org/poets/nasir-kazmi",
+    "mode": "external_catalogue",
+    "rights_note": "Links and original notes only. Check work-specific permission before reproducing full text or translations.",
+    "catalogue_links": [
+      {
+        "label": "जीवन परिचय",
+        "url": "https://www.rekhta.org/poets/nasir-kazmi/profile"
+      },
+      {
+        "label": "ग़ज़लें",
+        "url": "https://www.rekhta.org/poets/nasir-kazmi/ghazals"
+      },
+      {
+        "label": "नज़्में",
+        "url": "https://www.rekhta.org/poets/nasir-kazmi/nazms"
+      },
+      {
+        "label": "शेर",
+        "url": "https://www.rekhta.org/poets/nasir-kazmi/couplets"
+      },
+      {
+        "label": "ई-किताबें",
+        "url": "https://www.rekhta.org/poets/nasir-kazmi/ebooks"
+      }
+    ],
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "यहाँ केवल स्रोत-लिंक और परिचय हैं। पूरा पाठ, अनुवाद या रिकॉर्डिंग पुनर्प्रकाशित करने से पहले उस संस्करण की अनुमति जाँचें।"
+  },
+  {
+    "id": "momin-khan-momin",
+    "name": "Momin Khan Momin",
+    "hi": "मोमिन ख़ाँ मोमिन",
+    "ur": "مومن خاں مومن",
+    "years": "1800–1852",
+    "languages": [
+      "Urdu",
+      "Persian"
+    ],
+    "era": "Classical",
+    "about": "His ghazals feature intimate address and compact expressions whose implications unfold through wordplay.",
+    "about_hi": "उनकी ग़ज़लों में अपनापन भरा संबोधन है। कभी बहुत छोटे वाक्य का छिपा अर्थ शब्दों के खेल से खुलता है।",
+    "source": "https://www.rekhta.org/poets/momin-khan-momin",
+    "mode": "external_catalogue",
+    "rights_note": "External source only. Check the rights of each edition, translation and recording before reuse.",
+    "catalogue_links": [
+      {
+        "label": "जीवन परिचय",
+        "url": "https://www.rekhta.org/poets/momin-khan-momin/profile"
+      },
+      {
+        "label": "ग़ज़लें",
+        "url": "https://www.rekhta.org/poets/momin-khan-momin/ghazals"
+      },
+      {
+        "label": "शेर",
+        "url": "https://www.rekhta.org/poets/momin-khan-momin/couplets"
+      },
+      {
+        "label": "ई-किताबें",
+        "url": "https://www.rekhta.org/poets/momin-khan-momin/ebooks"
+      }
+    ],
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "यहाँ केवल स्रोत-लिंक और परिचय हैं। पूरा पाठ, अनुवाद या रिकॉर्डिंग पुनर्प्रकाशित करने से पहले उस संस्करण की अनुमति जाँचें।"
+  },
+  {
+    "id": "josh-malihabadi",
+    "name": "Josh Malihabadi",
+    "hi": "जोश मलीहाबादी",
+    "ur": "جوش ملیح آبادی",
+    "years": "1898–1982",
+    "languages": [
+      "Urdu"
+    ],
+    "era": "Modern",
+    "about": "A major nazm writer whose public, declamatory verse is often associated with rebellion and political transformation.",
+    "about_hi": "उनकी कई नज़्मों की बुलंद, सार्वजनिक आवाज़ विद्रोह और राजनीतिक बदलाव की आकांक्षा व्यक्त करती है।",
+    "source": "https://www.rekhta.org/poets/josh-malihabadi",
+    "mode": "external_catalogue",
+    "rights_note": "Links and original notes only. Check work-specific permission before reproducing full text or translations.",
+    "catalogue_links": [
+      {
+        "label": "जीवन परिचय",
+        "url": "https://www.rekhta.org/poets/josh-malihabadi/profile"
+      },
+      {
+        "label": "ग़ज़लें",
+        "url": "https://www.rekhta.org/poets/josh-malihabadi/ghazals"
+      },
+      {
+        "label": "नज़्में",
+        "url": "https://www.rekhta.org/poets/josh-malihabadi/nazms"
+      },
+      {
+        "label": "शेर",
+        "url": "https://www.rekhta.org/poets/josh-malihabadi/couplets"
+      },
+      {
+        "label": "ई-किताबें",
+        "url": "https://www.rekhta.org/poets/josh-malihabadi/ebooks"
+      }
+    ],
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "यहाँ केवल स्रोत-लिंक और परिचय हैं। पूरा पाठ, अनुवाद या रिकॉर्डिंग पुनर्प्रकाशित करने से पहले उस संस्करण की अनुमति जाँचें।"
+  },
+  {
+    "id": "kaifi-azmi",
+    "name": "Kaifi Azmi",
+    "hi": "कैफ़ी आज़मी",
+    "ur": "کیفی اعظمی",
+    "years": "1919–2002",
+    "languages": [
+      "Urdu",
+      "Hindustani"
+    ],
+    "era": "Modern",
+    "about": "The progressive Urdu poet and screen lyricist often treats work, inequality and shared responsibility.",
+    "about_hi": "तरक़्क़ीपसंद कवि और फ़िल्म-गीतकार कैफ़ी श्रम, असमानता और साझा ज़िम्मेदारी पर लिखते हैं।",
+    "source": "https://www.rekhta.org/poets/kaifi-azmi",
+    "mode": "external_catalogue",
+    "rights_note": "Links and original notes only. Check work-specific permission before reproducing full text or translations.",
+    "catalogue_links": [
+      {
+        "label": "जीवन परिचय",
+        "url": "https://www.rekhta.org/poets/kaifi-azmi/profile"
+      },
+      {
+        "label": "ग़ज़लें",
+        "url": "https://www.rekhta.org/poets/kaifi-azmi/ghazals"
+      },
+      {
+        "label": "नज़्में",
+        "url": "https://www.rekhta.org/poets/kaifi-azmi/nazms"
+      },
+      {
+        "label": "शेर",
+        "url": "https://www.rekhta.org/poets/kaifi-azmi/couplets"
+      },
+      {
+        "label": "ई-किताबें",
+        "url": "https://www.rekhta.org/poets/kaifi-azmi/ebooks"
+      }
+    ],
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "यहाँ केवल स्रोत-लिंक और परिचय हैं। पूरा पाठ, अनुवाद या रिकॉर्डिंग पुनर्प्रकाशित करने से पहले उस संस्करण की अनुमति जाँचें।"
+  },
+  {
+    "id": "habib-jalib",
+    "name": "Habib Jalib",
+    "hi": "हबीब जालिब",
+    "ur": "حبیب جالب",
+    "years": "1928–1993",
+    "languages": [
+      "Urdu"
+    ],
+    "era": "Contemporary",
+    "about": "His direct, performable Urdu protest poetry challenged authoritarian politics and concentrated power.",
+    "about_hi": "उनकी सीधी और मंच पर असरदार प्रतिरोध-कविता निरंकुश राजनीति और सत्ता के केंद्रीकरण को चुनौती देती है।",
+    "source": "https://www.rekhta.org/poets/habib-jalib",
+    "mode": "external_catalogue",
+    "rights_note": "Links and original notes only. Check work-specific permission before reproducing full text or translations.",
+    "catalogue_links": [
+      {
+        "label": "जीवन परिचय",
+        "url": "https://www.rekhta.org/poets/habib-jalib/profile"
+      },
+      {
+        "label": "ग़ज़लें",
+        "url": "https://www.rekhta.org/poets/habib-jalib/ghazals"
+      },
+      {
+        "label": "नज़्में",
+        "url": "https://www.rekhta.org/poets/habib-jalib/nazms"
+      },
+      {
+        "label": "शेर",
+        "url": "https://www.rekhta.org/poets/habib-jalib/couplets"
+      },
+      {
+        "label": "ई-किताबें",
+        "url": "https://www.rekhta.org/poets/habib-jalib/ebooks"
+      }
+    ],
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "यहाँ केवल स्रोत-लिंक और परिचय हैं। पूरा पाठ, अनुवाद या रिकॉर्डिंग पुनर्प्रकाशित करने से पहले उस संस्करण की अनुमति जाँचें।"
+  },
+  {
+    "id": "ibn-e-insha",
+    "name": "Ibn-e-Insha",
+    "hi": "इब्न-ए-इंशा",
+    "ur": "ابن انشا",
+    "years": "1927–1978",
+    "languages": [
+      "Urdu"
+    ],
+    "era": "Modern",
+    "about": "His literary work combines playful Urdu verse, wistful lyrics and comic prose, including travel writing.",
+    "about_hi": "उदासी भरी रचनाओं के साथ उन्होंने चंचल कविता, हास्य गद्य और यात्रा-वृत्तांत भी लिखे।",
+    "source": "https://www.rekhta.org/poets/ibn-e-insha",
+    "mode": "external_catalogue",
+    "rights_note": "Links and original notes only. Check work-specific permission before reproducing full text or translations.",
+    "aliases": [
+      "Ibn-e-Insha",
+      "Ibn Insha"
+    ],
+    "catalogue_links": [
+      {
+        "label": "जीवन परिचय",
+        "url": "https://www.rekhta.org/poets/ibn-e-insha/profile"
+      },
+      {
+        "label": "ग़ज़लें",
+        "url": "https://www.rekhta.org/poets/ibn-e-insha/ghazals"
+      },
+      {
+        "label": "नज़्में",
+        "url": "https://www.rekhta.org/poets/ibn-e-insha/nazms"
+      },
+      {
+        "label": "शेर",
+        "url": "https://www.rekhta.org/poets/ibn-e-insha/couplets"
+      },
+      {
+        "label": "ई-किताबें",
+        "url": "https://www.rekhta.org/poets/ibn-e-insha/ebooks"
+      }
+    ],
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "यहाँ केवल स्रोत-लिंक और परिचय हैं। पूरा पाठ, अनुवाद या रिकॉर्डिंग पुनर्प्रकाशित करने से पहले उस संस्करण की अनुमति जाँचें।"
+  },
+  {
+    "id": "rumi",
+    "name": "Jalal al-Din Rumi",
+    "hi": "जलालुद्दीन रूमी",
+    "ur": "جلال‌الدین رومی",
+    "years": "1207–1273",
+    "languages": [
+      "Persian"
+    ],
+    "era": "Classical",
+    "about": "Persian Sufi poetry in the Masnavi and Divan uses story, paradox and song to explore spiritual love.",
+    "about_hi": "मसनवी और दीवान की कहानियाँ, उलटबाँसियाँ और गीत आध्यात्मिक प्रेम की अलग-अलग राहें दिखाते हैं।",
+    "source": "https://www.britannica.com/biography/Rumi",
+    "mode": "external_catalogue",
+    "rights_note": "External source only. Check the rights of each edition, translation and recording before reuse.",
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "यहाँ केवल स्रोत-लिंक और परिचय हैं। पूरा पाठ, अनुवाद या रिकॉर्डिंग पुनर्प्रकाशित करने से पहले उस संस्करण की अनुमति जाँचें।",
+    "catalogue_links": [
+      {
+        "label": "मसनवी · फ़ारसी पाठ",
+        "url": "https://ganjoor.net/moulavi/masnavi"
+      }
+    ]
+  },
+  {
+    "id": "hafez",
+    "name": "Hafez",
+    "hi": "हाफ़िज़ शीराज़ी",
+    "ur": "حافظ شیرازی",
+    "years": "14th century",
+    "languages": [
+      "Persian"
+    ],
+    "era": "Classical",
+    "about": "In his Persian ghazals, images of love, gardens and wine can carry several meanings rather than one fixed allegory.",
+    "about_hi": "उनकी फ़ारसी ग़ज़लों में प्रेम, बाग़ और मदिरा की छवियों को केवल एक रूपक में बाँधना मुश्किल है।",
+    "source": "https://www.britannica.com/biography/Hafez",
+    "mode": "external_catalogue",
+    "rights_note": "External source only. Check the rights of each edition, translation and recording before reuse.",
+    "aliases": [
+      "Hafiz",
+      "Ḥāfeẓ"
+    ],
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "यहाँ केवल स्रोत-लिंक और परिचय हैं। पूरा पाठ, अनुवाद या रिकॉर्डिंग पुनर्प्रकाशित करने से पहले उस संस्करण की अनुमति जाँचें।",
+    "catalogue_links": [
+      {
+        "label": "ग़ज़लें · फ़ारसी पाठ",
+        "url": "https://ganjoor.net/hafez/ghazal"
+      }
+    ]
+  },
+  {
+    "id": "saadi",
+    "name": "Saadi Shirazi",
+    "hi": "सादी शीराज़ी",
+    "ur": "سعدی شیرازی",
+    "years": "13th century",
+    "languages": [
+      "Persian"
+    ],
+    "era": "Classical",
+    "about": "The Bustan uses verse; the Gulistan weaves prose and verse around stories about judgment, conduct and power.",
+    "about_hi": "बोस्तान पद्य में है। गुलिस्तान में गद्य और पद्य मिलकर व्यवहार, विवेक और सत्ता से जुड़ी कहानियाँ कहते हैं।",
+    "source": "https://www.britannica.com/biography/Sadi",
+    "mode": "external_catalogue",
+    "rights_note": "External source only. Check the rights of each edition, translation and recording before reuse.",
+    "aliases": [
+      "Sadi",
+      "Saʿdi"
+    ],
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "यहाँ केवल स्रोत-लिंक और परिचय हैं। पूरा पाठ, अनुवाद या रिकॉर्डिंग पुनर्प्रकाशित करने से पहले उस संस्करण की अनुमति जाँचें।",
+    "catalogue_links": [
+      {
+        "label": "गुलिस्तान · फ़ारसी पाठ",
+        "url": "https://ganjoor.net/saadi/golestan"
+      }
+    ]
+  },
+  {
+    "id": "omar-khayyam",
+    "name": "Omar Khayyam",
+    "hi": "उमर ख़य्याम",
+    "ur": "عمر خیام",
+    "years": "1048–1131",
+    "languages": [
+      "Persian"
+    ],
+    "era": "Classical",
+    "about": "Mathematician and astronomer associated with Persian quatrains. Attributions vary across manuscript and translation traditions.",
+    "about_hi": "गणितज्ञ और खगोलविद ख़य्याम के नाम से फ़ारसी रुबाइयाँ प्रसिद्ध हैं। हर रुबाई का श्रेय अलग-अलग संस्करणों में समान नहीं है।",
+    "source": "https://www.iranicaonline.org/articles/khayyam-omar/",
+    "mode": "external_catalogue",
+    "rights_note": "External source only. Check the rights of each edition, translation and recording before reuse.",
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "यहाँ केवल स्रोत-लिंक और परिचय हैं। पूरा पाठ, अनुवाद या रिकॉर्डिंग पुनर्प्रकाशित करने से पहले उस संस्करण की अनुमति जाँचें।",
+    "catalogue_links": [
+      {
+        "label": "रुबाइयात · फ़िट्ज़जेरल्ड का अंग्रेज़ी संस्करण",
+        "url": "https://www.gutenberg.org/ebooks/246"
+      }
+    ]
+  },
+  {
+    "id": "kabir",
+    "name": "Kabir",
+    "hi": "कबीर",
+    "ur": "",
+    "years": "15th century",
+    "languages": [
+      "Hindi"
+    ],
+    "era": "Early modern",
+    "about": "Kabir's orally transmitted verses question ritual and use ordinary work and objects to probe inner life.",
+    "about_hi": "मौखिक परंपराओं में चली आई कबीर की वाणी रोज़मर्रा के कामों और वस्तुओं से आडंबर और भीतर के अनुभव पर सवाल करती है।",
+    "source": "https://www.hindwi.org/poets/kabir",
+    "mode": "external_catalogue",
+    "rights_note": "External source only. Check the rights of each edition, translation and recording before reuse.",
+    "catalogue_links": [
+      {
+        "label": "जीवन परिचय",
+        "url": "https://www.hindwi.org/poets/kabir/profile"
+      },
+      {
+        "label": "दोहे",
+        "url": "https://www.hindwi.org/poets/kabir/dohe"
+      },
+      {
+        "label": "ई-किताबें",
+        "url": "https://www.hindwi.org/poets/kabir/ebooks"
+      },
+      {
+        "label": "पद",
+        "url": "https://www.hindwi.org/poets/kabir/pad"
+      },
+      {
+        "label": "सबद",
+        "url": "https://www.hindwi.org/poets/kabir/sabad"
+      }
+    ],
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "यहाँ केवल स्रोत-लिंक और परिचय हैं। पूरा पाठ, अनुवाद या रिकॉर्डिंग पुनर्प्रकाशित करने से पहले उस संस्करण की अनुमति जाँचें।"
+  },
+  {
+    "id": "rahim",
+    "name": "Abdur Rahim Khan-i-Khanan",
+    "hi": "अब्दुर्रहीम ख़ान-ए-ख़ानाँ",
+    "ur": "عبدالرحیم خانِ خاناں",
+    "years": "1556–1627",
+    "languages": [
+      "Hindi",
+      "Persian"
+    ],
+    "era": "Early modern",
+    "about": "Known to Hindi readers as Rahim, he is remembered for dohas that turn images from daily life into observations about conduct.",
+    "about_hi": "रहीम के दोहे दैनिक जीवन की छोटी छवियों से रिश्तों, मर्यादा और व्यवहार की बात कहते हैं।",
+    "source": "https://www.hindwi.org/poets/rahim",
+    "mode": "external_catalogue",
+    "rights_note": "External source only. Check the rights of each edition, translation and recording before reuse.",
+    "aliases": [
+      "Rahim",
+      "रहीम"
+    ],
+    "catalogue_links": [
+      {
+        "label": "जीवन परिचय",
+        "url": "https://www.hindwi.org/poets/rahim/profile"
+      },
+      {
+        "label": "दोहे",
+        "url": "https://www.hindwi.org/poets/rahim/dohe"
+      },
+      {
+        "label": "ई-किताबें",
+        "url": "https://www.hindwi.org/poets/rahim/ebooks"
+      },
+      {
+        "label": "पद",
+        "url": "https://www.hindwi.org/poets/rahim/pad"
+      },
+      {
+        "label": "कवित्त",
+        "url": "https://www.hindwi.org/poets/rahim/kavitt"
+      }
+    ],
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "यहाँ केवल स्रोत-लिंक और परिचय हैं। पूरा पाठ, अनुवाद या रिकॉर्डिंग पुनर्प्रकाशित करने से पहले उस संस्करण की अनुमति जाँचें।"
+  },
+  {
+    "id": "tulsidas",
+    "name": "Tulsidas",
+    "hi": "तुलसीदास",
+    "ur": "",
+    "years": "16th–17th centuries",
+    "languages": [
+      "Awadhi",
+      "Braj Bhasha"
+    ],
+    "era": "Early modern",
+    "about": "The Ramcharitmanas adapts the Rama narrative into Awadhi devotional poetry; Tulsidas also wrote in Braj.",
+    "about_hi": "रामचरितमानस में रामकथा अवधी भक्ति-काव्य का रूप लेती है। तुलसीदास ने ब्रजभाषा में भी रचना की।",
+    "source": "https://www.hindwi.org/poets/tulsidas",
+    "mode": "external_catalogue",
+    "rights_note": "External source only. Check the rights of each edition, translation and recording before reuse.",
+    "catalogue_links": [
+      {
+        "label": "दोहे",
+        "url": "https://www.hindwi.org/poets/tulsidas/dohe"
+      },
+      {
+        "label": "ई-किताबें",
+        "url": "https://www.hindwi.org/poets/tulsidas/ebooks"
+      },
+      {
+        "label": "पद",
+        "url": "https://www.hindwi.org/poets/tulsidas/pad"
+      },
+      {
+        "label": "सबद",
+        "url": "https://www.hindwi.org/poets/tulsidas/sabad"
+      },
+      {
+        "label": "कवित्त",
+        "url": "https://www.hindwi.org/poets/tulsidas/kavitt"
+      }
+    ],
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "यहाँ केवल स्रोत-लिंक और परिचय हैं। पूरा पाठ, अनुवाद या रिकॉर्डिंग पुनर्प्रकाशित करने से पहले उस संस्करण की अनुमति जाँचें।"
+  },
+  {
+    "id": "mirabai",
+    "name": "Mirabai",
+    "hi": "मीराबाई",
+    "ur": "",
+    "years": "16th century",
+    "languages": [
+      "Braj Bhasha",
+      "Rajasthani"
+    ],
+    "era": "Early modern",
+    "about": "Songs attributed to the Krishna devotee circulate across oral and written traditions, with variation in language and textual form.",
+    "about_hi": "कृष्ण-भक्ति के उनके नाम से प्रचलित पद अलग-अलग मौखिक और लिखित परंपराओं में मिलते हैं; पाठ हर जगह एक नहीं है।",
+    "source": "https://www.poetryfoundation.org/poets/mirabai",
+    "mode": "external_catalogue",
+    "rights_note": "External source only. Check the rights of each edition, translation and recording before reuse.",
+    "aliases": [
+      "Meerabai",
+      "Meera Bai"
+    ],
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "यहाँ केवल स्रोत-लिंक और परिचय हैं। पूरा पाठ, अनुवाद या रिकॉर्डिंग पुनर्प्रकाशित करने से पहले उस संस्करण की अनुमति जाँचें।",
+    "catalogue_links": [
+      {
+        "label": "पद और अन्य रचनाएँ",
+        "url": "https://www.hindwi.org/poets/meera"
+      }
+    ]
+  },
+  {
+    "id": "william-shakespeare",
+    "name": "William Shakespeare",
+    "hi": "विलियम शेक्सपियर",
+    "ur": "",
+    "years": "1564–1616",
+    "languages": [
+      "English"
+    ],
+    "era": "Early modern",
+    "about": "His sonnets and narrative poems explore time, beauty, jealousy and the instability of self-presentation.",
+    "about_hi": "उनके सॉनेट और कथात्मक काव्य समय, सौंदर्य, ईर्ष्या और अपना रूप दूसरों के सामने गढ़ने की विवशता पर विचार करते हैं।",
+    "source": "https://www.poetryfoundation.org/poets/william-shakespeare",
+    "mode": "external_catalogue",
+    "rights_note": "External source only. Check the rights of each edition, translation and recording before reuse.",
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "यहाँ केवल स्रोत-लिंक और परिचय हैं। पूरा पाठ, अनुवाद या रिकॉर्डिंग पुनर्प्रकाशित करने से पहले उस संस्करण की अनुमति जाँचें।",
+    "catalogue_links": [
+      {
+        "label": "सॉनेट · अंग्रेज़ी पाठ",
+        "url": "https://www.gutenberg.org/ebooks/1041"
+      }
+    ]
+  },
+  {
+    "id": "william-wordsworth",
+    "name": "William Wordsworth",
+    "hi": "विलियम वर्ड्सवर्थ",
+    "ur": "",
+    "years": "1770–1850",
+    "languages": [
+      "English"
+    ],
+    "era": "Modern",
+    "about": "A central English Romantic poet whose work examines nature, memory and the experiences of ordinary people.",
+    "about_hi": "अंग्रेज़ी रोमांटिक काव्य के प्रमुख कवि वर्ड्सवर्थ प्रकृति, स्मृति और साधारण जन के अनुभवों पर लिखते हैं।",
+    "source": "https://www.poetryfoundation.org/poets/william-wordsworth",
+    "mode": "external_catalogue",
+    "rights_note": "External source only. Check the rights of each edition, translation and recording before reuse.",
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "यहाँ केवल स्रोत-लिंक और परिचय हैं। पूरा पाठ, अनुवाद या रिकॉर्डिंग पुनर्प्रकाशित करने से पहले उस संस्करण की अनुमति जाँचें।",
+    "catalogue_links": [
+      {
+        "label": "काव्य-संग्रह · खंड 1",
+        "url": "https://www.gutenberg.org/ebooks/10219"
+      }
+    ]
+  },
+  {
+    "id": "william-blake",
+    "name": "William Blake",
+    "hi": "विलियम ब्लेक",
+    "ur": "",
+    "years": "1757–1827",
+    "languages": [
+      "English"
+    ],
+    "era": "Modern",
+    "about": "Poet and printmaker who combined image and verse in books such as Songs of Innocence and of Experience.",
+    "about_hi": "कवि और चित्र-छाप कलाकार ब्लेक ने अपनी पुस्तकों में चित्र और पद्य को साथ रखा; मासूमियत और अनुभव उनकी प्रसिद्ध विषय-जोड़ी है।",
+    "source": "https://www.poetryfoundation.org/poets/william-blake",
+    "mode": "external_catalogue",
+    "rights_note": "External source only. Check the rights of each edition, translation and recording before reuse.",
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "यहाँ केवल स्रोत-लिंक और परिचय हैं। पूरा पाठ, अनुवाद या रिकॉर्डिंग पुनर्प्रकाशित करने से पहले उस संस्करण की अनुमति जाँचें।",
+    "catalogue_links": [
+      {
+        "label": "सॉन्ग्स ऑफ़ इनोसेंस ऐंड ऑफ़ एक्सपीरियंस",
+        "url": "https://www.gutenberg.org/ebooks/1934"
+      }
+    ]
+  },
+  {
+    "id": "john-keats",
+    "name": "John Keats",
+    "hi": "जॉन कीट्स",
+    "ur": "",
+    "years": "1795–1821",
+    "languages": [
+      "English"
+    ],
+    "era": "Modern",
+    "about": "The Romantic odes make sensuous details the starting point for questions about art, beauty and mortality.",
+    "about_hi": "उनकी ओड इंद्रिय-अनुभव से शुरू होकर कला, सौंदर्य और मृत्यु के सवाल तक जाती हैं।",
+    "source": "https://www.poetryfoundation.org/poets/john-keats",
+    "mode": "external_catalogue",
+    "rights_note": "External source only. Check the rights of each edition, translation and recording before reuse.",
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "यहाँ केवल स्रोत-लिंक और परिचय हैं। पूरा पाठ, अनुवाद या रिकॉर्डिंग पुनर्प्रकाशित करने से पहले उस संस्करण की अनुमति जाँचें।",
+    "catalogue_links": [
+      {
+        "label": "1820 का कविता-संग्रह",
+        "url": "https://www.gutenberg.org/ebooks/23684"
+      }
+    ]
+  },
+  {
+    "id": "percy-bysshe-shelley",
+    "name": "Percy Bysshe Shelley",
+    "hi": "पर्सी बिश शेली",
+    "ur": "",
+    "years": "1792–1822",
+    "languages": [
+      "English"
+    ],
+    "era": "Modern",
+    "about": "His poems connect imaginative freedom to political change; Ozymandias examines the short reach of worldly power.",
+    "about_hi": "उनकी कविता कल्पना की स्वतंत्रता को राजनीतिक बदलाव से जोड़ती है। ओज़िमैंडियस सत्ता के टिकने के भ्रम को परखता है।",
+    "source": "https://www.poetryfoundation.org/poets/percy-bysshe-shelley",
+    "mode": "external_catalogue",
+    "rights_note": "External source only. Check the rights of each edition, translation and recording before reuse.",
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "यहाँ केवल स्रोत-लिंक और परिचय हैं। पूरा पाठ, अनुवाद या रिकॉर्डिंग पुनर्प्रकाशित करने से पहले उस संस्करण की अनुमति जाँचें।",
+    "catalogue_links": [
+      {
+        "label": "संपूर्ण काव्य-संग्रह · अंग्रेज़ी पाठ",
+        "url": "https://www.gutenberg.org/ebooks/4800"
+      }
+    ]
+  },
+  {
+    "id": "rabindranath-tagore",
+    "name": "Rabindranath Tagore",
+    "hi": "रवीन्द्रनाथ ठाकुर",
+    "ur": "",
+    "years": "1861–1941",
+    "languages": [
+      "Bengali",
+      "English"
+    ],
+    "era": "Modern",
+    "about": "The Bengali poet, songwriter and storyteller translated selected poems into English for Gitanjali; the English selection is not identical to the Bengali collection.",
+    "about_hi": "बांग्ला कवि, गीतकार और कथाकार ठाकुर ने गीतांजलि के अंग्रेज़ी चयन के लिए कुछ कविताओं का अनुवाद किया। अंग्रेज़ी और बांग्ला संग्रह एक जैसे नहीं हैं।",
+    "source": "https://www.poetryfoundation.org/poets/rabindranath-tagore",
+    "mode": "external_catalogue",
+    "rights_note": "External source only. Check the rights of each edition, translation and recording before reuse.",
+    "aliases": [
+      "रवींद्रनाथ टैगोर",
+      "रवीन्द्रनाथ टैगोर"
+    ],
+    "source_checked": "2026-12-03",
+    "rights_note_hi": "यहाँ केवल स्रोत-लिंक और परिचय हैं। पूरा पाठ, अनुवाद या रिकॉर्डिंग पुनर्प्रकाशित करने से पहले उस संस्करण की अनुमति जाँचें।",
+    "catalogue_links": [
+      {
+        "label": "गीतांजलि · अंग्रेज़ी चयन",
+        "url": "https://www.gutenberg.org/ebooks/7164"
+      }
+    ]
   }
 ]

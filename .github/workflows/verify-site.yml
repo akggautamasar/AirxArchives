@@ -3,6 +3,11 @@ on:
   push:
     paths:
       - 'scripts/**'
+      - 'assets/**'
+      - 'tests/**'
+      - 'ops/**'
+      - 'database/**'
+      - 'deployment/**'
       - 'data/poetry/**'
       - 'data/knowledge/**'
       - '.github/workflows/verify-site.yml'
@@ -53,8 +58,16 @@ jobs:
           print('Verified knowledge entries:',len(entries))
           PY
           node --check dist/assets/site.js
+          node --check dist/assets/discovery.js
+          node --check dist/assets/reader-tools.js
       - name: Verify Hindi poetry and interactive word coverage
         run: python3 scripts/test_hindi_reader.py
+      - name: Verify release graph, navigation and counts
+        run: python3 tests/test_release.py
+      - name: Verify data operations
+        run: |
+          python3 -m unittest discover -s ops
+          python3 ops/admin.py --state /tmp/airarchives-ci.sqlite validate
       - name: Check enrichment queue and extraction
         run: |
           python3 scripts/enrich_poetry.py --plan > /tmp/poetry-plan.json

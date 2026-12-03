@@ -1,0 +1,1820 @@
+[
+  {
+    "record_id": "ghalib-e5ca9da011d38dea",
+    "review_status": "draft",
+    "source_blob_sha": "e5ca9da011d38dea081e9e220af96b0c8e8a7373",
+    "urdu": [
+      "دیکھ وہ برقِ تبسم، بس کہ، دل بے تاب ہے",
+      "دیدہ گریاں میرا، فوارہ سیماب ہے",
+      "کھول کر دروازۂ مے خانہ، بولا مے فروش",
+      "اب شکست توبہ مے خواروں کو فتح الباب ہے"
+    ],
+    "hi": [
+      "देख वो बर्क़-ए-तबस्सुम, बस कि दिल बे-ताब है",
+      "दीदा गिर्याँ मेरा फ़व्वारा सीमाब है",
+      "खोल कर दरवाज़ा-ए-मय-ख़ाना बोला मय-फ़रोश",
+      "अब शिकस्त-ए-तौबा मय-ख़्वारों को फ़त्ह-उल्बाब है"
+    ],
+    "roman": [
+      "Dekh vo barq-e-tabassum bas ki dil be-taab hai",
+      "Deeda giryaan mera favvaara seemaab hai",
+      "Khol kar darvaaza-e-may-khaana bola may-farosh",
+      "Ab shikast-e-tauba may-khvaaron ko fath-ulbaab hai"
+    ],
+    "tokens": [
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 0,
+        "surface": "دیکھ",
+        "meaning_hi": "देखो"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 1,
+        "surface": "وہ",
+        "meaning_hi": "वह"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 2,
+        "surface": "برقِ",
+        "meaning_hi": "बिजली, अचानक चमक"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 3,
+        "surface": "تبسم",
+        "meaning_hi": "मुस्कान"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 4,
+        "surface": "بس",
+        "meaning_hi": "बहुत, इस हद तक"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 5,
+        "surface": "کہ",
+        "meaning_hi": "कि"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 6,
+        "surface": "دل",
+        "meaning_hi": "हृदय"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 7,
+        "surface": "بے",
+        "meaning_hi": "बिना"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 8,
+        "surface": "تاب",
+        "meaning_hi": "धैर्य; बे-ताब यानी अधीर"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 9,
+        "surface": "ہے",
+        "meaning_hi": "है"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 0,
+        "surface": "دیدہ",
+        "meaning_hi": "आँख"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 1,
+        "surface": "گریاں",
+        "meaning_hi": "रोती हुई"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 2,
+        "surface": "میرا",
+        "meaning_hi": "मेरी"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 3,
+        "surface": "فوارہ",
+        "meaning_hi": "उछलती धार"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 4,
+        "surface": "سیماب",
+        "meaning_hi": "पारा"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 5,
+        "surface": "ہے",
+        "meaning_hi": "है"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 0,
+        "token": 0,
+        "surface": "کھول",
+        "meaning_hi": "खोल"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 0,
+        "token": 1,
+        "surface": "کر",
+        "meaning_hi": "कर"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 0,
+        "token": 2,
+        "surface": "دروازۂ",
+        "meaning_hi": "द्वार"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 0,
+        "token": 3,
+        "surface": "مے",
+        "meaning_hi": "मदिरा"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 0,
+        "token": 4,
+        "surface": "خانہ",
+        "meaning_hi": "घर; मयख़ाना अर्थात शराबख़ाना"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 0,
+        "token": 5,
+        "surface": "بولا",
+        "meaning_hi": "कहने लगा"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 0,
+        "token": 6,
+        "surface": "مے",
+        "meaning_hi": "मदिरा"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 0,
+        "token": 7,
+        "surface": "فروش",
+        "meaning_hi": "बेचने वाला"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 1,
+        "token": 0,
+        "surface": "اب",
+        "meaning_hi": "अब"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 1,
+        "token": 1,
+        "surface": "شکست",
+        "meaning_hi": "टूटना"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 1,
+        "token": 2,
+        "surface": "توبہ",
+        "meaning_hi": "पश्चात्ताप का संकल्प"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 1,
+        "token": 3,
+        "surface": "مے",
+        "meaning_hi": "मदिरा"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 1,
+        "token": 4,
+        "surface": "خواروں",
+        "meaning_hi": "पीने वालों"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 1,
+        "token": 5,
+        "surface": "کو",
+        "meaning_hi": "के लिए"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 1,
+        "token": 6,
+        "surface": "فتح",
+        "meaning_hi": "खुलना, विजय"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 1,
+        "token": 7,
+        "surface": "الباب",
+        "meaning_hi": "द्वार का"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 1,
+        "token": 8,
+        "surface": "ہے",
+        "meaning_hi": "है"
+      }
+    ],
+    "translation_hi": "उसकी मुस्कान बिजली जैसी है; उसे देखो, मेरा दिल अधीर है और रोती आँख पारे का फव्वारा है। मदिरा बेचने वाला मयख़ाने का द्वार खोलता है: अब मदिरापान से तौबा का टूटना पियक्कड़ों के लिए दरवाज़ा खुलने के समान है।",
+    "interpretation_hi": "मुस्कान क्षण भर की बिजली है और आँसू सतत, चाँदी-से चमकते तरल। दूसरे शेर में वास्तविक दरवाज़ा खोलना और संकल्प टूटने से इच्छा का रास्ता खुलना एक साथ आते हैं। ‘फ़त्हुल-बाब’ को यहाँ शाब्दिक द्वार-उद्घाटन और अवसर खुलने, दोनों रूपों में पढ़ें।",
+    "themes": [
+      "मुस्कान",
+      "बेचैनी",
+      "मयख़ाना"
+    ]
+  },
+  {
+    "record_id": "ghalib-61133e91d732f2d7",
+    "review_status": "draft",
+    "source_blob_sha": "61133e91d732f2d7d0d2291c6012f10df2c65f6a",
+    "urdu": [
+      "صبا لگا وہ طمانچہ طرف سے بلبل کے",
+      "کہ روئے غنچہ سوئے آشیاں پھر جائے"
+    ],
+    "hi": [
+      "सबा लगा वो तमाँचा तरफ़ से बुलबुल के",
+      "कि रू-ए-ग़ुंचा सू-ए-आशियाँ फिर जाए"
+    ],
+    "roman": [
+      "Saba laga vo tamaancha taraf se bulbul ke",
+      "Ki roo-e-ghuncha soo-e-aashiyaan phir jaaye"
+    ],
+    "tokens": [
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 0,
+        "surface": "صبا",
+        "meaning_hi": "भोर की मंद हवा"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 1,
+        "surface": "لگا",
+        "meaning_hi": "मार"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 2,
+        "surface": "وہ",
+        "meaning_hi": "वह"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 3,
+        "surface": "طمانچہ",
+        "meaning_hi": "थप्पड़"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 4,
+        "surface": "طرف",
+        "meaning_hi": "ओर"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 5,
+        "surface": "سے",
+        "meaning_hi": "से"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 6,
+        "surface": "بلبل",
+        "meaning_hi": "गाने वाला पक्षी, शायरी में प्रेमी"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 7,
+        "surface": "کے",
+        "meaning_hi": "की"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 0,
+        "surface": "کہ",
+        "meaning_hi": "ताकि"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 1,
+        "surface": "روئے",
+        "meaning_hi": "चेहरा"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 2,
+        "surface": "غنچہ",
+        "meaning_hi": "बंद कली"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 3,
+        "surface": "سوئے",
+        "meaning_hi": "ओर"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 4,
+        "surface": "آشیاں",
+        "meaning_hi": "घोंसला"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 5,
+        "surface": "پھر",
+        "meaning_hi": "मुड़"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 6,
+        "surface": "جائے",
+        "meaning_hi": "जाए"
+      }
+    ],
+    "translation_hi": "ऐ सबा, बुलबुल की ओर से कली को ऐसा थप्पड़ लगा कि उसका चेहरा फिर घोंसले की ओर घूम जाए।",
+    "interpretation_hi": "प्रिय को मनाने का इशारा यहाँ कोमल बयार और हास्यास्पद बल, दोनों एक साथ है। कली का ‘चेहरा’ और उससे रूठी हुई बुलबुल का घोंसला बाग़ की निर्जीव दिशा को भावनात्मक दिशा बना देते हैं।",
+    "themes": [
+      "ऋतु",
+      "बुलबुल",
+      "कली"
+    ]
+  },
+  {
+    "record_id": "ghalib-db513332c305a9c3",
+    "review_status": "draft",
+    "source_blob_sha": "db513332c305a9c3a8bf7f8616de08c220de5323",
+    "urdu": [
+      "سامانِ خور و خواب کہاں سے لاؤں؟",
+      "آرام کے اسباب کہاں سے لاؤں؟",
+      "روزہ مِرا اِیمان ہے غالبؔ! لیکن",
+      "خَس خانہ و برفاب کہاں سے لاؤں؟"
+    ],
+    "hi": [
+      "सामान-ए-ख़ोर ओ ख़्वाब कहाँ से लाऊँ?",
+      "आराम के अस्बाब कहाँ से लाऊँ?",
+      "रोज़ा मिरा ईमान है ग़ालिब! लेकिन",
+      "ख़स-ख़ाना ओ बर्फ़ाब कहाँ से लाऊँ?"
+    ],
+    "roman": [
+      "Saamaan-e-khor o khvaab kahaan se laaun",
+      "Aaraam ke asbaab kahaan se laaun",
+      "Roza mira eemaan hai Ghalib lekin",
+      "Khas-khaana o barfaab kahaan se laaun"
+    ],
+    "tokens": [
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 0,
+        "surface": "سامانِ",
+        "meaning_hi": "व्यवस्था"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 1,
+        "surface": "خور",
+        "meaning_hi": "खाना-पीना"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 2,
+        "surface": "و",
+        "meaning_hi": "और"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 3,
+        "surface": "خواب",
+        "meaning_hi": "नींद"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 4,
+        "surface": "کہاں",
+        "meaning_hi": "किधर"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 5,
+        "surface": "سے",
+        "meaning_hi": "से"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 6,
+        "surface": "لاؤں",
+        "meaning_hi": "ले आऊँ"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 0,
+        "surface": "آرام",
+        "meaning_hi": "विश्राम"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 1,
+        "surface": "کے",
+        "meaning_hi": "के"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 2,
+        "surface": "اسباب",
+        "meaning_hi": "साधन"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 3,
+        "surface": "کہاں",
+        "meaning_hi": "कहाँ"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 4,
+        "surface": "سے",
+        "meaning_hi": "से"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 5,
+        "surface": "لاؤں",
+        "meaning_hi": "ले आऊँ"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 0,
+        "surface": "روزہ",
+        "meaning_hi": "इस्लामी उपवास"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 1,
+        "surface": "مِرا",
+        "meaning_hi": "मेरा"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 2,
+        "surface": "اِیمان",
+        "meaning_hi": "धार्मिक विश्वास"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 3,
+        "surface": "ہے",
+        "meaning_hi": "है"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 4,
+        "surface": "غالبؔ",
+        "meaning_hi": "शायर का तख़ल्लुस"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 5,
+        "surface": "لیکن",
+        "meaning_hi": "मगर"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 0,
+        "surface": "خَس",
+        "meaning_hi": "सुगंधित खस, शीतलता के लिए"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 1,
+        "surface": "خانہ",
+        "meaning_hi": "कमरा"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 2,
+        "surface": "و",
+        "meaning_hi": "और"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 3,
+        "surface": "برفاب",
+        "meaning_hi": "बर्फ़ मिला ठंडा पानी"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 4,
+        "surface": "کہاں",
+        "meaning_hi": "कहाँ"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 5,
+        "surface": "سے",
+        "meaning_hi": "से"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 6,
+        "surface": "لاؤں",
+        "meaning_hi": "ले आऊँ"
+      }
+    ],
+    "translation_hi": "खाने, सोने और आराम के सामान कहाँ से लाऊँ? ग़ालिब, रोज़ा मेरे विश्वास का हिस्सा है, लेकिन गर्मी में खस का ठंडा कमरा और बर्फ़ का पानी कहाँ से लाऊँ?",
+    "interpretation_hi": "रुबाई धार्मिक निष्ठा का मज़ाक उड़ाने की बजाय अपने शरीर और साधनों की कठिनाई पर हँसती है। खस का कमरा और ठंडा पानी गर्मी से राहत के ठोस उदाहरण हैं, जो अमूर्त ‘ईमान’ के सामने रोज़मर्रा की ज़रूरत रखते हैं।",
+    "themes": [
+      "उपवास",
+      "गर्मी",
+      "विनोद"
+    ]
+  },
+  {
+    "record_id": "ghalib-7188cf87b9b770f2",
+    "review_status": "draft",
+    "source_blob_sha": "7188cf87b9b770f2352e19b1d764a0a41799069d",
+    "urdu": [
+      "مشکل ہے ز بس کلام میرا اے دل",
+      "سُن سُن کے اسے سخنورانِ کامل",
+      "آساں کہنے کی کرتے ہیں فرمائش",
+      "گویم مشکل و گر نگویم مشکل"
+    ],
+    "hi": [
+      "मुश्किल है ज़ बस कलाम मेरा ऐ दिल",
+      "सुन सुन के उसे सुख़नवरान-ए-कामिल",
+      "आसाँ कहने की करते हैं फ़रमाइश",
+      "गोयम मुश्किल ओ गर नगोयम मुश्किल"
+    ],
+    "roman": [
+      "Mushkil hai za bas kalaam mera ai dil",
+      "Sun sun ke use sukhanvaraan-e-kaamil",
+      "Aasaan kahne ki karte hain farmaaish",
+      "Goyam mushkil o gar nagoyam mushkil"
+    ],
+    "tokens": [
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 0,
+        "surface": "مشکل",
+        "meaning_hi": "कठिन"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 1,
+        "surface": "ہے",
+        "meaning_hi": "है"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 2,
+        "surface": "ز",
+        "meaning_hi": "‘ज़ बस’ में पहला अंग"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 3,
+        "surface": "بس",
+        "meaning_hi": "बहुत, इस क़दर"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 4,
+        "surface": "کلام",
+        "meaning_hi": "काव्य या कथन"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 5,
+        "surface": "میرا",
+        "meaning_hi": "मेरा"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 6,
+        "surface": "اے",
+        "meaning_hi": "हे"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 7,
+        "surface": "دل",
+        "meaning_hi": "हृदय"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 0,
+        "surface": "سُن",
+        "meaning_hi": "सुन"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 1,
+        "surface": "سُن",
+        "meaning_hi": "बार-बार सुन"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 2,
+        "surface": "کے",
+        "meaning_hi": "कर"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 3,
+        "surface": "اسے",
+        "meaning_hi": "उसे"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 4,
+        "surface": "سخنورانِ",
+        "meaning_hi": "कवि जन"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 5,
+        "surface": "کامل",
+        "meaning_hi": "निपुण, पूर्ण"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 0,
+        "surface": "آساں",
+        "meaning_hi": "सरल"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 1,
+        "surface": "کہنے",
+        "meaning_hi": "कहने या रचने"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 2,
+        "surface": "کی",
+        "meaning_hi": "की"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 3,
+        "surface": "کرتے",
+        "meaning_hi": "करते"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 4,
+        "surface": "ہیں",
+        "meaning_hi": "हैं"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 5,
+        "surface": "فرمائش",
+        "meaning_hi": "अनुरोध"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 0,
+        "surface": "گویم",
+        "meaning_hi": "मैं कहूँ"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 1,
+        "surface": "مشکل",
+        "meaning_hi": "कठिनाई"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 2,
+        "surface": "و",
+        "meaning_hi": "और"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 3,
+        "surface": "گر",
+        "meaning_hi": "यदि"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 4,
+        "surface": "نگویم",
+        "meaning_hi": "मैं न कहूँ"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 5,
+        "surface": "مشکل",
+        "meaning_hi": "कठिनाई"
+      }
+    ],
+    "translation_hi": "ऐ दिल, मेरी कविता इतनी कठिन है कि अच्छे कवि भी सुन-सुनकर कहते हैं कि मैं सरल कहूँ। लेकिन कहूँ तो मुश्किल और न कहूँ तो मुश्किल।",
+    "interpretation_hi": "रुबाई का अंतिम मिसरा फ़ारसी में है। वह मुश्किल भाषा की शिकायत का जवाब फिर एक फ़ारसी वाक्य से देता है। इस तरह शायर अपनी शैली की मुश्किल को स्वीकार भी करता है और उसे अपने व्यंग्य का साधन भी बनाता है।",
+    "themes": [
+      "कविता",
+      "शैली",
+      "आत्मव्यंग्य"
+    ]
+  },
+  {
+    "record_id": "ghalib-4ac767f2e198c8bd",
+    "review_status": "draft",
+    "source_blob_sha": "4ac767f2e198c8bd7640becb0da508ff0c52b079",
+    "urdu": [
+      "سامانِ ہزار جستجو، یعنی، دل!",
+      "ساغر کشِ خونِ آرزو، یعنی دل",
+      "پشت و رخِ آئینہ ہے، دین و دنیا",
+      "منظور ہے دو جہاں سے تُو، یعنی دل"
+    ],
+    "hi": [
+      "सामान-ए-हज़ार जुस्तुजू, यानी, दिल!",
+      "साग़र-कश-ए-ख़ून-ए-आरज़ू, यानी दिल",
+      "पुश्त ओ रुख़-ए-आईना है, दीन ओ दुनिया",
+      "मंज़ूर है दो जहाँ से तू, यानी दिल"
+    ],
+    "roman": [
+      "Saamaan-e-hazaar justujoo yaani dil",
+      "Saaghar-kash-e-khoon-e-aarzoo yaani dil",
+      "Pusht o rukh-e-aaina hai deen o duniya",
+      "Manzoor hai do jahaan se tu yaani dil"
+    ],
+    "tokens": [
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 0,
+        "surface": "سامانِ",
+        "meaning_hi": "पूँजी या साधन"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 1,
+        "surface": "ہزار",
+        "meaning_hi": "हज़ार, अनगिनत"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 2,
+        "surface": "جستجو",
+        "meaning_hi": "तलाश"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 3,
+        "surface": "یعنی",
+        "meaning_hi": "अर्थात"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 4,
+        "surface": "دل",
+        "meaning_hi": "हृदय"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 0,
+        "surface": "ساغر",
+        "meaning_hi": "प्याला"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 1,
+        "surface": "کشِ",
+        "meaning_hi": "खींचकर पीने वाला"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 2,
+        "surface": "خونِ",
+        "meaning_hi": "रक्त"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 3,
+        "surface": "آرزو",
+        "meaning_hi": "इच्छा"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 4,
+        "surface": "یعنی",
+        "meaning_hi": "अर्थात"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 5,
+        "surface": "دل",
+        "meaning_hi": "हृदय"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 0,
+        "surface": "پشت",
+        "meaning_hi": "पीछे का भाग"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 1,
+        "surface": "و",
+        "meaning_hi": "और"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 2,
+        "surface": "رخِ",
+        "meaning_hi": "चेहरा, सामने का भाग"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 3,
+        "surface": "آئینہ",
+        "meaning_hi": "दर्पण"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 4,
+        "surface": "ہے",
+        "meaning_hi": "है"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 5,
+        "surface": "دین",
+        "meaning_hi": "धर्म"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 6,
+        "surface": "و",
+        "meaning_hi": "और"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 2,
+        "token": 7,
+        "surface": "دنیا",
+        "meaning_hi": "सांसारिक जीवन"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 0,
+        "surface": "منظور",
+        "meaning_hi": "पसंद या स्वीकार"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 1,
+        "surface": "ہے",
+        "meaning_hi": "है"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 2,
+        "surface": "دو",
+        "meaning_hi": "दोनों"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 3,
+        "surface": "جہاں",
+        "meaning_hi": "संसार"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 4,
+        "surface": "سے",
+        "meaning_hi": "की तुलना में"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 5,
+        "surface": "تُو",
+        "meaning_hi": "तू"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 6,
+        "surface": "یعنی",
+        "meaning_hi": "अर्थात"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 3,
+        "token": 7,
+        "surface": "دل",
+        "meaning_hi": "हृदय"
+      }
+    ],
+    "translation_hi": "हज़ारों खोजों की पूँजी दिल है। वह अपनी इच्छाओं का रक्त पीता है। धर्म और दुनिया एक दर्पण के पीछे और सामने जैसे हैं; दोनों जहानों से बढ़कर मुझे तू मंज़ूर है, ऐ दिल।",
+    "interpretation_hi": "रुबाई दिल को एक ओर खोज की शक्ति, दूसरी ओर अपनी इच्छाओं की पीड़ा का पान करने वाला कहती है। ‘दो जहाँ’ को धर्म और सांसारिक जीवन या इस लोक और परलोक के संकेत के रूप में पढ़ सकते हैं। पाठ इन दोनों के सामने दिल के अनुभव को सबसे पहले रखता है।",
+    "themes": [
+      "मन",
+      "तलाश",
+      "धर्म और दुनिया"
+    ]
+  },
+  {
+    "record_id": "ghalib-f5dd6968fac1d21b",
+    "review_status": "draft",
+    "source_blob_sha": "f5dd6968fac1d21b451f346d9258cee6d93d662d",
+    "urdu": [
+      "کوئی دن گر زندگانی اور ہے",
+      "اپنے جی میں ہم نے ٹھانی اور ہے",
+      "آتشِ دوزخ میں یہ گرمی کہاں",
+      "سوزِ غم ہائے نہانی اور ہے",
+      "بارہا دیکھی ہیں ان کی رنجشیں",
+      "پر کچھ اب کے سرگرانی اور ہے",
+      "دے کے خط منہ دیکھتا ہے نامہ بر",
+      "کچھ تو پیغامِ زبانی اور ہے",
+      "قاطعِ اعمار ہیں اکثر نجوم",
+      "وہ بلائے آسمانی اور ہے",
+      "ہو چکیں غالبؔ بلائیں سب تمام",
+      "ایک مرگِ ناگہانی اور ہے"
+    ],
+    "hi": [
+      "कोई दिन गर ज़िंदगानी और है",
+      "अपने जी में हम ने ठानी और है",
+      "आतिश-ए-दोज़ख़ में ये गर्मी कहाँ",
+      "सोज़-ए-ग़म-हा-ए-निहानी और है",
+      "बारहा देखी हैं उन की रंजिशें",
+      "पर कुछ अब के सरगरानी और है",
+      "दे के ख़त मुँह देखता है नामा-बर",
+      "कुछ तो पैग़ाम-ए-ज़बानी और है",
+      "क़ाते-ए-आमार हैं अक्सर नुजूम",
+      "वो बला-ए-आसमानी और है",
+      "हो चुकीं ग़ालिब बलाएँ सब तमाम",
+      "एक मर्ग-ए-नागहानी और है"
+    ],
+    "roman": [
+      "Koi din gar zindagaani aur hai",
+      "Apne jee mein ham ne thaani aur hai",
+      "Aatish-e-dozakh mein ye garmi kahaan",
+      "Soz-e-gham-haa-e-nihaani aur hai",
+      "Baarhaa dekhi hain un ki ranjishen",
+      "Par kuchh ab ke sargaraani aur hai",
+      "De ke khat munh dekhta hai naama-bar",
+      "Kuchh to paighaam-e-zabaani aur hai",
+      "Qaate-e-aamaar hain aksar nujoom",
+      "Vo balaa-e-aasmaani aur hai",
+      "Ho chukeen Ghalib balaayen sab tamaam",
+      "Ek marg-e-naagahaani aur hai"
+    ],
+    "tokens": [
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 0,
+        "surface": "کوئی",
+        "meaning_hi": "कुछ"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 1,
+        "surface": "دن",
+        "meaning_hi": "दिन"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 2,
+        "surface": "گر",
+        "meaning_hi": "यदि"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 3,
+        "surface": "زندگانی",
+        "meaning_hi": "जीवन"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 4,
+        "surface": "اور",
+        "meaning_hi": "अधिक"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 0,
+        "token": 5,
+        "surface": "ہے",
+        "meaning_hi": "है"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 0,
+        "surface": "اپنے",
+        "meaning_hi": "अपने"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 1,
+        "surface": "جی",
+        "meaning_hi": "मन"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 2,
+        "surface": "میں",
+        "meaning_hi": "में"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 3,
+        "surface": "ہم",
+        "meaning_hi": "हम"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 4,
+        "surface": "نے",
+        "meaning_hi": "ने"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 5,
+        "surface": "ٹھانی",
+        "meaning_hi": "निश्चय किया"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 6,
+        "surface": "اور",
+        "meaning_hi": "कुछ अलग"
+      },
+      {
+        "block": 0,
+        "stanza": 0,
+        "line": 1,
+        "token": 7,
+        "surface": "ہے",
+        "meaning_hi": "है"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 0,
+        "token": 0,
+        "surface": "آتشِ",
+        "meaning_hi": "आग"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 0,
+        "token": 1,
+        "surface": "دوزخ",
+        "meaning_hi": "नरक"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 0,
+        "token": 2,
+        "surface": "میں",
+        "meaning_hi": "में"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 0,
+        "token": 3,
+        "surface": "یہ",
+        "meaning_hi": "यह"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 0,
+        "token": 4,
+        "surface": "گرمی",
+        "meaning_hi": "ताप"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 0,
+        "token": 5,
+        "surface": "کہاں",
+        "meaning_hi": "कहाँ"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 1,
+        "token": 0,
+        "surface": "سوزِ",
+        "meaning_hi": "जलन"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 1,
+        "token": 1,
+        "surface": "غم",
+        "meaning_hi": "दुःख"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 1,
+        "token": 2,
+        "surface": "ہائے",
+        "meaning_hi": "बहुवचन का फ़ारसी प्रत्यय"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 1,
+        "token": 3,
+        "surface": "نہانی",
+        "meaning_hi": "छिपा हुआ"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 1,
+        "token": 4,
+        "surface": "اور",
+        "meaning_hi": "अलग तरह की"
+      },
+      {
+        "block": 0,
+        "stanza": 1,
+        "line": 1,
+        "token": 5,
+        "surface": "ہے",
+        "meaning_hi": "है"
+      },
+      {
+        "block": 0,
+        "stanza": 2,
+        "line": 0,
+        "token": 0,
+        "surface": "بارہا",
+        "meaning_hi": "कई बार"
+      },
+      {
+        "block": 0,
+        "stanza": 2,
+        "line": 0,
+        "token": 1,
+        "surface": "دیکھی",
+        "meaning_hi": "देखी"
+      },
+      {
+        "block": 0,
+        "stanza": 2,
+        "line": 0,
+        "token": 2,
+        "surface": "ہیں",
+        "meaning_hi": "हैं"
+      },
+      {
+        "block": 0,
+        "stanza": 2,
+        "line": 0,
+        "token": 3,
+        "surface": "ان",
+        "meaning_hi": "उन"
+      },
+      {
+        "block": 0,
+        "stanza": 2,
+        "line": 0,
+        "token": 4,
+        "surface": "کی",
+        "meaning_hi": "की"
+      },
+      {
+        "block": 0,
+        "stanza": 2,
+        "line": 0,
+        "token": 5,
+        "surface": "رنجشیں",
+        "meaning_hi": "नाराज़गियाँ"
+      },
+      {
+        "block": 0,
+        "stanza": 2,
+        "line": 1,
+        "token": 0,
+        "surface": "پر",
+        "meaning_hi": "मगर"
+      },
+      {
+        "block": 0,
+        "stanza": 2,
+        "line": 1,
+        "token": 1,
+        "surface": "کچھ",
+        "meaning_hi": "कुछ"
+      },
+      {
+        "block": 0,
+        "stanza": 2,
+        "line": 1,
+        "token": 2,
+        "surface": "اب",
+        "meaning_hi": "अब"
+      },
+      {
+        "block": 0,
+        "stanza": 2,
+        "line": 1,
+        "token": 3,
+        "surface": "کے",
+        "meaning_hi": "की बार"
+      },
+      {
+        "block": 0,
+        "stanza": 2,
+        "line": 1,
+        "token": 4,
+        "surface": "سرگرانی",
+        "meaning_hi": "रूखापन, नाराज़गी"
+      },
+      {
+        "block": 0,
+        "stanza": 2,
+        "line": 1,
+        "token": 5,
+        "surface": "اور",
+        "meaning_hi": "दूसरी तरह की"
+      },
+      {
+        "block": 0,
+        "stanza": 2,
+        "line": 1,
+        "token": 6,
+        "surface": "ہے",
+        "meaning_hi": "है"
+      },
+      {
+        "block": 0,
+        "stanza": 3,
+        "line": 0,
+        "token": 0,
+        "surface": "دے",
+        "meaning_hi": "दे"
+      },
+      {
+        "block": 0,
+        "stanza": 3,
+        "line": 0,
+        "token": 1,
+        "surface": "کے",
+        "meaning_hi": "कर"
+      },
+      {
+        "block": 0,
+        "stanza": 3,
+        "line": 0,
+        "token": 2,
+        "surface": "خط",
+        "meaning_hi": "पत्र"
+      },
+      {
+        "block": 0,
+        "stanza": 3,
+        "line": 0,
+        "token": 3,
+        "surface": "منہ",
+        "meaning_hi": "चेहरा"
+      },
+      {
+        "block": 0,
+        "stanza": 3,
+        "line": 0,
+        "token": 4,
+        "surface": "دیکھتا",
+        "meaning_hi": "ताकता"
+      },
+      {
+        "block": 0,
+        "stanza": 3,
+        "line": 0,
+        "token": 5,
+        "surface": "ہے",
+        "meaning_hi": "है"
+      },
+      {
+        "block": 0,
+        "stanza": 3,
+        "line": 0,
+        "token": 6,
+        "surface": "نامہ",
+        "meaning_hi": "चिट्ठी"
+      },
+      {
+        "block": 0,
+        "stanza": 3,
+        "line": 0,
+        "token": 7,
+        "surface": "بر",
+        "meaning_hi": "पहुँचाने वाला"
+      },
+      {
+        "block": 0,
+        "stanza": 3,
+        "line": 1,
+        "token": 0,
+        "surface": "کچھ",
+        "meaning_hi": "कुछ"
+      },
+      {
+        "block": 0,
+        "stanza": 3,
+        "line": 1,
+        "token": 1,
+        "surface": "تو",
+        "meaning_hi": "तो"
+      },
+      {
+        "block": 0,
+        "stanza": 3,
+        "line": 1,
+        "token": 2,
+        "surface": "پیغامِ",
+        "meaning_hi": "संदेश"
+      },
+      {
+        "block": 0,
+        "stanza": 3,
+        "line": 1,
+        "token": 3,
+        "surface": "زبانی",
+        "meaning_hi": "मुँह से कहा हुआ"
+      },
+      {
+        "block": 0,
+        "stanza": 3,
+        "line": 1,
+        "token": 4,
+        "surface": "اور",
+        "meaning_hi": "अतिरिक्त"
+      },
+      {
+        "block": 0,
+        "stanza": 3,
+        "line": 1,
+        "token": 5,
+        "surface": "ہے",
+        "meaning_hi": "है"
+      },
+      {
+        "block": 0,
+        "stanza": 4,
+        "line": 0,
+        "token": 0,
+        "surface": "قاطعِ",
+        "meaning_hi": "काटने वाला"
+      },
+      {
+        "block": 0,
+        "stanza": 4,
+        "line": 0,
+        "token": 1,
+        "surface": "اعمار",
+        "meaning_hi": "आयु या उम्रें"
+      },
+      {
+        "block": 0,
+        "stanza": 4,
+        "line": 0,
+        "token": 2,
+        "surface": "ہیں",
+        "meaning_hi": "हैं"
+      },
+      {
+        "block": 0,
+        "stanza": 4,
+        "line": 0,
+        "token": 3,
+        "surface": "اکثر",
+        "meaning_hi": "प्रायः"
+      },
+      {
+        "block": 0,
+        "stanza": 4,
+        "line": 0,
+        "token": 4,
+        "surface": "نجوم",
+        "meaning_hi": "सितारे"
+      },
+      {
+        "block": 0,
+        "stanza": 4,
+        "line": 1,
+        "token": 0,
+        "surface": "وہ",
+        "meaning_hi": "वह"
+      },
+      {
+        "block": 0,
+        "stanza": 4,
+        "line": 1,
+        "token": 1,
+        "surface": "بلائے",
+        "meaning_hi": "विपत्ति"
+      },
+      {
+        "block": 0,
+        "stanza": 4,
+        "line": 1,
+        "token": 2,
+        "surface": "آسمانی",
+        "meaning_hi": "आसमान से आने वाली"
+      },
+      {
+        "block": 0,
+        "stanza": 4,
+        "line": 1,
+        "token": 3,
+        "surface": "اور",
+        "meaning_hi": "अलग"
+      },
+      {
+        "block": 0,
+        "stanza": 4,
+        "line": 1,
+        "token": 4,
+        "surface": "ہے",
+        "meaning_hi": "है"
+      },
+      {
+        "block": 0,
+        "stanza": 5,
+        "line": 0,
+        "token": 0,
+        "surface": "ہو",
+        "meaning_hi": "हो"
+      },
+      {
+        "block": 0,
+        "stanza": 5,
+        "line": 0,
+        "token": 1,
+        "surface": "چکیں",
+        "meaning_hi": "बीत चुकीं"
+      },
+      {
+        "block": 0,
+        "stanza": 5,
+        "line": 0,
+        "token": 2,
+        "surface": "غالبؔ",
+        "meaning_hi": "शायर का तख़ल्लुस"
+      },
+      {
+        "block": 0,
+        "stanza": 5,
+        "line": 0,
+        "token": 3,
+        "surface": "بلائیں",
+        "meaning_hi": "विपत्तियाँ"
+      },
+      {
+        "block": 0,
+        "stanza": 5,
+        "line": 0,
+        "token": 4,
+        "surface": "سب",
+        "meaning_hi": "सारी"
+      },
+      {
+        "block": 0,
+        "stanza": 5,
+        "line": 0,
+        "token": 5,
+        "surface": "تمام",
+        "meaning_hi": "समाप्त"
+      },
+      {
+        "block": 0,
+        "stanza": 5,
+        "line": 1,
+        "token": 0,
+        "surface": "ایک",
+        "meaning_hi": "एक"
+      },
+      {
+        "block": 0,
+        "stanza": 5,
+        "line": 1,
+        "token": 1,
+        "surface": "مرگِ",
+        "meaning_hi": "मृत्यु"
+      },
+      {
+        "block": 0,
+        "stanza": 5,
+        "line": 1,
+        "token": 2,
+        "surface": "ناگہانی",
+        "meaning_hi": "अचानक आने वाली"
+      },
+      {
+        "block": 0,
+        "stanza": 5,
+        "line": 1,
+        "token": 3,
+        "surface": "اور",
+        "meaning_hi": "बाक़ी"
+      },
+      {
+        "block": 0,
+        "stanza": 5,
+        "line": 1,
+        "token": 4,
+        "surface": "ہے",
+        "meaning_hi": "है"
+      }
+    ],
+    "translation_hi": "अगर जीवन के कुछ दिन और हैं, तो मन में एक और इरादा है। छिपे हुए ग़म की आग की बात ही और है। प्रिय की इस बार की नाराज़गी भी अलग है; ख़त देने वाले के पास शायद कोई मौखिक संदेश बचा है। सितारे और विपत्तियाँ बीत गईं, लेकिन अचानक आने वाली मृत्यु अभी बाकी है।",
+    "interpretation_hi": "‘और है’ का रदीफ़ कभी समय बढ़ाता है, कभी किसी अनुभव को दूसरे अनुभव से अलग करता है, और आख़िर में बाकी रह गई विपत्ति गिनता है। ख़त और बोलकर दिए जाने वाले संदेश का अंतर विशेष है: लिखे हुए के बाहर भी कुछ बचा है।",
+    "themes": [
+      "छिपा दुःख",
+      "इच्छा",
+      "मृत्यु"
+    ]
+  }
+]

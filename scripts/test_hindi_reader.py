@@ -56,7 +56,7 @@ class HindiReaderTests(unittest.TestCase):
         data = json.loads((POETRY.parents[1] / "data/poetry/collections/ahmad-faraz.json").read_text())
         root = POETRY / "ahmad-faraz"
         catalogue = (root / "index.html").read_text()
-        search = (POETRY.parent / "search/index.html").read_text()
+        search = (POETRY.parent / "discovery/search.json").read_text()
         self.assertIn("/poetry/ahmad-faraz/", (POETRY / "index.html").read_text())
         self.assertEqual({w["kind"] for w in data["works"]}, {"ghazal", "nazm"})
         self.assertGreaterEqual(len(data["works"]), 12)

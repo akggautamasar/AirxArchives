@@ -38,3 +38,9 @@
 - Reader displays general dictionary suggestions and optional clearly labeled dictionary-based script previews for unfinished poetry; unresolved words remain in Urdu in brackets. Fully enriched draft count remains 14. No new whole-work English translations were imported; third-party modern translations have not been cleared for reuse.
 - Urdu Samajh composite dictionary not imported: its Platts digitization source links to CC BY-NC-ND 2.0; avoid incompatible derivatives. Divan-data candidate for future expansion, per-record rights and edition review required. Research reference: Frances Pritchett, A Desertful of Roses (https://franpritchett.com/00ghalib/), no bulk import without permission.
 - Import action: https://github.com/akggautamasar/AirxArchives/actions/runs/46931245440 . Latest validation: https://github.com/akggautamasar/AirxArchives/actions/runs/46931537319 . No external AI API used.
+
+## 2026-12-03 — Expanded public release
+
+Build `python3 scripts/build_site.py` and inspect `dist/discovery/manifest.json` for the current numbers. This release adds 20 structural-complete Hindi Ghalib drafts (911 additional contextual word occurrences), 36 requested poet profiles, 12 Ahmad Faraz reading guides with full-text links, and 59 bilingual knowledge entries covering all 17 other shelves. The 524 Ghalib source records include textual variants. 479 are eligible for more enrichment and 10 still need markup review; do not count them as finished or treat a validated draft as a critical edition.
+
+The public frontend does not require a model or database. For the remaining queue, verify a locally available model and run a bounded batch through the operator CLI; review it in Hindi against the pinned text before scaling. No Oracle worker or PostgreSQL server was provisioned for this release. The Git checkout, source media and private reading data stay separate.

@@ -1,0 +1,26 @@
+[Unit]
+Description=Run a bounded AirArchives job (%i)
+After=network.target
+
+[Service]
+Type=oneshot
+User=airarchives
+Group=airarchives
+WorkingDirectory=/opt/airarchives/worktree
+EnvironmentFile=-/etc/airarchives/worker.env
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/python3 /opt/airarchives/worktree/ops/admin.py --state /var/lib/airarchives/state.sqlite run %i --max-items 10 --delay 1
+StateDirectory=airarchives
+StateDirectoryMode=0700
+TimeoutStartSec=45min
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectSystem=strict
+ProtectHome=yes
+ProtectKernelTunables=yes
+ProtectControlGroups=yes
+ReadWritePaths=/opt/airarchives/worktree /var/lib/airarchives
+IPAddressDeny=any
+IPAddressAllow=localhost

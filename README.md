@@ -8,3 +8,7 @@ Store UTF-8 JSON records with stable IDs, original text, Hindi and Roman transli
 The Ahmad Faraz collection lists selected ghazals and nazms with original Hindi reading notes, vocabulary and links to complete texts on Rekhta; it does not republish the poems.
 
 Made with ❤️ by Air.
+
+## Build and operate
+
+Python 3.10+, no build dependencies: `python3 scripts/build_site.py`. Serve `dist` locally, or use the configured Vercel deployment. The browser has no account requirement. For architecture, rights, actual coverage and administration see [Architecture](ARCHITECTURE.md), [Data policy](DATA_POLICY.md), [Collection progress](COLLECTION_PROGRESS.md), [Deployment](DEPLOYMENT.md), and [Operator guide](docs/operations.md).
